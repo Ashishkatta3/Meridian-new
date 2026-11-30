@@ -74,7 +74,12 @@ const GUIDE_SRC = {
   JP: 'assets/js/data/jp.guide.js',
   ES: 'assets/js/data/es.guide.js',
   EG: 'assets/js/data/eg.guide.js',
-  IS: 'assets/js/data/is.guide.js'
+  IS: 'assets/js/data/is.guide.js',
+  MX: 'assets/js/data/mx.guide.js',
+  PE: 'assets/js/data/pe.guide.js',
+  FR: 'assets/js/data/fr.guide.js',
+  PT: 'assets/js/data/pt.guide.js',
+  MA: 'assets/js/data/ma.guide.js'
 };
 
 /* Awaited by a country's place page before it renders. Returns

@@ -34,7 +34,7 @@
    caches are named from it, so a new version cannot read an old
    shell — the bug where a phone holds one new file next to one old
    one is impossible by construction here. */
-const VERSION = 'v37';
+const VERSION = 'v38';
 
 const SHELL  = 'meridian-shell-'  + VERSION;
 const DATA   = 'meridian-data-'   + VERSION;
@@ -89,6 +89,11 @@ const SHELL_FILES = [
   'assets/js/core/es.live.js',
   'assets/js/core/eg.live.js',
   'assets/js/core/is.live.js',
+  'assets/js/core/mx.live.js',
+  'assets/js/core/pe.live.js',
+  'assets/js/core/fr.live.js',
+  'assets/js/core/pt.live.js',
+  'assets/js/core/ma.live.js',
   'assets/js/core/offline.js',
 
   'assets/js/map/icons.js',
@@ -112,6 +117,11 @@ const SHELL_FILES = [
   'assets/js/pages/es.js',
   'assets/js/pages/eg.js',
   'assets/js/pages/is.js',
+  'assets/js/pages/mx.js',
+  'assets/js/pages/pe.js',
+  'assets/js/pages/fr.js',
+  'assets/js/pages/pt.js',
+  'assets/js/pages/ma.js',
 
 
   /* Country data. The guide files are deliberately absent: they
@@ -125,6 +135,11 @@ const SHELL_FILES = [
   'assets/js/data/es.places.js',
   'assets/js/data/eg.places.js',
   'assets/js/data/is.places.js',
+  'assets/js/data/mx.places.js',
+  'assets/js/data/pe.places.js',
+  'assets/js/data/fr.places.js',
+  'assets/js/data/pt.places.js',
+  'assets/js/data/ma.places.js',
 
   'assets/js/app.js',
   'assets/js/core/router.js'

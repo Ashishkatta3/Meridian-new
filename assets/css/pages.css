@@ -7,8 +7,30 @@
    sideways on a laptop and stacks on a phone.
    =========================================================== */
 
-/* ---------- nav ---------- */
-.nav{ display: flex; align-items: center; gap: 4px; margin-left: 22px; }
+/* ---------- nav ----------
+
+   Thirteen countries and five utility links do not fit on one row
+   at a laptop width, and every country added makes it worse. So on
+   anything above the phone breakpoint the row scrolls sideways
+   rather than pushing the page wider, with a fade on the right to
+   say that it does. The links themselves are unchanged and every
+   one of them stays reachable. */
+.nav{
+  display: flex; align-items: center; gap: 4px; margin-left: 22px;
+  flex: 1 1 auto; min-width: 0;
+  overflow-x: auto; overflow-y: hidden;
+  scrollbar-width: none; -ms-overflow-style: none;
+  /* The fade: a right-hand gradient that disappears once the row
+     is scrolled to its end, done with two background layers and
+     local attachment so no script is needed. */
+  background:
+    linear-gradient(to right, var(--bg) 40%, transparent) left center,
+    linear-gradient(to left,  var(--bg) 40%, transparent) right center;
+  background-size: 28px 100%, 28px 100%;
+  background-repeat: no-repeat;
+  background-attachment: local, local;
+}
+.nav::-webkit-scrollbar{ display: none; }
 .nav a{
   font: 500 13.5px/1 var(--sans); color: var(--muted); text-decoration: none;
   padding: 9px 13px; border-radius: 100px; border: 1px solid transparent;
@@ -24,6 +46,10 @@
     flex-direction: column; align-items: stretch; gap: 0; margin: 0;
     background: var(--panel); border-bottom: 1px solid var(--rule);
     padding: 6px 20px 12px; z-index: 40;
+    /* The phone menu stacks and scrolls vertically, so the
+       sideways scrolling and its fade are undone here. */
+    flex: 0 1 auto; overflow-x: visible; overflow-y: auto;
+    max-height: calc(100vh - 64px); background-image: none;
   }
   .nav:not(.is-open){ display: none; }
   .nav a{ padding: 13px 10px; border-radius: var(--r-s); font-size: 15px; }

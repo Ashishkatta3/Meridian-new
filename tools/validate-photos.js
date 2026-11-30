@@ -67,13 +67,20 @@ const COUNTRIES = {
   JP: { places: 'jp.places.js',    map: 'JP_PLACES', get: 'jpPlaceGet' },
   ES: { places: 'es.places.js',    map: 'ES_PLACES', get: 'esPlaceGet' },
   EG: { places: 'eg.places.js',    map: 'EG_PLACES', get: 'egPlaceGet' },
-  IS: { places: 'is.places.js',    map: 'IS_PLACES', get: 'isPlaceGet' }
+  IS: { places: 'is.places.js',    map: 'IS_PLACES', get: 'isPlaceGet' },
+  MX: { places: 'mx.places.js',    map: 'MX_PLACES', get: 'mxPlaceGet' },
+  PE: { places: 'pe.places.js',    map: 'PE_PLACES', get: 'pePlaceGet' },
+  FR: { places: 'fr.places.js',    map: 'FR_PLACES', get: 'frPlaceGet' },
+  PT: { places: 'pt.places.js',    map: 'PT_PLACES', get: 'ptPlaceGet' },
+  MA: { places: 'ma.places.js',    map: 'MA_PLACES', get: 'maPlaceGet' }
 };
 
 /* The guide files carry the *_WIKI override maps for the countries
    added after Italy, so they have to be in the sandbox too. */
 const EXTRA = ['italy.guide.js', 'cr.guide.js', 'in.guide.js',
-               'jp.guide.js', 'es.guide.js', 'eg.guide.js', 'is.guide.js'];
+               'jp.guide.js', 'es.guide.js', 'eg.guide.js', 'is.guide.js',
+               'mx.guide.js', 'pe.guide.js', 'fr.guide.js', 'pt.guide.js',
+               'ma.guide.js'];
 
 /* ---------------------------------------------------------- sandbox */
 

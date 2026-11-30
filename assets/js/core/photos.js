@@ -358,6 +358,211 @@ function photoTitlesIS(place){
   return out.filter((t, i) => t && out.indexOf(t) === i);
 }
 
+/* ---------- Mexico ----------
+
+   Two things trip up a Mexican lookup. Many sites are known by a
+   Spanish descriptive name that Wikipedia files under the place
+   rather than the thing ("Huacas del Sol y de la Luna" lives at
+   "Huaca del Sol"), and the accents in the names are present on
+   Wikipedia but frequently absent from how people type them. So
+   the accented form goes first, an ASCII fallback follows, and
+   the state qualifier catches the rest, since Mexico has a great
+   many towns of the same name in different states. */
+function photoTitlesMX(place){
+  const raw = String(place.name || '').trim();
+  const out = [];
+  try {
+    if (typeof MX_WIKI !== 'undefined' && MX_WIKI[place.id]) out.push(MX_WIKI[place.id]);
+  } catch(e){}
+
+  const paren = /^(.+?)\s*\(([^)]+)\)\s*$/.exec(raw);
+  const bare  = paren ? paren[1].trim() : raw;
+  const alt   = paren ? paren[2].trim() : '';
+
+  /* "Eggin í Gleðivík" style ampersand and "y" pairs: the article
+     is almost always filed under the first of them. */
+  const parts = bare.split(/\s*&\s*|\s+y\s+(?=[A-ZÁÉÍÓÚÑ])/)
+    .map(x => x.replace(/^(the|el|la|los|las)\s+/i, '').trim());
+  parts.forEach(x => x && out.push(x));
+  if (alt) out.push(alt);
+
+  const n = parts[0] || bare;
+  const ascii = n.normalize('NFD').replace(/[̀-ͯ]/g, '');
+  if (ascii !== n) out.push(ascii);
+
+  if (place.kind === 'np'      && !/National Park$/i.test(n)) out.push(n + ' National Park');
+  if (place.kind === 'cenote'  && !/^Cenote/i.test(n))        out.push('Cenote ' + n);
+  if (place.kind === 'island'  && !/^Isla|Island/i.test(n))   out.push('Isla ' + n);
+  if (place.kind === 'volcano' && !/volc/i.test(n))           out.push(n + ' (volcano)');
+
+  const st = (typeof MX_REGIONS !== 'undefined' && MX_REGIONS[place.abbr])
+    ? MX_REGIONS[place.abbr][0] : '';
+  if (st) out.push(n + ', ' + st);
+  out.push(n + ', Mexico', n + ' (Mexico)');
+  return out.filter((t, i) => t && out.indexOf(t) === i);
+}
+
+/* ---------- Peru ----------
+
+   Quechua names are transliterated several ways and Wikipedia
+   picks one, so both the k/q and the hua/wa spellings are tried.
+   Machu Picchu aside, most sites are filed under the bare name. */
+function photoTitlesPE(place){
+  const raw = String(place.name || '').trim();
+  const out = [];
+  try {
+    if (typeof PE_WIKI !== 'undefined' && PE_WIKI[place.id]) out.push(PE_WIKI[place.id]);
+  } catch(e){}
+
+  const paren = /^(.+?)\s*\(([^)]+)\)\s*$/.exec(raw);
+  const bare  = paren ? paren[1].trim() : raw;
+  const alt   = paren ? paren[2].trim() : '';
+
+  const parts = bare.split(/\s*&\s*/)
+    .map(x => x.replace(/^(the|el|la|los|las)\s+/i, '').trim());
+  parts.forEach(x => x && out.push(x));
+  if (alt) out.push(alt);
+
+  const n = parts[0] || bare;
+  const ascii = n.normalize('NFD').replace(/[̀-ͯ]/g, '');
+  if (ascii !== n) out.push(ascii);
+
+  /* The two common Quechua transliteration pairs. */
+  const q = n.replace(/\bHua/g, 'Wa').replace(/\bhua/g, 'wa');
+  if (q !== n) out.push(q);
+  const k = n.replace(/\bQ(?=[aeiou])/g, 'K').replace(/\bq(?=[aeiou])/g, 'k');
+  if (k !== n) out.push(k);
+
+  if (place.kind === 'np'    && !/National Park$/i.test(n))  out.push(n + ' National Park');
+  if (place.kind === 'trek'  && !/trek|trail/i.test(n))      out.push(n + ' trek');
+  if (place.kind === 'lagoon'&& !/^Laguna/i.test(n))         out.push('Laguna ' + n);
+
+  out.push(n + ', Peru', n + ' (Peru)');
+  return out.filter((t, i) => t && out.indexOf(t) === i);
+}
+
+/* ---------- France ----------
+
+   French place names carry a great many hyphens and a leading
+   article, and Wikipedia is inconsistent about whether a château
+   is filed under the building or the commune. Both are tried. */
+function photoTitlesFR(place){
+  const raw = String(place.name || '').trim();
+  const out = [];
+  try {
+    if (typeof FR_WIKI !== 'undefined' && FR_WIKI[place.id]) out.push(FR_WIKI[place.id]);
+  } catch(e){}
+
+  const paren = /^(.+?)\s*\(([^)]+)\)\s*$/.exec(raw);
+  const bare  = paren ? paren[1].trim() : raw;
+  const alt   = paren ? paren[2].trim() : '';
+
+  const parts = bare.split(/\s*&\s*/).map(x => x.trim());
+  parts.forEach(x => x && out.push(x));
+  if (alt) out.push(alt);
+
+  const n = parts[0] || bare;
+
+  /* "Château de X" is as often filed under "X" alone, and the
+     reverse is true for the famous ones. Try both directions. */
+  const stripped = n.replace(/^(Château|Abbaye|Mosteiro|Cathédrale|Musée|Palais|Parc national|Grotte|Gorges|Forêt|Massif|Plage|Réserve|Cirque|Chaîne|Baie|Côte|Pointe|Vallée|Cascades?)\s+(de\s+l[ae]\s+|de\s+|du\s+|des\s+|d['’])?/i, '');
+  if (stripped && stripped !== n) out.push(stripped);
+
+  const ascii = n.normalize('NFD').replace(/[̀-ͯ]/g, '');
+  if (ascii !== n) out.push(ascii);
+
+  if (place.kind === 'chateau'   && !/^Château/i.test(n)) out.push('Château de ' + n);
+  if (place.kind === 'cathedral' && !/Cathedral|Cathédrale/i.test(n)) out.push(n + ' Cathedral');
+  if (place.kind === 'abbey'     && !/Abbey|Abbaye/i.test(n)) out.push(n + ' Abbey');
+  if (place.kind === 'np'        && !/National Park$/i.test(n)) out.push(n + ' National Park');
+
+  out.push(n + ', France', n + ' (France)');
+  return out.filter((t, i) => t && out.indexOf(t) === i);
+}
+
+/* ---------- Portugal ----------
+
+   The Portuguese article is part of a good many names and
+   Wikipedia drops it. The English name also wins for the better
+   known monasteries, so both are offered. */
+function photoTitlesPT(place){
+  const raw = String(place.name || '').trim();
+  const out = [];
+  try {
+    if (typeof PT_WIKI !== 'undefined' && PT_WIKI[place.id]) out.push(PT_WIKI[place.id]);
+  } catch(e){}
+
+  const paren = /^(.+?)\s*\(([^)]+)\)\s*$/.exec(raw);
+  const bare  = paren ? paren[1].trim() : raw;
+  const alt   = paren ? paren[2].trim() : '';
+
+  const parts = bare.split(/\s*&\s*/).map(x => x.trim());
+  parts.forEach(x => x && out.push(x));
+  if (alt) out.push(alt);
+
+  const n = parts[0] || bare;
+
+  const stripped = n.replace(/^(Mosteiro|Convento|Palácio|Castelo|Igreja|Museu|Parque Nacional|Serra|Praia|Cabo|Vale|Lagoa|Gruta|Cascata|Ponta|Ria|Reserva)\s+(d[aeo]s?\s+|d['’])?/i, '');
+  if (stripped && stripped !== n) out.push(stripped);
+
+  const ascii = n.normalize('NFD').replace(/[̀-ͯ]/g, '');
+  if (ascii !== n) out.push(ascii);
+
+  if (place.kind === 'monastery' && !/Monastery|Mosteiro/i.test(n)) out.push(n + ' Monastery');
+  if (place.kind === 'palace'    && !/Palace|Palácio/i.test(n))     out.push(n + ' Palace');
+  if (place.kind === 'island'    && !/^Ilha|Island/i.test(n))       out.push(n + ' Island');
+  if (place.kind === 'np'        && !/National Park$/i.test(n))     out.push(n + ' National Park');
+
+  out.push(n + ', Portugal', n + ' (Portugal)');
+  return out.filter((t, i) => t && out.indexOf(t) === i);
+}
+
+/* ---------- Morocco ----------
+
+   Arabic and Amazigh names reach Wikipedia through French
+   transliteration, which means ou for u, ch for sh, dj for j and
+   a floating definite article. The common swaps are tried in
+   both directions rather than guessed at once. */
+function photoTitlesMA(place){
+  const raw = String(place.name || '').trim();
+  const out = [];
+  try {
+    if (typeof MA_WIKI !== 'undefined' && MA_WIKI[place.id]) out.push(MA_WIKI[place.id]);
+  } catch(e){}
+
+  const paren = /^(.+?)\s*\(([^)]+)\)\s*$/.exec(raw);
+  const bare  = paren ? paren[1].trim() : raw;
+  const alt   = paren ? paren[2].trim() : '';
+
+  const parts = bare.split(/\s*&\s*/)
+    .map(x => x.replace(/^(the|les|la|le)\s+/i, '').trim());
+  parts.forEach(x => x && out.push(x));
+  if (alt) out.push(alt);
+
+  const n = parts[0] || bare;
+  const ascii = n.normalize('NFD').replace(/[̀-ͯ]/g, '');
+  if (ascii !== n) out.push(ascii);
+
+  /* The French transliteration swaps, each way. */
+  const swaps = [
+    [/ou/g, 'u'], [/u(?![aeiou])/g, 'ou'],
+    [/ch/g, 'sh'], [/sh/g, 'ch'],
+    [/\bEl[- ]/g, 'Al '], [/\bAl[- ]/g, 'El ']
+  ];
+  swaps.forEach(([re, to]) => {
+    const v = n.replace(re, to);
+    if (v !== n) out.push(v);
+  });
+
+  if (place.kind === 'kasbah' && !/Kasbah|Ksar/i.test(n))   out.push('Kasbah ' + n);
+  if (place.kind === 'np'     && !/National Park$/i.test(n)) out.push(n + ' National Park');
+  if (place.kind === 'dunes'  && !/^Erg/i.test(n))           out.push('Erg ' + n);
+  if (place.kind === 'medina' && !/Medina/i.test(n))         out.push('Medina of ' + n);
+
+  out.push(n + ', Morocco', n + ' (Morocco)');
+  return out.filter((t, i) => t && out.indexOf(t) === i);
+}
+
 function photoTitles(place){
   if (place && place.country === 'IT') return photoTitlesIT(place);
   if (place && place.country === 'CR') return photoTitlesCR(place);
@@ -366,6 +571,11 @@ function photoTitles(place){
   if (place && place.country === 'ES') return photoTitlesES(place);
   if (place && place.country === 'EG') return photoTitlesEG(place);
   if (place && place.country === 'IS') return photoTitlesIS(place);
+  if (place && place.country === 'MX') return photoTitlesMX(place);
+  if (place && place.country === 'PE') return photoTitlesPE(place);
+  if (place && place.country === 'FR') return photoTitlesFR(place);
+  if (place && place.country === 'PT') return photoTitlesPT(place);
+  if (place && place.country === 'MA') return photoTitlesMA(place);
   const st = STATE_FULL[place.abbr] || place.abbr;
   const n  = place.name;
   /* Shared name: qualify first, bare name only as a last resort. */

@@ -202,6 +202,86 @@
       mountIceland(page); view('iceland'); return;
     }
 
+    /* ---- Mexico ---- */
+    m = hash.match(/^\/mexico\/place\/(.+)$/);
+    if (m && typeof mountMxPlace === 'function'){
+      const pid = decodeURIComponent(m[1]);
+      if (typeof mxPlaceGet === 'function' && mxPlaceGet(pid)){
+        mountMxPlace(page, pid); view('mexico'); return;
+      }
+    }
+    m = hash.match(/^\/mexico\/region\/([A-Za-z]{3})$/);
+    if (m && typeof mountMxRegion === 'function'){
+      mountMxRegion(page, m[1].toUpperCase()); view('mexico'); return;
+    }
+    if (hash === '/mexico' && typeof mountMexico === 'function'){
+      mountMexico(page); view('mexico'); return;
+    }
+
+    /* ---- Peru ---- */
+    m = hash.match(/^\/peru\/place\/(.+)$/);
+    if (m && typeof mountPePlace === 'function'){
+      const pid = decodeURIComponent(m[1]);
+      if (typeof pePlaceGet === 'function' && pePlaceGet(pid)){
+        mountPePlace(page, pid); view('peru'); return;
+      }
+    }
+    m = hash.match(/^\/peru\/region\/([A-Za-z]{3})$/);
+    if (m && typeof mountPeRegion === 'function'){
+      mountPeRegion(page, m[1].toUpperCase()); view('peru'); return;
+    }
+    if (hash === '/peru' && typeof mountPeru === 'function'){
+      mountPeru(page); view('peru'); return;
+    }
+
+    /* ---- France ---- */
+    m = hash.match(/^\/france\/place\/(.+)$/);
+    if (m && typeof mountFrPlace === 'function'){
+      const pid = decodeURIComponent(m[1]);
+      if (typeof frPlaceGet === 'function' && frPlaceGet(pid)){
+        mountFrPlace(page, pid); view('france'); return;
+      }
+    }
+    m = hash.match(/^\/france\/region\/([A-Za-z]{3})$/);
+    if (m && typeof mountFrRegion === 'function'){
+      mountFrRegion(page, m[1].toUpperCase()); view('france'); return;
+    }
+    if (hash === '/france' && typeof mountFrance === 'function'){
+      mountFrance(page); view('france'); return;
+    }
+
+    /* ---- Portugal ---- */
+    m = hash.match(/^\/portugal\/place\/(.+)$/);
+    if (m && typeof mountPtPlace === 'function'){
+      const pid = decodeURIComponent(m[1]);
+      if (typeof ptPlaceGet === 'function' && ptPlaceGet(pid)){
+        mountPtPlace(page, pid); view('portugal'); return;
+      }
+    }
+    m = hash.match(/^\/portugal\/region\/([A-Za-z]{3})$/);
+    if (m && typeof mountPtRegion === 'function'){
+      mountPtRegion(page, m[1].toUpperCase()); view('portugal'); return;
+    }
+    if (hash === '/portugal' && typeof mountPortugal === 'function'){
+      mountPortugal(page); view('portugal'); return;
+    }
+
+    /* ---- Morocco ---- */
+    m = hash.match(/^\/morocco\/place\/(.+)$/);
+    if (m && typeof mountMaPlace === 'function'){
+      const pid = decodeURIComponent(m[1]);
+      if (typeof maPlaceGet === 'function' && maPlaceGet(pid)){
+        mountMaPlace(page, pid); view('morocco'); return;
+      }
+    }
+    m = hash.match(/^\/morocco\/region\/([A-Za-z]{3})$/);
+    if (m && typeof mountMaRegion === 'function'){
+      mountMaRegion(page, m[1].toUpperCase()); view('morocco'); return;
+    }
+    if (hash === '/morocco' && typeof mountMorocco === 'function'){
+      mountMorocco(page); view('morocco'); return;
+    }
+
     if (hash === '/map' && typeof mountMapPage === 'function'){
       mountMapPage(page); view('map'); return;
     }
