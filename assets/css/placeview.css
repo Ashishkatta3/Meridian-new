@@ -1,6 +1,17 @@
 /* ===========================================================
    PLACE PAGE LAYOUT
-   Shared by Italy, Costa Rica, India and Japan.
+
+   Shared by all twelve country sections and, for the jump bar,
+   by the American pages too.
+
+   A note on colours. This file once used --line, --fg and --bg,
+   which are defined nowhere in the project. An undefined var()
+   does not quietly fall back to something sensible: it makes the
+   whole declaration invalid, and the declaration is dropped. So
+   the jump bar had no border and no "you are here" state, and the
+   show more button had no border, on every country page in both
+   themes, and had since the bar was written. The names the rest
+   of the project uses are --rule, --ink and --panel.
    =========================================================== */
 
 /* ---------- jump bar ---------- */
@@ -18,20 +29,20 @@
   color: var(--muted);
   text-decoration: none;
   padding: 8px 12px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--rule);
   border-radius: 999px;
   white-space: nowrap;
   transition: color .15s, border-color .15s, background .15s;
 }
 .pv-jump a:hover,
 .pv-jump a:focus-visible{
-  color: var(--fg);
-  border-color: var(--fg);
+  color: var(--ink);
+  border-color: var(--ink);
 }
 .pv-jump a.is-here{
-  color: var(--bg);
-  background: var(--fg);
-  border-color: var(--fg);
+  color: var(--panel);
+  background: var(--ink);
+  border-color: var(--ink);
 }
 
 /* A jumped-to heading should not sit flush under a sticky header,
@@ -81,7 +92,7 @@
 
 /* ---------- live panel ---------- */
 .pv-live{
-  border: 1px solid var(--line);
+  border: 1px solid var(--rule);
   border-radius: 14px;
   padding: 18px 18px 16px;
   background: var(--card, transparent);
@@ -110,15 +121,15 @@
   text-transform: uppercase;
   color: var(--muted);
   background: transparent;
-  border: 1px solid var(--line);
+  border: 1px solid var(--rule);
   border-radius: 999px;
   cursor: pointer;
   transition: color .15s, border-color .15s;
 }
 .pv-more-btn:hover,
 .pv-more-btn:focus-visible{
-  color: var(--fg);
-  border-color: var(--fg);
+  color: var(--ink);
+  border-color: var(--ink);
 }
 
 /* On a phone the sticky column is off and the panel is just a

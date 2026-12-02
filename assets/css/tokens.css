@@ -33,6 +33,18 @@
   --want:      #2C8A80;
   --want-ink:  #04221F;
 
+  /* Warning and error.
+
+     These two were used in four places with a hardcoded #E3AC56 or
+     #c0564f as a var() fallback, and in a fifth with no fallback at
+     all, where the declaration was simply dropped and the caution
+     stripe on an alert had no colour. Worse, #E3AC56 is the DARK
+     theme's gold, so the three that did have a fallback were
+     painting a dark-theme colour onto the light one. Real tokens,
+     per theme, like everything else here. */
+  --gold:      #BE7F27;
+  --bad:       #B4443D;
+
   /* the map */
   --land:      #E7E1D2;
   --land-hi:   #DCD4C0;
@@ -71,6 +83,8 @@
     --been-ink:  #231703;
     --want:      #4FB3A8;
     --want-ink:  #04221F;
+    --gold:      #E3AC56;
+    --bad:       #E0756C;
 
     --land:      #1F2B28;
     --land-hi:   #28362F;
@@ -99,6 +113,8 @@
   --been-ink:  #231703;
   --want:      #4FB3A8;
   --want-ink:  #04221F;
+  --gold:      #E3AC56;
+  --bad:       #E0756C;
 
   --land:      #1F2B28;
   --land-hi:   #28362F;

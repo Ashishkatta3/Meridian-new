@@ -35,13 +35,30 @@
   object-fit: cover;
   object-position: center 55%;
 }
+/* Two ways of putting the photograph in: Italy and Costa Rica insert a
+   child <img>, every country from Japan onwards paints the hero's own
+   background instead. The rule above only reaches the first kind, so
+   without this one the second kind drew the file at its natural size,
+   anchored top left and tiled — which on a tall photograph showed a
+   corner of empty sky and nothing else. Same crop as the <img> path,
+   so the two routes are indistinguishable on screen. */
+.it-hero.is-on{
+  background-size: cover;
+  background-position: center 55%;
+  background-repeat: no-repeat;
+}
 /* No photograph at all: collapse rather than reserve 400px of empty
    beige. A place without a picture should look like a page without a
    picture, not like a page whose picture failed to load. */
 .it-hero.is-empty{
   display: none;
 }
-.it-hero-credit{
+/* The nine background-painted countries emit `it-hero-cr`, Italy and
+   Costa Rica emit `it-hero-credit`. Style both rather than renaming in
+   nine JavaScript files; an unstyled credit was rendering as bare text
+   dropped on top of the photograph. */
+.it-hero-credit,
+.it-hero-cr{
   position: absolute; right: 10px; bottom: 9px;
   font: 500 10px/1 var(--mono);
   letter-spacing: .06em;
@@ -51,7 +68,8 @@
   text-decoration: none;
   backdrop-filter: blur(4px);
 }
-.it-hero-credit:hover{ background: rgba(25,29,27,.78); }
+.it-hero-credit:hover,
+.it-hero-cr:hover{ background: rgba(25,29,27,.78); }
 
 @media (max-width: 640px){
   .it-hero{ height: 54vw; border-radius: var(--r-m); }

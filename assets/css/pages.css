@@ -9,28 +9,17 @@
 
 /* ---------- nav ----------
 
-   Thirteen countries and five utility links do not fit on one row
-   at a laptop width, and every country added makes it worse. So on
-   anything above the phone breakpoint the row scrolls sideways
-   rather than pushing the page wider, with a fade on the right to
-   say that it does. The links themselves are unchanged and every
-   one of them stays reachable. */
+   Thirteen countries and five utility links did not fit on one row
+   at a laptop width, and every country added made it worse. For a
+   while the row scrolled sideways to cope. The twelve country
+   links are one dropdown now, which leaves six items and no need
+   for that: the overflow it used has to go anyway, because an
+   overflow container clips any menu that tries to hang out of
+   it. */
 .nav{
   display: flex; align-items: center; gap: 4px; margin-left: 22px;
   flex: 1 1 auto; min-width: 0;
-  overflow-x: auto; overflow-y: hidden;
-  scrollbar-width: none; -ms-overflow-style: none;
-  /* The fade: a right-hand gradient that disappears once the row
-     is scrolled to its end, done with two background layers and
-     local attachment so no script is needed. */
-  background:
-    linear-gradient(to right, var(--bg) 40%, transparent) left center,
-    linear-gradient(to left,  var(--bg) 40%, transparent) right center;
-  background-size: 28px 100%, 28px 100%;
-  background-repeat: no-repeat;
-  background-attachment: local, local;
 }
-.nav::-webkit-scrollbar{ display: none; }
 .nav a{
   font: 500 13.5px/1 var(--sans); color: var(--muted); text-decoration: none;
   padding: 9px 13px; border-radius: 100px; border: 1px solid transparent;
@@ -40,21 +29,74 @@
 .nav a.is-on{ color: var(--ink); border-color: var(--rule); background: var(--panel); }
 .navbtn{ display: none; }
 
+/* ---------- the world dropdown ---------- */
+.nav-drop{ position: relative; }
+/* The caret, so that it reads as a menu before anyone hovers it. */
+.nav-drop > a::after{
+  content: ''; display: inline-block; vertical-align: middle;
+  width: 5px; height: 5px; margin-left: 7px; margin-top: -3px;
+  border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg); opacity: .6;
+}
+.nav-menu{
+  position: absolute; left: 0; top: calc(100% + 8px); z-index: 70;
+  min-width: 420px;
+  background: var(--panel); border: 1px solid var(--rule);
+  border-radius: var(--r-m); box-shadow: 0 18px 44px rgba(16,24,20,.16);
+  padding: 14px 16px 10px;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 2px 22px;
+}
+/* The gap between the link and the menu would close the menu on a
+   pointer crossing it, so it is bridged with a transparent strip
+   rather than by removing the gap, which looks cramped. */
+.nav-drop::after{
+  content: ''; position: absolute; left: 0; right: 0; top: 100%; height: 10px;
+}
+.nav-drop:not(.is-open)::after{ display: none; }
+.nav-menu-g{ padding-bottom: 8px; }
+.nav-menu-g h3{
+  margin: 0 0 3px; padding: 0 9px;
+  font: 500 9.5px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase;
+  color: var(--muted);
+}
+.nav-menu a{
+  display: block; padding: 7px 9px; border-radius: var(--r-s);
+  font-size: 13.5px; color: var(--ink-2);
+}
+.nav-menu a:hover{ background: var(--panel-2); color: var(--ink); }
+.nav-menu-all{
+  grid-column: 1 / -1; margin-top: 2px; border-top: 1px solid var(--rule-soft);
+  padding-top: 10px !important; font-weight: 600 !important; color: var(--ink) !important;
+}
+
 @media (max-width: 760px){
   .nav{
     position: absolute; left: 0; right: 0; top: 100%;
     flex-direction: column; align-items: stretch; gap: 0; margin: 0;
     background: var(--panel); border-bottom: 1px solid var(--rule);
     padding: 6px 20px 12px; z-index: 40;
-    /* The phone menu stacks and scrolls vertically, so the
-       sideways scrolling and its fade are undone here. */
-    flex: 0 1 auto; overflow-x: visible; overflow-y: auto;
-    max-height: calc(100vh - 64px); background-image: none;
+    flex: 0 1 auto; overflow-y: auto;
+    max-height: calc(100vh - 64px);
   }
   .nav:not(.is-open){ display: none; }
   .nav a{ padding: 13px 10px; border-radius: var(--r-s); font-size: 15px; }
   .navbtn{ display: inline-block; }
   .top{ position: relative; }
+
+  /* On a phone the bar is already a vertical list, so a floating
+     menu on top of it would be a panel over a panel. The countries
+     are simply part of the list, indented under their heading. */
+  .nav-drop{ position: static; }
+  .nav-drop > a::after{ display: none; }
+  .nav-menu{
+    position: static; display: block !important; min-width: 0;
+    border: 0; box-shadow: none; background: none; padding: 0 0 6px 10px;
+    border-left: 2px solid var(--rule-soft); margin: 2px 0 6px 10px;
+    border-radius: 0;
+  }
+  .nav-menu-g{ padding-bottom: 2px; }
+  .nav-menu a{ padding: 10px 8px; font-size: 14px; }
+  .nav-menu-all{ display: none; }
 }
 
 /* ---------- shared page shell ---------- */
@@ -657,7 +699,7 @@
   background: var(--panel); border: 2px dashed var(--faint); opacity: .85;
   box-shadow: none;
 }
-.tm-pin.is-on{ transform: scale(1.32); background: var(--gold, #E3AC56); z-index: 900; }
+.tm-pin.is-on{ transform: scale(1.32); background: var(--gold); z-index: 900; }
 .tm-pin.is-food{ background: #C97B4E; }
 .tm-pin.is-stay{ background: #9C8BD6; }
 
@@ -797,7 +839,7 @@
   color: var(--faint); }
 .pg-tot.is-warn b{ color: #C45B5B; }
 .pg-tot.is-warn span{ color: #C45B5B; }
-.pg-tot.is-note b{ font-size: 13px; color: var(--gold, #E3AC56); }
+.pg-tot.is-note b{ font-size: 13px; color: var(--gold); }
 .pg-tot-src{ flex: 1 0 100%; margin: 4px 0 0; font: 400 11px/1.5 var(--sans); color: var(--faint); }
 
 .pg-split{ display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 18px; align-items: start; }
@@ -866,7 +908,7 @@
   background: transparent; border: 1px dashed var(--rule); border-radius: 100px;
   color: var(--muted); font: 500 11.5px/1 var(--sans); padding: 9px 14px; transition: all .14s;
 }
-.tr-clear:hover{ border-style: solid; border-color: var(--gold, #E3AC56); color: var(--ink); }
+.tr-clear:hover{ border-style: solid; border-color: var(--gold); color: var(--ink); }
 
 /* location, asked for rather than taken */
 .hm-near{
@@ -991,13 +1033,13 @@
 .pg-stop.is-repeat .pg-stop-n::after{
   content: 'again'; margin-left: 7px;
   font: 500 8.5px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase;
-  color: var(--gold, #E3AC56);
+  color: var(--gold);
 }
 /* the "again" tag needs something to hang on when a card has no number */
 .pg-stop.is-repeat .pg-stop-tx b::after{
   content: 'again'; margin-left: 8px; vertical-align: middle;
   font: 500 8.5px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase;
-  color: var(--gold, #E3AC56); border: 1px solid currentColor;
+  color: var(--gold); border: 1px solid currentColor;
   border-radius: 100px; padding: 3px 6px;
 }
 
@@ -1134,17 +1176,17 @@
   color: var(--muted);
   text-align: left;
 }
-.pl-dates-toggle b{ color: var(--fg); font-weight: 500; }
+.pl-dates-toggle b{ color: var(--ink); font-weight: 500; }
 .pl-dates-toggle i{
   font: 500 10px/1 var(--mono);
   letter-spacing: .1em;
   text-transform: uppercase;
   color: var(--muted);
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid var(--rule);
   font-style: normal;
 }
 .pl-dates-toggle:hover i,
-.pl-dates-toggle:focus-visible i{ color: var(--fg); border-color: var(--fg); }
+.pl-dates-toggle:focus-visible i{ color: var(--ink); border-color: var(--ink); }
 .pl-dates-none{ color: var(--faint); }
 
 .pl-dates-edit{
@@ -1154,7 +1196,7 @@
   gap: 12px;
   margin-top: 14px;
   padding: 16px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--rule);
   border-radius: 12px;
 }
 .pl-dates-edit label{
@@ -1168,19 +1210,19 @@
 }
 .pl-dates-edit input[type="date"]{
   font: 400 14px/1 var(--sans);
-  color: var(--fg);
-  background: var(--bg);
-  border: 1px solid var(--line);
+  color: var(--ink);
+  background: var(--panel);
+  border: 1px solid var(--rule);
   border-radius: 8px;
   padding: 9px 10px;
   min-width: 160px;
 }
-.pl-dates-edit input[type="date"]:focus-visible{ border-color: var(--fg); outline: none; }
+.pl-dates-edit input[type="date"]:focus-visible{ border-color: var(--ink); outline: none; }
 .pl-dates-msg{
   flex-basis: 100%;
   margin: 0;
   font: 400 12px/1.5 var(--sans);
-  color: var(--bad, #c0564f);
+  color: var(--bad);
 }
 
 /* the calendar date beside a day heading */
@@ -1209,18 +1251,74 @@
   cursor: pointer;
   font: 400 13px/1.5 var(--sans);
   color: var(--muted);
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid var(--rule);
 }
 .ac-link:hover,
-.ac-link:focus-visible{ color: var(--fg); border-color: var(--fg); }
+.ac-link:focus-visible{ color: var(--ink); border-color: var(--ink); }
 
 .ac-reset{
   margin-top: 16px;
   padding-top: 16px;
-  border-top: 1px solid var(--line);
+  border-top: 1px solid var(--rule);
 }
 .ac-reset label{ display: block; }
 
 /* The recovery page has one form rather than two, so it should not
    stretch across a wide screen. */
 .ac-cols-one{ grid-template-columns: minmax(0, 420px) !important; }
+
+/* ---------- what the dates mean ----------
+
+   Sits under the date row in the planner. Three tiers, and only
+   the warning tier is coloured: a panel where everything is
+   highlighted says nothing, and the point of this one is that the
+   two lines that would change a booking stand out from the six
+   that are merely interesting. */
+.pl-season{ margin-top: 16px; }
+.pl-season-h{
+  margin: 0 0 10px;
+  display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;
+  font: 500 10px/1 var(--mono); letter-spacing: .11em; text-transform: uppercase;
+  color: var(--muted);
+}
+.pl-season-wait{
+  font: 400 10px/1 var(--mono); letter-spacing: .06em;
+  text-transform: none; color: var(--faint);
+}
+.pl-season-l{
+  list-style: none; margin: 0; padding: 0;
+  display: grid; gap: 1px;
+  background: var(--rule-soft);
+  border: 1px solid var(--rule-soft);
+  border-radius: var(--r-m);
+  overflow: hidden;
+}
+.pl-season-i{
+  background: var(--panel);
+  padding: 12px 15px 13px;
+  display: grid; gap: 4px;
+  /* The tier stripe, drawn inside the padding rather than as a
+     border so that the rows stay flush with one another. */
+  box-shadow: inset 3px 0 0 var(--rule-soft);
+}
+.pl-season-i.is-warn{ box-shadow: inset 3px 0 0 var(--been); }
+.pl-season-i.is-good{ box-shadow: inset 3px 0 0 var(--want); }
+.pl-season-i b{
+  font: 600 14px/1.3 var(--sans); color: var(--ink);
+  display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap;
+}
+/* Which country the note is about, shown only on a trip that
+   visits more than one. */
+.pl-season-i b i{
+  font: 500 9.5px/1 var(--mono); letter-spacing: .09em; text-transform: uppercase;
+  color: var(--muted); font-style: normal;
+}
+.pl-season-i p{
+  margin: 0; max-width: 72ch;
+  font: 400 14px/1.55 var(--sans); color: var(--ink-2);
+}
+
+@media (max-width: 560px){
+  .pl-season-i{ padding: 11px 13px 12px; }
+  .pl-season-i p{ font-size: 13.5px; }
+}

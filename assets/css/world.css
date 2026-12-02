@@ -1,0 +1,137 @@
+/* ===========================================================
+   THE WORLD PAGE
+
+   A map and a list of the same twelve countries, which have to
+   agree with each other at a glance. The site's two meaning
+   colours do that: gold for been, teal for want to go, exactly as
+   they are used on a place page, on the United States map and in
+   the planner. They are used identically here on a path, on a card
+   border and on a button, and they are the only colours on the
+   page that mean anything, which is why nothing else is
+   coloured.
+   =========================================================== */
+
+.wd .pg-head{ align-items: flex-end; }
+
+/* ---------- the tally ---------- */
+.wd-tally{
+  display: flex; gap: 26px; flex-wrap: wrap;
+  margin-left: auto; padding-left: 20px;
+}
+.wd-tally span{
+  display: grid; gap: 3px;
+  font: 500 10px/1 var(--mono); letter-spacing: .09em; text-transform: uppercase;
+  color: var(--muted);
+}
+.wd-tally b{ font: 600 26px/1 var(--sans); color: var(--ink); letter-spacing: -.01em; }
+
+/* ---------- the map ---------- */
+.wd-map-wrap{
+  margin-top: 22px;
+  background: var(--panel-2);
+  border: 1px solid var(--rule-soft);
+  border-radius: var(--r-l);
+  overflow: hidden;
+  /* The map arrives after the page, so the band holds its height
+     from the first paint and the list below never jumps. The ratio
+     is the projection's own, 1000 by 492. */
+  aspect-ratio: 1000 / 492;
+  display: grid; place-items: center;
+}
+.wd-map{ display: block; width: 100%; height: 100%; }
+.wd-map-wait{
+  margin: 0; font: 500 12px/1 var(--mono); letter-spacing: .06em;
+  color: var(--muted); text-align: center; padding: 0 20px;
+}
+
+.wd-sea{ fill: var(--panel); stroke: var(--rule-soft); stroke-width: 1; }
+.wd-grat{ fill: none; stroke: var(--rule-soft); stroke-width: .6; opacity: .75; }
+/* Everywhere not in the atlas yet: present, so the countries that
+   are read as part of a world rather than as shapes floating in a
+   void, but quiet enough that they never compete. */
+.wd-rest{ fill: var(--rule-soft); stroke: none; opacity: .85; }
+
+/* An unmarked country still has to read as one of the twelve
+   against the backdrop behind it, so it is a full step lighter
+   than the land around it rather than a shade. */
+.wd-ct{
+  fill: var(--ink-2); stroke: var(--panel); stroke-width: .8;
+  cursor: pointer; transition: fill .16s;
+}
+.wd-ct:hover{ fill: var(--ink); }
+.wd-ct.is-been{ fill: var(--been); }
+.wd-ct.is-want{ fill: var(--want); }
+/* The United States: drawn so North America is not a hole, but a
+   shade back, because this page is about everywhere else. */
+.wd-ct.is-home{ fill: var(--faint); opacity: .75; }
+.wd-ct.is-home:hover{ opacity: 1; }
+
+/* The discs that make Costa Rica and Iceland clickable. Invisible,
+   but they take the pointer, so they sit above the shapes. */
+.wd-hit{ fill: transparent; cursor: pointer; }
+.wd-hit:hover + .wd-hit{ fill: transparent; }
+
+/* ---------- the list ---------- */
+.wd-src{ margin-top: 9px; }
+
+.wd-cont{ margin-top: 34px; }
+.wd-cont h2{
+  margin: 0 0 13px; padding-bottom: 9px;
+  border-bottom: 1px solid var(--rule-soft);
+  font: 500 10.5px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase;
+  color: var(--muted);
+}
+.wd-grid{
+  display: grid; gap: 12px;
+  grid-template-columns: repeat(auto-fill, minmax(248px, 1fr));
+}
+
+.wd-c{
+  border: 1px solid var(--rule-soft); border-radius: var(--r-m);
+  background: var(--panel); padding: 15px 16px 13px;
+  display: grid; gap: 11px; align-content: start;
+  transition: border-color .16s, box-shadow .16s, background .16s;
+}
+.wd-c.is-been{ border-color: var(--been); }
+.wd-c.is-want{ border-color: var(--want); }
+/* A country arrived at by clicking the map: a brief ring, so the
+   eye lands on the right card after the scroll. */
+.wd-c.is-found{ box-shadow: 0 0 0 3px var(--faint); }
+
+.wd-c-go{ text-decoration: none; display: grid; gap: 4px; }
+.wd-c-go b{ font: 600 17.5px/1.2 var(--sans); color: var(--ink); }
+.wd-c-go:hover b{ text-decoration: underline; text-underline-offset: 3px; }
+.wd-c-go i{
+  font: 500 10px/1.3 var(--mono); letter-spacing: .07em; text-transform: uppercase;
+  color: var(--muted); font-style: normal;
+}
+
+.wd-c-marks{ display: flex; gap: 6px; }
+.wd-m{
+  flex: 1 1 0; appearance: none; cursor: pointer;
+  border: 1px solid var(--rule); background: var(--panel-2); color: var(--muted);
+  border-radius: 100px; padding: 8px 10px;
+  font: 500 11px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase;
+  transition: background .16s, color .16s, border-color .16s;
+}
+.wd-m:hover{ color: var(--ink); border-color: var(--faint); }
+/* The site keeps an ink colour for each of the two accents, chosen
+   to stay readable on it in both themes; a flat white here went
+   grey against the gold. */
+.wd-m.is-on{ border-color: transparent; }
+.wd-m[data-mark="been"].is-on{ background: var(--been); color: var(--been-ink); }
+.wd-m[data-mark="want"].is-on{ background: var(--want); color: var(--want-ink); }
+
+.wd-c-in{
+  margin: 0; font: 500 10px/1.4 var(--mono); letter-spacing: .06em;
+  text-transform: uppercase; color: var(--muted);
+}
+
+@media (max-width: 760px){
+  .wd-tally{ margin-left: 0; padding-left: 0; margin-top: 14px; gap: 20px; }
+  .wd-tally b{ font-size: 21px; }
+  .wd-grid{ grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 9px; }
+  .wd-c{ padding: 13px 13px 11px; gap: 9px; }
+  .wd-c-go b{ font-size: 15.5px; }
+  .wd-m{ padding: 7px 6px; font-size: 10px; letter-spacing: .05em; }
+}
