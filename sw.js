@@ -34,7 +34,7 @@
    caches are named from it, so a new version cannot read an old
    shell — the bug where a phone holds one new file next to one old
    one is impossible by construction here. */
-const VERSION = 'v38';
+const VERSION = 'v39';
 
 const SHELL  = 'meridian-shell-'  + VERSION;
 const DATA   = 'meridian-data-'   + VERSION;
@@ -62,6 +62,7 @@ const SHELL_FILES = [
   'assets/css/sheet.css',
   'assets/css/italy.css',
   'assets/css/placeview.css',
+  'assets/css/world.css',
 
   'assets/js/core/config.js',
   'assets/js/core/auth.js',
@@ -122,12 +123,16 @@ const SHELL_FILES = [
   'assets/js/pages/fr.js',
   'assets/js/pages/pt.js',
   'assets/js/pages/ma.js',
+  'assets/js/pages/world.js',
 
 
-  /* Country data. The guide files are deliberately absent: they
-     are fetched on demand by core/lazy.js and land in the data
-     cache through the normal fetch handler, so a visitor who
-     never opens India never downloads half a megabyte of it. */
+  /* Country data. The guide files are deliberately absent, and so
+     is assets/js/map/world.js: all of them are fetched on demand by
+     core/lazy.js and land in the data cache through the normal
+     fetch handler, so a visitor who never opens India never
+     downloads half a megabyte of it, and one who never opens the
+     world page never downloads a quarter of a megabyte of Natural
+     Earth outlines. */
   'assets/js/data/italy.places.js',
   'assets/js/data/cr.places.js',
   'assets/js/data/in.places.js',
@@ -140,6 +145,8 @@ const SHELL_FILES = [
   'assets/js/data/fr.places.js',
   'assets/js/data/pt.places.js',
   'assets/js/data/ma.places.js',
+  'assets/js/core/atlas.js',
+  'assets/js/core/season.js',
 
   'assets/js/app.js',
   'assets/js/core/router.js'

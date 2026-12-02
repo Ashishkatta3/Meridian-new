@@ -19,7 +19,7 @@
 <!-- Installable: on a phone this adds Meridian to the home screen and it
      opens without browser chrome, which with the service worker below
      means it works in a canyon with no signal. -->
-<link rel="manifest" href="manifest.webmanifest?v=38">
+<link rel="manifest" href="manifest.webmanifest?v=39">
 <meta name="theme-color" content="#F7F5EF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#11140F" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -29,15 +29,16 @@
 
 <!-- Stylesheets are split by concern. Bump ?v= on every deploy or a
      phone will hold an old copy of one file next to a new copy of another. -->
-<link rel="stylesheet" href="assets/css/tokens.css?v=38">
-<link rel="stylesheet" href="assets/css/base.css?v=38">
-<link rel="stylesheet" href="assets/css/map.css?v=38">
-<link rel="stylesheet" href="assets/css/place.css?v=38">
-<link rel="stylesheet" href="assets/css/home.css?v=38">
-<link rel="stylesheet" href="assets/css/pages.css?v=38">
-<link rel="stylesheet" href="assets/css/sheet.css?v=38">
-<link rel="stylesheet" href="assets/css/italy.css?v=38">
-<link rel="stylesheet" href="assets/css/placeview.css?v=38">
+<link rel="stylesheet" href="assets/css/tokens.css?v=39">
+<link rel="stylesheet" href="assets/css/base.css?v=39">
+<link rel="stylesheet" href="assets/css/map.css?v=39">
+<link rel="stylesheet" href="assets/css/place.css?v=39">
+<link rel="stylesheet" href="assets/css/home.css?v=39">
+<link rel="stylesheet" href="assets/css/pages.css?v=39">
+<link rel="stylesheet" href="assets/css/sheet.css?v=39">
+<link rel="stylesheet" href="assets/css/italy.css?v=39">
+<link rel="stylesheet" href="assets/css/placeview.css?v=39">
+<link rel="stylesheet" href="assets/css/world.css?v=39">
 </head>
 <body>
 
@@ -50,18 +51,18 @@
   <nav class="nav" id="nav">
     <a href="#/"        data-nav="home">Home</a>
     <a href="#/map"     data-nav="map">The map</a>
-    <a href="#/italy"   data-nav="italy">Italy</a>
-    <a href="#/costarica" data-nav="costarica">Costa Rica</a>
-    <a href="#/india"   data-nav="india">India</a>
-    <a href="#/japan"   data-nav="japan">Japan</a>
-    <a href="#/spain"   data-nav="spain">Spain</a>
-    <a href="#/egypt"   data-nav="egypt">Egypt</a>
-    <a href="#/iceland" data-nav="iceland">Iceland</a>
-    <a href="#/mexico" data-nav="mexico">Mexico</a>
-    <a href="#/peru" data-nav="peru">Peru</a>
-    <a href="#/france" data-nav="france">France</a>
-    <a href="#/portugal" data-nav="portugal">Portugal</a>
-    <a href="#/morocco" data-nav="morocco">Morocco</a>
+
+    <!-- Twelve country links used to sit here, one each, which did
+         not fit on a laptop and pushed every page into horizontal
+         scroll. They are now behind one dropdown, and the menu it
+         opens is built from the atlas registry by app.js so that
+         adding a country does not mean editing this file. -->
+    <div class="nav-drop" id="navWorld">
+      <a href="#/world" data-nav="world" id="navWorldLink"
+         aria-haspopup="true" aria-expanded="false" aria-controls="navWorldMenu">The world</a>
+      <div class="nav-menu" id="navWorldMenu" hidden></div>
+    </div>
+
     <a href="#/trips"   data-nav="trips">Trips</a>
     <a href="#/planner" data-nav="planner">Plan a trip</a>
     <a href="#/account" data-nav="account" id="acLink">Account</a>
@@ -139,19 +140,12 @@
   <nav class="foot-cols" aria-label="Footer">
     <div>
       <h2>Explore</h2>
-      <a href="#/map">The map</a>
-      <a href="#/italy">Italy</a>
-      <a href="#/costarica">Costa Rica</a>
-      <a href="#/india">India</a>
-      <a href="#/japan">Japan</a>
-      <a href="#/spain">Spain</a>
-      <a href="#/egypt">Egypt</a>
-      <a href="#/iceland">Iceland</a>
-      <a href="#/mexico">Mexico</a>
-      <a href="#/peru">Peru</a>
-      <a href="#/france">France</a>
-      <a href="#/portugal">Portugal</a>
-      <a href="#/morocco">Morocco</a>
+      <a href="#/map">The United States</a>
+      <a href="#/world">The world</a>
+      <!-- The twelve country links are filled in here by app.js from
+           the atlas registry, so a new country appears in the footer
+           without this file being touched. -->
+      <span id="footWorld"></span>
       <a href="#/">Place of the week</a>
       <a href="#/trips">Bucket list</a>
     </div>
@@ -181,98 +175,107 @@
 
 <!-- Load order matters: vocabulary, then data, then the pieces that
      read it, then boot. geo.us.js is generated; the rest is hand-edited. -->
-<script src="assets/js/data/taxonomy.js?v=38"></script>
-<script src="assets/js/data/places.js?v=38"></script>
-<script src="assets/js/data/spots.js?v=38"></script>
-<script src="assets/js/data/food.js?v=38"></script>
-<script src="assets/js/data/info.js?v=38"></script>
-<script src="assets/js/data/photos.js?v=38"></script>
-<script src="assets/js/data/roadtrips.js?v=38"></script>
-<script src="assets/js/data/bucket.js?v=38"></script>
-<script src="assets/js/data/longform.cities.js?v=38"></script>
-<script src="assets/js/data/longform.parks.js?v=38"></script>
-<script src="assets/js/data/longform.js?v=38"></script>
-<script src="assets/js/data/geo.us.js?v=38"></script>
-<script src="assets/js/data/italy.places.js?v=38"></script>
-<script src="assets/js/data/cr.places.js?v=38"></script>
-<script src="assets/js/data/in.places.js?v=38"></script>
-<script src="assets/js/data/jp.places.js?v=38"></script>
-<script src="assets/js/data/es.places.js?v=38"></script>
-<script src="assets/js/data/eg.places.js?v=38"></script>
-<script src="assets/js/data/is.places.js?v=38"></script>
-<script src="assets/js/data/mx.places.js?v=38"></script>
-<script src="assets/js/data/pe.places.js?v=38"></script>
-<script src="assets/js/data/fr.places.js?v=38"></script>
-<script src="assets/js/data/pt.places.js?v=38"></script>
-<script src="assets/js/data/ma.places.js?v=38"></script>
+<script src="assets/js/data/taxonomy.js?v=39"></script>
+<script src="assets/js/data/places.js?v=39"></script>
+<script src="assets/js/data/spots.js?v=39"></script>
+<script src="assets/js/data/food.js?v=39"></script>
+<script src="assets/js/data/info.js?v=39"></script>
+<script src="assets/js/data/photos.js?v=39"></script>
+<script src="assets/js/data/roadtrips.js?v=39"></script>
+<script src="assets/js/data/bucket.js?v=39"></script>
+<script src="assets/js/data/longform.cities.js?v=39"></script>
+<script src="assets/js/data/longform.parks.js?v=39"></script>
+<script src="assets/js/data/longform.js?v=39"></script>
+<script src="assets/js/data/geo.us.js?v=39"></script>
+<script src="assets/js/data/italy.places.js?v=39"></script>
+<script src="assets/js/data/cr.places.js?v=39"></script>
+<script src="assets/js/data/in.places.js?v=39"></script>
+<script src="assets/js/data/jp.places.js?v=39"></script>
+<script src="assets/js/data/es.places.js?v=39"></script>
+<script src="assets/js/data/eg.places.js?v=39"></script>
+<script src="assets/js/data/is.places.js?v=39"></script>
+<script src="assets/js/data/mx.places.js?v=39"></script>
+<script src="assets/js/data/pe.places.js?v=39"></script>
+<script src="assets/js/data/fr.places.js?v=39"></script>
+<script src="assets/js/data/pt.places.js?v=39"></script>
+<script src="assets/js/data/ma.places.js?v=39"></script>
 
-<!-- The seven guide files (Italy, Costa Rica, India, Japan, Spain,
-     Egypt and Iceland: several megabytes of prose between them) are
-     NOT loaded here. core/lazy.js fetches each one the first time a
-     place page for that country is opened, and the country index
-     warms it in the background. -->
+<!-- One registry over all thirteen place tables, so that search, the
+     planner, trips and the world page can work across the whole
+     atlas instead of seeing only the United States. It goes after
+     every *.places.js file, because those are what it registers, and
+     before search.js and stops.js, which read the atlas through it
+     rather than naming each country's globals themselves. -->
+<script src="assets/js/core/atlas.js?v=39"></script>
 
-<script src="assets/js/core/lazy.js?v=38"></script>
-<script src="assets/js/core/placeview.js?v=38"></script>
-<script src="assets/js/core/config.js?v=38"></script>
-<script src="assets/js/core/auth.js?v=38"></script>
-<script src="assets/js/core/sun.js?v=38"></script>
-<script src="assets/js/core/events.js?v=38"></script>
-<script src="assets/js/core/search.js?v=38"></script>
-<script src="assets/js/core/state.js?v=38"></script>
-<script src="assets/js/core/geo.js?v=38"></script>
-<script src="assets/js/core/tags.js?v=38"></script>
-<script src="assets/js/core/itin.js?v=38"></script>
-<script src="assets/js/core/stops.js?v=38"></script>
-<script src="assets/js/core/pick.js?v=38"></script>
-<script src="assets/js/core/trips.js?v=38"></script>
-<script src="assets/js/core/cloud.js?v=38"></script>
-<script src="assets/js/core/share.js?v=38"></script>
-<script src="assets/js/core/photos.js?v=38"></script>
-<script src="assets/js/core/live.js?v=38"></script>
-<script src="assets/js/core/italy.live.js?v=38"></script>
-<script src="assets/js/core/cr.live.js?v=38"></script>
-<script src="assets/js/core/in.live.js?v=38"></script>
-<script src="assets/js/core/jp.live.js?v=38"></script>
-<script src="assets/js/core/livekit.js?v=38"></script>
-<script src="assets/js/core/es.live.js?v=38"></script>
-<script src="assets/js/core/eg.live.js?v=38"></script>
-<script src="assets/js/core/is.live.js?v=38"></script>
-<script src="assets/js/core/mx.live.js?v=38"></script>
-<script src="assets/js/core/pe.live.js?v=38"></script>
-<script src="assets/js/core/fr.live.js?v=38"></script>
-<script src="assets/js/core/pt.live.js?v=38"></script>
-<script src="assets/js/core/ma.live.js?v=38"></script>
-<script src="assets/js/core/offline.js?v=38"></script>
+<!-- The twelve guide files (several megabytes of prose between them)
+     are NOT loaded here. core/lazy.js fetches each one the first
+     time a place page for that country is opened, and the country
+     index warms it in the background. -->
 
-<script src="assets/js/map/icons.js?v=38"></script>
-<script src="assets/js/map/usmap.js?v=38"></script>
-<script src="assets/js/map/mini.js?v=38"></script>
-<script src="assets/js/map/tiles.js?v=38"></script>
+<script src="assets/js/core/lazy.js?v=39"></script>
+<script src="assets/js/core/placeview.js?v=39"></script>
+<script src="assets/js/core/config.js?v=39"></script>
+<script src="assets/js/core/auth.js?v=39"></script>
+<script src="assets/js/core/sun.js?v=39"></script>
+<script src="assets/js/core/events.js?v=39"></script>
+<script src="assets/js/core/search.js?v=39"></script>
+<script src="assets/js/core/state.js?v=39"></script>
+<script src="assets/js/core/geo.js?v=39"></script>
+<script src="assets/js/core/tags.js?v=39"></script>
+<script src="assets/js/core/itin.js?v=39"></script>
+<script src="assets/js/core/stops.js?v=39"></script>
+<script src="assets/js/core/pick.js?v=39"></script>
+<script src="assets/js/core/trips.js?v=39"></script>
+<script src="assets/js/core/cloud.js?v=39"></script>
+<script src="assets/js/core/share.js?v=39"></script>
+<script src="assets/js/core/photos.js?v=39"></script>
+<script src="assets/js/core/live.js?v=39"></script>
+<script src="assets/js/core/italy.live.js?v=39"></script>
+<script src="assets/js/core/cr.live.js?v=39"></script>
+<script src="assets/js/core/in.live.js?v=39"></script>
+<script src="assets/js/core/jp.live.js?v=39"></script>
+<script src="assets/js/core/livekit.js?v=39"></script>
+<script src="assets/js/core/season.js?v=39"></script>
+<script src="assets/js/core/es.live.js?v=39"></script>
+<script src="assets/js/core/eg.live.js?v=39"></script>
+<script src="assets/js/core/is.live.js?v=39"></script>
+<script src="assets/js/core/mx.live.js?v=39"></script>
+<script src="assets/js/core/pe.live.js?v=39"></script>
+<script src="assets/js/core/fr.live.js?v=39"></script>
+<script src="assets/js/core/pt.live.js?v=39"></script>
+<script src="assets/js/core/ma.live.js?v=39"></script>
+<script src="assets/js/core/offline.js?v=39"></script>
 
-<script src="assets/js/pages/place.js?v=38"></script>
-<script src="assets/js/pages/home.js?v=38"></script>
-<script src="assets/js/pages/planner.js?v=38"></script>
-<script src="assets/js/pages/trips.js?v=38"></script>
-<script src="assets/js/pages/states.js?v=38"></script>
-<script src="assets/js/pages/account.js?v=38"></script>
-<script src="assets/js/pages/recover.js?v=38"></script>
-<script src="assets/js/pages/welcome.js?v=38"></script>
-<script src="assets/js/pages/sheet.js?v=38"></script>
-<script src="assets/js/pages/italy.js?v=38"></script>
-<script src="assets/js/pages/cr.js?v=38"></script>
-<script src="assets/js/pages/in.js?v=38"></script>
-<script src="assets/js/pages/jp.js?v=38"></script>
-<script src="assets/js/pages/es.js?v=38"></script>
-<script src="assets/js/pages/eg.js?v=38"></script>
-<script src="assets/js/pages/is.js?v=38"></script>
-<script src="assets/js/pages/mx.js?v=38"></script>
-<script src="assets/js/pages/pe.js?v=38"></script>
-<script src="assets/js/pages/fr.js?v=38"></script>
-<script src="assets/js/pages/pt.js?v=38"></script>
-<script src="assets/js/pages/ma.js?v=38"></script>
+<script src="assets/js/map/icons.js?v=39"></script>
+<script src="assets/js/map/usmap.js?v=39"></script>
+<script src="assets/js/map/mini.js?v=39"></script>
+<script src="assets/js/map/tiles.js?v=39"></script>
 
-<script src="assets/js/app.js?v=38"></script>
-<script src="assets/js/core/router.js?v=38"></script>
+<script src="assets/js/pages/place.js?v=39"></script>
+<script src="assets/js/pages/home.js?v=39"></script>
+<script src="assets/js/pages/planner.js?v=39"></script>
+<script src="assets/js/pages/trips.js?v=39"></script>
+<script src="assets/js/pages/states.js?v=39"></script>
+<script src="assets/js/pages/account.js?v=39"></script>
+<script src="assets/js/pages/recover.js?v=39"></script>
+<script src="assets/js/pages/welcome.js?v=39"></script>
+<script src="assets/js/pages/sheet.js?v=39"></script>
+<script src="assets/js/pages/italy.js?v=39"></script>
+<script src="assets/js/pages/cr.js?v=39"></script>
+<script src="assets/js/pages/in.js?v=39"></script>
+<script src="assets/js/pages/jp.js?v=39"></script>
+<script src="assets/js/pages/es.js?v=39"></script>
+<script src="assets/js/pages/eg.js?v=39"></script>
+<script src="assets/js/pages/is.js?v=39"></script>
+<script src="assets/js/pages/mx.js?v=39"></script>
+<script src="assets/js/pages/pe.js?v=39"></script>
+<script src="assets/js/pages/fr.js?v=39"></script>
+<script src="assets/js/pages/pt.js?v=39"></script>
+<script src="assets/js/pages/ma.js?v=39"></script>
+<script src="assets/js/pages/world.js?v=39"></script>
+
+<script src="assets/js/app.js?v=39"></script>
+<script src="assets/js/core/router.js?v=39"></script>
 </body>
 </html>

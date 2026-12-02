@@ -68,7 +68,37 @@ function loadData(){
   }
   if (!g.PLACES) throw new Error('places.js did not yield PLACES');
   g.PHOTOS = g.PHOTOS || {};
+  mergeItaly(g);
   return g;
+}
+
+/* ---------- the Italian atlas ----------
+
+   Kept in its own namespace at runtime so nothing there can reach the
+   US map. Merged here, because both atlases write into the same
+   photos.js and the ids cannot collide: US regions are two letters,
+   Italian ones are three.
+
+   The practical effect is that a file named "CAM-positano.jpg" or
+   "LAZ-rome.jpg" is matched and imported exactly like a US one, and
+   --verify reports on both. */
+function mergeItaly(g){
+  const p = path.join(DATA, 'italy.places.js');
+  if (!fs.existsSync(p)) return;
+  const it = {};
+  try {
+    new Function('g', fs.readFileSync(p, 'utf8') + '\n'
+      + 'try{ g.IT_PLACES = IT_PLACES }catch(e){}\n'
+      + 'try{ g.itPlaceGet = itPlaceGet }catch(e){}\n'
+      + 'try{ g.IT_REGIONS = IT_REGIONS }catch(e){}')(it);
+  } catch(e){ return; }
+  if (!it.IT_PLACES || typeof it.itPlaceGet !== 'function') return;
+
+  Object.keys(it.IT_PLACES).forEach(id => { g.PLACES[id] = it.IT_PLACES[id]; });
+  const usGet = g.placeGet;
+  g.placeGet = id => it.IT_PLACES[id] ? it.itPlaceGet(id) : usGet(id);
+  g.italyCount = Object.keys(it.IT_PLACES).length;
+  g.IT_REGIONS = it.IT_REGIONS || {};
 }
 
 /* ===========================================================

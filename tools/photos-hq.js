@@ -91,7 +91,59 @@ function loadData(){
   }
   if (!g.PLACES) throw new Error('places.js did not yield PLACES');
   g.PHOTOS = g.PHOTOS || {};
+  mergeItaly(g);
   return g;
+}
+
+/* ---------- the Italian atlas ----------
+
+   At runtime Italy is kept in its own namespace so that nothing there
+   can reach the US map, the US search index or the planner. For these
+   tools the opposite is wanted: both atlases write into the same
+   photos.js, both want the same resizing and the same credits file,
+   and the ids cannot collide because US regions are two letters and
+   Italian ones are three.
+
+   So the two are merged into one PLACES map here, and placeGet is
+   wrapped so an Italian id decodes with country:'IT' on it — which is
+   what makes the search terms below ask for "Florence Tuscany Italy"
+   rather than "Florence TOS". */
+function mergeItaly(g){
+  const p = path.join(DATA, 'italy.places.js');
+  if (!fs.existsSync(p)) return;
+  const it = {};
+  try {
+    new Function('g', fs.readFileSync(p, 'utf8') + '\n'
+      + 'try{ g.IT_PLACES = IT_PLACES }catch(e){}\n'
+      + 'try{ g.itPlaceGet = itPlaceGet }catch(e){}\n'
+      + 'try{ g.IT_WIKI = IT_WIKI }catch(e){}\n'
+      + 'try{ g.IT_REGIONS = IT_REGIONS }catch(e){}')(it);
+  } catch(e){ return; }
+  if (!it.IT_PLACES || typeof it.itPlaceGet !== 'function') return;
+
+  g.IT_PLACES  = it.IT_PLACES;
+  g.IT_WIKI    = it.IT_WIKI || {};
+  g.IT_REGIONS = it.IT_REGIONS || {};
+  Object.keys(it.IT_PLACES).forEach(id => { g.PLACES[id] = it.IT_PLACES[id]; });
+
+  const usGet = g.placeGet;
+  g.placeGet = id => it.IT_PLACES[id] ? it.itPlaceGet(id) : usGet(id);
+  g.italyCount = Object.keys(it.IT_PLACES).length;
+  g.IT_REGION_NAME = code => (it.IT_REGIONS[code] || [])[0] || code;
+}
+
+/* What to type into a stock photo search.
+
+   "Rome LAZ" finds nothing. A region code is an internal key, not a
+   word anybody has ever tagged a photograph with, so Italian places
+   are searched by their region's real name and the country. */
+function searchTerm(place, regionName){
+  if (place && place.country === 'IT'){
+    const reg = regionName ? regionName(place.abbr) : '';
+    return [place.name, reg && reg !== place.name ? reg : '', 'Italy']
+      .filter(Boolean).join(' ');
+  }
+  return place.name + (place.abbr ? ' ' + place.abbr : '');
 }
 
 /* ---------- small helpers ---------- */
@@ -234,9 +286,9 @@ function sized(c, w){
   return c.url;
 }
 
-async function fromPexels(place, key){
+async function fromPexels(place, key, regionName){
   if (!key) return [];
-  const q = place.name + (place.abbr ? ' ' + place.abbr : '');
+  const q = searchTerm(place, regionName);
   const j = await getJSON('https://api.pexels.com/v1/search?per_page=15&orientation=landscape'
     + '&query=' + encodeURIComponent(q), { Authorization: key });
   if (j && j.rateLimited) return { rateLimited: true };
@@ -301,9 +353,9 @@ async function fromNPS(place, key){
   }));
 }
 
-async function fromUnsplash(place, key){
+async function fromUnsplash(place, key, regionName){
   if (!key) return [];
-  const q = place.name + (place.abbr ? ' ' + place.abbr : '');
+  const q = searchTerm(place, regionName);
   const j = await getJSON('https://api.unsplash.com/search/photos?per_page=15'
     + '&orientation=landscape&content_filter=high&query=' + encodeURIComponent(q),
     { Authorization: 'Client-ID ' + key });
@@ -461,7 +513,10 @@ Meridian — photos-hq.js
     return;
   }
 
-  const { PLACES, PHOTOS, placeGet: PG } = loadData();
+  const data = loadData();
+  const { PLACES, PHOTOS, placeGet: PG } = data;
+  const regionName = data.IT_REGION_NAME || (c => c);
+  if (data.italyCount) console.log('Atlas includes ' + data.italyCount + ' Italian places.');
   if (typeof PG !== 'function'){ console.error('places.js did not yield placeGet'); process.exit(1); }
 
   const ids = Object.keys(PLACES);
@@ -545,19 +600,22 @@ Meridian — photos-hq.js
        by park code rather than by name, and therefore never the wrong
        place. Only if it has nothing do the stock sites get asked. */
     let cands = [];
-    if (nps && NPS_KINDS[w.kind]){
+    /* The park service covers US federal land and nothing else, so an
+       Italian place skips it entirely rather than wasting a call
+       looking up "Pompeii" in a database of American national parks. */
+    if (nps && NPS_KINDS[w.kind] && w.country !== 'IT'){
       cands = cands.concat(await fromNPS(w, nps) || []);
       await sleep(250);
     }
     if (pexels && !pexelsOut && !cands.length){
-      const r = await fromPexels(w, pexels);
+      const r = await fromPexels(w, pexels, regionName);
       if (r && r.rateLimited){ pexelsOut = true; console.log('\n  ! Pexels hourly limit reached — '
         + 'falling back to Unsplash. Re-run later to continue.\n'); }
       else cands = cands.concat(r || []);
       await sleep(350);
     }
     if (unsplash && !unsplashOut && !cands.length){
-      const r = await fromUnsplash(w, unsplash);
+      const r = await fromUnsplash(w, unsplash, regionName);
       if (r && r.rateLimited){ unsplashOut = true; console.log('\n  ! Unsplash hourly limit reached. '
         + 'On a demo key that is 50 an hour — re-run in an hour and it resumes.\n'); }
       else cands = cands.concat(r || []);

@@ -1,149 +1,276 @@
-# Meridian — Mexico, Peru, France, Portugal, Morocco
+# Meridian, v39
 
-Twenty-eight files. Drop them into the repo over the existing ones,
-keeping the paths, and push. Nothing else in the project changes.
+The whole site, not a patch. Everything the site needs is in this
+folder; push it as it stands.
 
-Service worker version is **v38**, and every asset tag in `index.html`
-is stamped `?v=38` to match. Do not bump one without the other.
+Service worker version is **v39** and every asset tag in
+`index.html` is stamped `?v=39` to match. Do not bump one without
+the other.
 
-## What is new
+---
 
-| Country  | Places | Regions | Guides | Photo overrides |
-|----------|-------:|--------:|-------:|----------------:|
-| Mexico   |    232 |      21 |    232 |             209 |
-| Peru     |    133 |      14 |    133 |             129 |
-| France   |    189 |      15 |    189 |             189 |
-| Portugal |    128 |      12 |    128 |             128 |
-| Morocco  |    126 |      15 |    126 |             115 |
-| **Total**|  **808**| **77** | **808**|         **770** |
+## 1. The twelve countries are part of the atlas now
 
-The atlas now carries twelve countries and 2,104 places with written
-guides.
+They were twelve islands. Each had its own place table in its own
+namespace and its own page, and nothing else could see any of them:
+2,079 places existed and could be reached only by walking in
+through their own country's page. They were not in the search box,
+could not go in a trip, and did not exist as far as the planner was
+concerned.
 
-Guide depth, measured the same way the test suite measures it:
+**New: `assets/js/core/atlas.js`.** One registry over all thirteen
+place tables. A place id always begins with its own region code and
+no region code is claimed by two countries (277 codes, checked), so
+working out that `CDX-centro-historico` is Mexican is a lookup on
+`CDX` rather than a scan of two and a half thousand places.
 
-```
-MX   322 words   6.0 things to see   3.0 intro paragraphs
-PE   312         6.0                 3.0
-FR   320         6.0                 3.0
-PT   315         6.0                 3.0
-MA   307         6.0                 3.0
-```
+What that let the rest of the site do:
 
-That sits in the same band as Spain (377), Egypt (336) and Iceland
-(318), which is the depth you accepted for those three.
+- **Search** covers the whole atlas, 2,481 places. Anything outside
+  the United States carries its country on the second line, because
+  the region alone stops being enough once there is a Córdoba in
+  Spain and another in Mexico, a Valencia in both, and a Toledo in
+  Spain and in Ohio.
+- **Trips and the planner** take a foreign place as a stop. The
+  planner's own search reaches them too.
+- **The bucket list grid** on the Trips page is the whole atlas
+  rather than the 402 American places, with a country filter and,
+  once a country is chosen, a region filter under it.
+- **`placeGet()` falls through to the atlas** when an id is not
+  American. That one change is what let about sixty call sites
+  written when the United States was the only country (the
+  planner's internals, the printable day sheet, the photo painter,
+  the offline cache) carry a Kyoto without being rewritten. An
+  American id is found first and returns before the fallback, so
+  nothing about the American path changed, including its speed.
 
-## New files
+A link to `#/place/<foreign id>` now redirects to that country's
+own page rather than rendering the American layout, which matters
+for anything bookmarked or shared before the countries existed.
 
-**Place data** — `assets/js/data/{mx,pe,fr,pt,ma}.places.js`
-Packed-array records in the existing format. Each file also carries the
-helpers its own country needs and nothing else: Mexico has four
-distinct sea bodies and a hurricane-season test, Peru carries a
-per-place elevation table because the packed record has no elevation
-field, France has a tide and a mistral test, Portugal has three time
-zones and a nortada test, Morocco has an elevation table and a chergui
-test.
+## 2. The World
 
-**Guides** — `assets/js/data/{mx,pe,fr,pt,ma}.guide.js`
-Loaded lazily, one file per country, only when a place page in that
-country is opened.
+**New: `#/world`, `assets/js/pages/world.js`, `assets/css/world.css`.**
 
-**Live panels** — `assets/js/core/{mx,pe,fr,pt,ma}.live.js`
-The country-specific part of the right-hand panel. These are the files
-that carry the local knowledge:
+The twelve country links are gone from the nav. In their place is
+one **The world** dropdown, grouped by continent and built at run
+time from the registry, so adding a country no longer means editing
+`index.html`. The same list fills the footer.
 
-- Mexico: four time zones decided by region code, best hour at an open
-  archaeological site, Atlantic and Pacific hurricane seasons as
-  separate windows, monarch and grey whale seasons.
-- Peru: altitude leads the panel because it is what actually affects
-  the visitor, soroche severity by metres, Inca Trail permit state
-  including the February closure, the Colca condor window.
-- France: lunch and dinner service with Sunday and Monday closures,
-  the Mont-Saint-Michel tide, mistral when the wind is northerly in the
-  Rhône corridor, lavender flowering split between Valensole and Sault.
-- Portugal: three time zones with the Azores an hour behind, the
-  afternoon nortada, why the Atlantic here is cold (upwelling), the
-  Nazaré canyon, levada walking conditions.
-- Morocco: the Hijri date and what Ramadan and Eid actually mean for
-  opening, Friday prayer hours for the souks, chergui, desert night
-  temperatures, snow on the Atlas passes.
+The world page has a real map: Natural Earth 1:50m outlines,
+public domain, on an Equal Earth projection, which draws every
+country at its true relative size rather than Mercator's. Countries
+are coloured by whether you have been or want to go, and every one
+also gets an invisible disc at its centre so that Costa Rica and
+Iceland are clickable in practice and not only in theory. Clicking
+a country scrolls to its card rather than marking it: a mis-click
+on something the size of Costa Rica should not silently change what
+the page records about you.
 
-**Page modules** — `assets/js/pages/{mx,pe,fr,pt,ma}.js`
-Index, region and place views per country, on the shared placeview
-layout.
+Below the map, the twelve countries grouped by continent, each with
+**Been** and **Want** on the card, a count of what is inside, and a
+way through to that country's own section.
 
-## Changed files
+Marking is at **country** level here, as asked. A country mark is
+stored in the same place as a place mark, under a key no place can
+have (`c:MX`), so it rides the same cloud sync and the same offline
+copy with no second table to keep in step. `markCounts()` and
+`markedIds()` step over those keys, so the atlas counters on the
+home page still count places.
 
-- `index.html` — five nav links, five footer links, the five data,
-  live and page script tags, the counts in the footer prose and the
-  meta description. All asset tags at `?v=38`.
-- `sw.js` — `VERSION` to `v38`; the fifteen new files added to
-  `SHELL_FILES`.
-- `assets/js/core/router.js` — route blocks for `#/mexico`, `#/peru`,
-  `#/france`, `#/portugal` and `#/morocco`, each with place, region and
-  index forms.
-- `assets/js/core/lazy.js` — `GUIDE_SRC` extended with the five new
-  countries.
-- `assets/js/core/photos.js` — a title resolver per country. Peru's
-  handles the Quechua hua/wa and q/k spelling pairs; Morocco's handles
-  the French transliterations (ou/u, ch/sh, El/Al); France's and
-  Portugal's strip the leading `Château de`, `Mosteiro`, `Serra` and
-  similar so the lookup is on the name rather than the building type.
-- `assets/js/data/photos.js` — nine entries removed that were not
-  photographs. Among them Moab, Utah was showing a map of the Iron Age
-  kingdoms around Israel, and several US places were showing census
-  locator maps. With the entries gone those places resolve live to real
-  pictures.
-- `assets/css/pages.css` — the nav bar now scrolls sideways on desktop
-  with a gradient fade at the edge. Eighteen links do not fit at laptop
-  width and were pushing the page into horizontal overflow on **every**
-  route, the older ones included. The phone block undoes it and keeps
-  the wrapped layout.
-- `tools/validate-photos.js` — extended to all twelve countries. Run it
-  locally, where the network is open; see below.
+**New: `assets/js/map/world.js`** holds the geometry, and
+**`tools/gen-world.js`** regenerates it when a country is added. It
+is 250 KB and is fetched on demand by `core/lazy.js`, exactly like
+the guide files, so a visitor who never opens the world page never
+downloads it.
 
-## One bug worth knowing about
+## 3. The planner
 
-Every one of the five generated page modules was calling
-`guideReady('ES')` rather than its own country code. The effect was
-that opening a Mexican, Peruvian, French, Portuguese or Moroccan place
-fetched **Spain's** guide file and rendered no written content at all.
-The pages looked finished — title, photo, tags, live panel, nearby —
-with the entire written half silently missing.
+**Dates now tell you something.** They already existed and all they
+did was number the days. **New: `assets/js/core/season.js`.** Given
+the dates and wherever the trip actually goes, it answers from
+three sources:
 
-It is fixed in all five files, and the generator that produced them is
-fixed too so a regeneration cannot bring it back. There is now a test,
-`guideprobe.js`, that loads one place per country and checks for a
-phrase that exists only in that country's own guide file, so this
-particular failure cannot return unnoticed.
+- **Curated.** Peak, shoulder and low season per country, what the
+  weather does then, and the festivals and closures that matter,
+  with region-specific notes where a country is too big for one
+  answer. It knows that the Inca Trail closes for the whole of
+  February, that Golden Week is the worst week of the year to move
+  around Japan, and that Día de Muertos fills Oaxaca and does
+  nothing to Baja. Ramadan and Eid are worked out from the Islamic
+  calendar and Semana Santa from the date of Easter, rather than
+  tabulated, because a table goes stale and then quietly
+  misinforms someone a year later.
+- **Nager.Date, live.** Public holidays for each country the trip
+  touches. A public holiday is the cheapest crowd forecast there
+  is and the one people most often forget.
+- **Open-Meteo's archive, live.** The real temperature and rainfall
+  over the trip's own dates across the last five years, for the
+  place rather than the country. "Around 9°C by day, rain about one
+  day in three" beats "cold".
+
+Warnings sort to the top. The curated half needs no network and is
+on screen before the first request leaves; the two live halves fill
+in behind it.
+
+**The duplicate-day bug is fixed.** `tripAddDay` numbered from
+`days.length + 1`, so with Day 1, 2 and 3, deleting Day 2 and
+adding a day gave you two Day 3s. Numbers are now derived from
+position on every change, and an `auto` flag means a day you have
+named yourself is never renumbered. Trips already saved with
+duplicate names are repaired on load. Deleting a day also returns
+its stops to the ideas list rather than dropping them.
+
+## 4. Fixes found while testing
+
+- **Place photos on nine countries were drawn at natural size,
+  anchored top left and tiled.** `.it-hero.is-on` had no
+  `background-size`. Italy and Costa Rica insert a child `<img>`
+  and were fine; every country from Japan onwards paints the
+  hero's own background and was not, so on a tall photograph you
+  saw a corner of empty sky. This is the one you reported, and it
+  was six countries wider than it looked.
+- **The photo credit was unstyled on those same nine countries**,
+  rendering as bare text dropped on the picture: they emit
+  `it-hero-cr` and only `it-hero-credit` was styled.
+- **Three colour tokens were used but defined nowhere**: `--line`,
+  `--fg` and `--bg`. An undefined `var()` does not fall back to
+  anything sensible, it makes the whole declaration invalid and
+  the declaration is dropped. So the jump bar on all twelve
+  country pages had no border and no "you are here" state, the
+  live panel's Show more had no border, the planner's date inputs
+  had no border, no background and no focus ring, and the
+  "Forgotten your password?" link had no underline. They are
+  `--rule`, `--ink` and `--panel` now.
+- **`--gold` was used four times with the dark theme's value
+  hardcoded as a fallback**, so three of them painted a dark colour
+  onto the light theme, and the fourth had no fallback at all and
+  silently lost the caution stripe on alerts. `--gold` and `--bad`
+  are real theme tokens now.
+- **The nav's sideways scroll is gone.** It existed because
+  eighteen links did not fit at laptop width. Six do, and the
+  overflow it used would have clipped the new dropdown.
+- **Tag filters were guessing about foreign places.** `tagsOf()`
+  reads American state codes and American place-name patterns.
+  The other twelve countries ship curated tags on every record, so
+  the data is now the answer there. Running the American rules
+  over them had produced real nonsense: every Mexican national
+  park came back with no hiking and no camping, because those
+  rules key off the American kind codes.
+
+## 5. Section jumps on the American pages
+
+The country pages had them and the American ones did not, which was
+backwards: the American pages are the long ones. Each section
+registers itself as it is built, because which sections exist
+depends on the place (a park has park information and no
+restaurants, a city the other way round), so the bar can never
+offer a link to a section that is not there. Fewer than two
+sections and there is no bar. Same component and same handlers as
+the country pages.
+
+## 6. Password reset
+
+Already built and working: **Forgotten your password?** on the
+account page sends a Supabase recovery link to `#/recover`, which
+is a separate route from `#/reset` (that one clears a stuck service
+worker cache and would wipe the recovery session out). Covered by
+the UI test.
+
+---
+
+## Tests
+
+Everything below runs against this folder.
+
+| Suite | Checks | What it covers |
+|---|---:|---|
+| `dataintegrity.js` | 281 | place data, region codes, routes, registry |
+| `run.js` | 120 routes × 2 | every route at two widths, console errors, unstubbed hosts |
+| `atlastest.js` | 63 | the registry, the `placeGet` fallthrough, search, stops |
+| `seasontest.js` | 33 | season advice: region codes, windows, movable feasts |
+| `worldshot.js` | 33 | the world page, the dropdown, trips filters, phone |
+| `uitest.js` | 36 | general UI, including password reset |
+| `plannertest.js` | 24 | day numbering, the date advice, planner search |
+| `guideprobe.js` | 24 | each country's guides reach the DOM |
+| `tztest.js` | 31 | local time, from five timezones |
+| `lazytest.js` | 18 | lazy guide loading |
+| `sw-test.js` | 17 | the service worker |
+| `jumptest.js` | 13 | section jumps, and that every token resolves |
+| `daytest.js` | 9 | the day model, including healing old trips |
+
+## Adding the next country
+
+Eleven places to touch. The registry removed two of them (the nav
+and the footer build themselves now) and added two of its own.
+
+1. `assets/js/data/<cc>.places.js` — packed records, a region table,
+   `<cc>PlaceGet`, `<cc>RegionName`, `<cc>KindLabel`. Region codes
+   must be three letters and must not collide with the 277 already
+   in use; `dataintegrity.js` checks this.
+2. `assets/js/data/<cc>.guide.js` — the written guides.
+3. `assets/js/core/<cc>.live.js` — the live panel.
+4. `assets/js/pages/<cc>.js` — index, region and place views. Check
+   it calls `guideWarm('<CC>')` with **its own** code; getting this
+   wrong renders every place page with no writing at all and looks
+   completely fine otherwise. `guideprobe.js` catches it.
+5. `assets/js/core/atlas.js` — one row in `ATLAS_COUNTRIES`. This is
+   what puts the country in search, trips, the planner, the nav
+   dropdown, the footer and the world page's list, all at once.
+6. `assets/js/core/lazy.js` — one line in `GUIDE_SRC`.
+7. `assets/js/core/router.js` — the three route forms.
+8. `assets/js/core/photos.js` — a title resolver, if the country's
+   names need one.
+9. `tools/gen-world.js` — the ISO numeric code in `WANT`, then
+   rerun it to regenerate `assets/js/map/world.js`.
+10. `assets/js/core/season.js` — a `SEASON` entry. **Without one the
+    country silently gets no date advice in the planner.** Every
+    month must fall in exactly one of peak, shoulder and low;
+    `seasontest.js` checks that, and that every region code named in
+    an event actually exists.
+11. `index.html` and `sw.js` — the four script tags and the same four
+    in `SHELL_FILES`, and bump `?v=` and `VERSION` together.
+
+## Flags
+
+Things worth knowing, none of them breaking:
+
+- **Attractions inside the twelve countries are not searchable, only
+  the places are.** The 6,000-odd American things to do live in
+  `spots.js`, which is always loaded, so they can be indexed. The
+  other countries carry theirs inside their guide files, which are
+  loaded one country at a time on demand. Indexing them would mean
+  loading all twelve guides, several megabytes, on every visit. A
+  real fix would be a small separate index file per country; worth
+  doing, not worth doing by accident.
+- **Costa Rica's 113 guides and India's 305 still contain em
+  dashes.** Both predate that rule. Stripping them is mechanical
+  and I can do it whenever you want.
+- **The photo URLs have not been checked against Wikimedia**, because
+  this container cannot reach it. Run `node tools/validate-photos.js`
+  locally before you push.
+- **Public holidays for Morocco and Egypt may not appear.** Nager.Date
+  does not cover every country and I could not reach it from here to
+  check. If they are not covered, that one row is simply absent for
+  those two; nothing else changes and nothing errors.
+- **The world map is 250 KB** and grows with each country added. It
+  is fetched only by the world page, so it costs nothing elsewhere,
+  but if it gets much past 400 KB it is worth dropping the backdrop
+  to a coarser dataset again in `tools/gen-world.js`.
+- **The nine generated page modules still name their photo
+  placeholders `data-esphoto`**, after the Spain template they were
+  generated from. Each module only ever reads inside its own mounted
+  view and one view is mounted at a time, so it is a readability
+  wart rather than a collision. Say the word and I will rename them.
 
 ## Photos
 
-Everything here resolves live against Wikimedia; no images are bundled.
-770 curated title overrides are included for the places where a plain
-name lookup finds the wrong article, and there are no title collisions
-across the twelve countries.
-
-The container this was built in cannot reach Wikimedia, so the image
-URLs themselves have not been checked against the live service. Run
+Everything resolves live against Wikimedia; no images are bundled.
+The container this was built in cannot reach Wikimedia, so run
 
 ```
 node tools/validate-photos.js
 ```
 
-from the repo root on your machine. It uses the site's own
-`photoTitles()` so it tests the real resolution path rather than a
-reimplementation of it. `--titles` runs the offline structural checks
-only, which is useful in CI.
-
-## Still outstanding
-
-The twelve country sections remain separate from the main atlas: their
-places are not in the global search, cannot be marked been or want, and
-do not appear in trips, the planner or the cloud sync. Wiring them in
-is a single piece of work across all twelve rather than five, which is
-why it has not been done piecemeal. Say the word and it is next.
-
-Costa Rica's 113 guides and India's 305 still contain em dashes,
-because both predate that rule. Stripping them is mechanical and I can
-do it whenever you want.
+from the repo root on your machine, where the network is open.
+`--titles` runs the offline structural checks only.
