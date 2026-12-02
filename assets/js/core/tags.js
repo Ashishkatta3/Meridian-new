@@ -48,6 +48,24 @@ const uniq = a => a.filter((v, i) => a.indexOf(v) === i);
 
 function tagsOf(place){
   if (!place) return { land: [], flags: [], who: [] };
+
+  /* Everything past this guard is a guess about an AMERICAN place:
+     it reads state codes, and it reads American place-name patterns
+     ("Joshua", "Mackinac", "Padre"). The other twelve countries ship
+     curated land, who and flags on every record, written with the
+     place in front of the writer, so there the data is the answer
+     and guessing on top of it could only add errors. Letting the
+     American rules run over them produced real nonsense, because
+     those rules key off the American kind codes: every Mexican
+     national park came back with no hiking and no camping, while
+     the Sierra Nevada was called a mountain in Spain only by the
+     luck of sharing a word with the Sierra Nevada in California. */
+  if (place.cc && place.cc !== 'US'){
+    return { land:  uniq(place.land  || []),
+             flags: uniq(place.flags || []),
+             who:   uniq(place.who   || []) };
+  }
+
   const n = place.name, k = place.kind, st = place.abbr;
   const land = (place.land || []).slice();
   const flags = (place.flags || []).slice();
@@ -100,10 +118,16 @@ function tagsOf(place){
   return { land: L, flags: F, who: uniq(who) };
 }
 
-/* every place carrying a given tag on any axis, best first */
+/* Every place carrying a given tag on any axis, best first, across
+   the whole atlas rather than only the United States. The page that
+   uses this calls itself "the whole atlas", and for a long time it
+   meant four hundred American places out of two and a half
+   thousand. */
 function placesWithTag(axis, tag){
-  return PLACE_IDS.filter(id => {
+  const ids = (typeof atlasAllIds === 'function') ? atlasAllIds() : PLACE_IDS;
+  const prom = id => { const p = placeGet(id); return (p && p.prom) || 0; };
+  return ids.filter(id => {
     const t = tagsOf(placeGet(id));
     return (t[axis] || []).indexOf(tag) !== -1;
-  }).sort((a, b) => (placeGet(b).prom || 0) - (placeGet(a).prom || 0));
+  }).sort((a, b) => prom(b) - prom(a));
 }

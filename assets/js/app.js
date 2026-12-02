@@ -113,6 +113,77 @@
   });
 })();
 
+/* ---------- "The world" in the nav ----------
+
+   Twelve country links in the bar did not fit on a laptop and
+   pushed every page sideways. They are one menu now, built from
+   the atlas registry rather than written out in index.html, so a
+   new country appears here, in the footer and on the world page
+   the moment its data file is loaded.
+
+   The link itself goes to the world page, so it works with
+   JavaScript halfway through loading, with a keyboard, and for
+   anyone who simply clicks it instead of waiting for a menu. */
+(function navWorld(){
+  const wrap = document.getElementById('navWorld');
+  const link = document.getElementById('navWorldLink');
+  const menu = document.getElementById('navWorldMenu');
+  const foot = document.getElementById('footWorld');
+  if (typeof atlasByContinent !== 'function') return;
+
+  const groups = atlasByContinent({ skipUS: true });
+  const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+
+  if (foot){
+    foot.innerHTML = groups.flatMap(g => g.countries)
+      .map(c => '<a href="' + atlasCountryHref(c.cc) + '">' + esc(c.name) + '</a>').join('');
+  }
+
+  if (!wrap || !link || !menu) return;
+
+  menu.innerHTML = groups.map(g =>
+      '<div class="nav-menu-g"><h3>' + esc(g.continent) + '</h3>'
+      + g.countries.map(c => '<a href="' + atlasCountryHref(c.cc) + '">' + esc(c.name) + '</a>').join('')
+      + '</div>').join('')
+    + '<a class="nav-menu-all" href="#/world">See the whole world &rarr;</a>';
+
+  let open = false;
+  const show = on => {
+    open = on;
+    menu.hidden = !on;
+    wrap.classList.toggle('is-open', on);
+    link.setAttribute('aria-expanded', on ? 'true' : 'false');
+    /* The world map is a quarter of a megabyte and is wanted about
+       a second from now, so start fetching while the pointer is
+       still travelling. */
+    if (on && typeof worldMapWarm === 'function') worldMapWarm();
+  };
+
+  /* Hover opens it on a pointer, but the click must still navigate:
+     a menu that eats its own trigger is the thing everyone hates
+     about menus. */
+  wrap.addEventListener('pointerenter', e => { if (e.pointerType !== 'touch') show(true); });
+  wrap.addEventListener('pointerleave', e => { if (e.pointerType !== 'touch') show(false); });
+  wrap.addEventListener('focusin', () => show(true));
+  wrap.addEventListener('focusout', () => {
+    /* Only when focus has actually left the group, not when it
+       moves from the link to an item inside the menu. */
+    setTimeout(() => { if (!wrap.contains(document.activeElement)) show(false); }, 0);
+  });
+  menu.addEventListener('click', () => show(false));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && open){ show(false); link.blur(); } });
+
+  /* On a touch screen there is no hover, so the first tap opens the
+     menu and a second on the same link goes to the world page. In
+     the mobile nav the bar is already a vertical list, so the menu
+     is simply always open and this does not apply. */
+  link.addEventListener('click', e => {
+    if (window.matchMedia('(hover: hover)').matches) return;
+    if (document.getElementById('nav').classList.contains('is-open')) return;
+    if (!open){ e.preventDefault(); show(true); }
+  });
+})();
+
 /* ---------- search in the header ----------
    Jumps straight to anything: a city, a park, or one of the
    thousands of individual things to do inside them. */
@@ -139,14 +210,30 @@
   };
   const moveDot = r => {
     const dot = out.querySelector('#navDot'), ring = out.querySelector('#navRing');
-    if (!dot) return;
-    const base = r ? r.id.split('#')[0] : '';
-    const xy = (typeof MAP_XY !== 'undefined') && MAP_XY[base];
-    if (!xy){ dot.setAttribute('cx', -99); ring.setAttribute('cx', -99); return; }
-    [dot, ring].forEach(c => { c.setAttribute('cx', xy[0]); c.setAttribute('cy', xy[1]); });
-    const p = (typeof placeGet === 'function') && placeGet(base);
     const lab = out.querySelector('#navWhere');
-    if (lab) lab.textContent = p ? p.name + ', ' + (typeof stateName === 'function' ? stateName(p.abbr) : p.abbr) : '';
+    const svg = out.querySelector('.navsearch-map');
+    const base = r ? r.id.split('#')[0] : '';
+    const p = (typeof atlasPlaceGet === 'function') ? atlasPlaceGet(base)
+            : ((typeof placeGet === 'function') ? placeGet(base) : null);
+
+    /* The inset is a map of the United States, so it can only put a
+       dot on an American place. For the other twelve countries it
+       would be a dot nowhere on a map of the wrong country, which
+       is worse than no map: hide it and name the place in words
+       instead, which is what the inset was there to do anyway. */
+    const xy = (base && typeof MAP_XY !== 'undefined') ? MAP_XY[base] : null;
+    const isUS = !p || !p.cc || p.cc === 'US';
+    if (svg) svg.hidden = !(isUS && xy);
+    if (dot && ring){
+      if (xy){ [dot, ring].forEach(c => { c.setAttribute('cx', xy[0]); c.setAttribute('cy', xy[1]); }); }
+      else { dot.setAttribute('cx', -99); ring.setAttribute('cx', -99); }
+    }
+    if (lab){
+      if (!p) lab.textContent = '';
+      else if (p.cc && p.cc !== 'US') lab.textContent = p.name + ', ' + (p.regionName || p.abbr) + ', ' + p.country;
+      else lab.textContent = p.name + ', ' + (p.regionName
+        || (typeof stateName === 'function' ? stateName(p.abbr) : p.abbr));
+    }
   };
 
   const paint = () => {
@@ -169,8 +256,13 @@
     moveDot(items[active < 0 ? 0 : active]);
   };
 
+  /* Each country keeps its places under its own route, so the
+     destination comes from the atlas rather than being assumed to
+     be the American one. */
   const go = id => {
-    location.hash = '#/place/' + id.split('#')[0];
+    const base = id.split('#')[0];
+    location.hash = (typeof atlasPlaceHref === 'function')
+      ? atlasPlaceHref(base) : '#/place/' + base;
     box.value = ''; close(); box.blur();
   };
 

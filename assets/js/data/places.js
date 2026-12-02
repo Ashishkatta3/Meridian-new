@@ -418,4 +418,25 @@ const PLACES = {
 
 /* handy derived shapes */
 const PLACE_IDS = Object.keys(PLACES);
-function placeGet(id){ const p = PLACES[id]; return p ? { id:id, name:p[0], abbr:p[1], kind:p[2], lat:p[3], lon:p[4], prom:p[5], land:p[6], who:p[7], flags:p[8], blurb:p[9] } : null; }
+
+/* An American place, or, failing that, a place anywhere else in the
+   atlas.
+
+   The fallback is what lets a trip hold Kyoto next to Moab. Sixty-odd
+   call sites across the planner, the day sheet, the photo painter and
+   the offline cache were written when the United States was the only
+   country in here and call this function by name; rather than rewrite
+   each of them to ask which country an id belongs to, the question is
+   answered once, here. An American id is found in PLACES and returns
+   before the fallback is ever reached, so nothing about the American
+   path changes, including its speed.
+
+   PLACE_IDS deliberately stays American. Everything that walks the
+   whole atlas walks atlasAllIds() instead, so the state pages and the
+   home page carry on seeing exactly what they always have. */
+function placeGet(id){
+  const p = PLACES[id];
+  if (p) return { id:id, name:p[0], abbr:p[1], kind:p[2], lat:p[3], lon:p[4],
+                  prom:p[5], land:p[6], who:p[7], flags:p[8], blurb:p[9] };
+  return (typeof atlasForeignPlaceGet === 'function') ? atlasForeignPlaceGet(id) : null;
+}

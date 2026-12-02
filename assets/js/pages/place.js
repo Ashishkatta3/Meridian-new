@@ -21,7 +21,46 @@ const KIND_LABEL = {
 
 function plEsc(s){ return (s==null?'':String(s)).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
 
+/* ---------- section jumps ----------
+
+   The country pages got these a while back and the American ones
+   did not, which was backwards: the American pages are the long
+   ones, with things to do, where to eat, park information and
+   what is within a drive stacked down a single column. Wanting to
+   see what is nearby meant scrolling past all of it.
+
+   Each section registers itself as it is built, because which ones
+   exist depends on the place: a national park has park
+   information and no restaurants, a city the other way round. The
+   bar is then spliced in at the top from whatever was actually
+   written, so it can never offer a link to a section that is not
+   there.
+
+   PL_SECTIONS is module level and reset at the top of every
+   render. parkBlock() and calloutBlock() are called from inside
+   renderPlace and push to it from there, which is the only reason
+   a shared array works. */
+let PL_SECTIONS = [];
+
+function plSecOpen(id, label, extraClass){
+  PL_SECTIONS.push({ id: id, label: label });
+  return '<div class="pl-sec' + (extraClass ? ' ' + extraClass : '') + '" id="' + id + '">'
+       + '<h2>' + plEsc(label) + '</h2>';
+}
+
+/* Fewer than two sections and a jump bar is noise, so there is
+   none. Styled as the country pages' bar, and wired by the same
+   handler, so the two behave identically. */
+function plJumpNav(){
+  if (PL_SECTIONS.length < 2) return '';
+  return '<div class="wrap"><nav class="pv-jump pl-jump" aria-label="Jump to a section">'
+    + PL_SECTIONS.map(s => '<a href="#' + s.id + '" data-pv-jump="' + s.id + '">'
+        + plEsc(s.label) + '</a>').join('')
+    + '</nav></div>';
+}
+
 function renderPlace(id){
+  PL_SECTIONS = [];
   const me = placeGet(id);
   if (!me) return '<section class="wrap pl"><p class="pl-miss">That place is not in the atlas.</p>'
                 + '<p><a class="pl-back" href="#/">← Back to the map</a></p></section>';
@@ -60,6 +99,11 @@ function renderPlace(id){
      +   fact('Best time to visit', plEsc(bestTimeOf(me)))
      + '</div></div>';
 
+  /* The jump bar goes here, but which sections exist is not known
+     until the body below has been built, so a marker holds the
+     place and the bar is spliced in at the end. */
+  h += '<!--PL_JUMP-->';
+
   /* ===== the body: everything substantial on the left, the map and
      what is near it pinned to the right, where it can be glanced at
      while reading rather than hunted for at the bottom ===== */
@@ -93,7 +137,7 @@ function renderPlace(id){
 
   /* ---- things to do ---- */
   if (spots.length){
-    h += '<div class="pl-sec"><h2>Things to do</h2>'
+    h += plSecOpen('pl-things', 'Things to do')
        + '<p class="pl-note">Each of these can go on a trip of its own — a city is rarely one stop.</p>'
        + '<div class="pl-things">'
        + spots.map((s, i) => {
@@ -117,7 +161,7 @@ function renderPlace(id){
 
   /* ---- food ---- */
   if (food.length){
-    h += '<div class="pl-sec"><h2>Where to eat</h2><ul class="pl-food">'
+    h += plSecOpen('pl-food', 'Where to eat') + '<ul class="pl-food">'
        + food.map(f =>
            '<li><a class="pl-food-n" href="' + mapsLink(f[0], me) + '" target="_blank" rel="noopener" title="Open in Google Maps">'
          + plEsc(f[0]) + '<span class="pl-ext">↗</span></a>'
@@ -131,7 +175,7 @@ function renderPlace(id){
 
   /* ---- plan: outbound search links (honest, keyless) ---- */
   const q = encodeURIComponent(me.name + ', ' + stateName(me.abbr));
-  h += '<div class="pl-sec"><h2>Plan a visit</h2><div class="pl-plan">'
+  h += plSecOpen('pl-plan', 'Plan a visit') + '<div class="pl-plan">'
      + planLink('Hotels', 'https://www.booking.com/searchresults.html?ss=' + q, 'Booking.com')
      + planLink('Restaurants', 'https://www.google.com/maps/search/restaurants+near+' + q, 'Google Maps')
      + planLink('Events', 'https://www.ticketmaster.com/search?q=' + encodeURIComponent(me.name), 'Ticketmaster')
@@ -140,7 +184,7 @@ function renderPlace(id){
 
   /* ---- drivable ---- */
   if (drive.length){
-    h += '<div class="pl-sec"><h2>Within a drive</h2>'
+    h += plSecOpen('pl-drive', 'Within a drive')
        + '<p class="pl-note">Same state, or roughly eight hours or less by road.</p>'
        + '<ul class="pl-drive">'
        + drive.map(d => '<li><a href="#/place/' + d.id + '">' + iconFor(d.kind) + plEsc(d.name) + '</a>'
@@ -183,7 +227,9 @@ function renderPlace(id){
      + '<a class="pl-back" href="#/">← Back to the map</a></div>';
 
   h += '</section>';
-  return h;
+  /* Now that every section has registered itself, the bar can be
+     written into the gap left for it above. */
+  return h.replace('<!--PL_JUMP-->', plJumpNav());
 }
 
 /* ---------- small builders ---------- */
@@ -223,7 +269,7 @@ function calloutBlock(me){
   const t = (typeof tagsOf === 'function') ? tagsOf(me) : { flags: [] };
   const picks = (t.flags || []).filter(f => CALLOUTS[f]).slice(0, 4);
   if (!picks.length) return '';
-  return '<div class="pl-sec"><h2>Known for</h2><div class="pl-calls">'
+  return plSecOpen('pl-known', 'Known for') + '<div class="pl-calls">'
     + picks.map(f => {
         const c = CALLOUTS[f];
         return '<div class="pl-call"><b>' + plEsc(c[0]) + '</b><p>' + plEsc(c[1]) + '</p>'
@@ -245,7 +291,7 @@ function tagBlock(me){
 }
 
 function parkBlock(n){
-  let h = '<div class="pl-sec pl-park"><h2>Park information</h2>';
+  let h = plSecOpen('pl-park', 'Park information', 'pl-park');
   if (n.desc) h += '<p class="pl-lead">' + plEsc(n.desc) + '</p>';
   h += '<div class="pl-park-grid">';
   if (n.fees && n.fees.length){
@@ -308,6 +354,14 @@ function mountPlace(host, id){
   loadWeather(host, me);
   wireActions(host);
   wireMini(host);
+
+  /* The jump bar is the country pages' component, markup and all,
+     so it is wired by the country pages' own handlers rather than
+     by a second copy of them here. pvWire also carries the show
+     more behaviour for the live panel, which this page does not
+     have; it looks for it and finds nothing, which is harmless. */
+  if (typeof pvWire === 'function') pvWire(host);
+  if (typeof pvWatchSections === 'function') pvWatchSections(host);
 }
 
 function heroPhoto(slot, place){

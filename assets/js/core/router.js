@@ -22,10 +22,18 @@
     navMark(name);
   }
 
+  /* The twelve country views have no nav link of their own any
+     more; they live behind "The world", so that is what lights up
+     for all of them as well as for the world page itself. */
+  const NAV_UNDER_WORLD = ['world', 'italy', 'costarica', 'india', 'japan', 'spain',
+    'egypt', 'iceland', 'mexico', 'peru', 'france', 'portugal', 'morocco'];
+
   /* light up the matching nav item */
   function navMark(name){
+    const world = NAV_UNDER_WORLD.indexOf(name) !== -1;
     document.querySelectorAll('[data-nav]').forEach(a => {
-      a.classList.toggle('is-on', a.dataset.nav === name);
+      const n = a.dataset.nav;
+      a.classList.toggle('is-on', n === name || (world && n === 'world'));
     });
   }
 
@@ -34,9 +42,24 @@
     const page = document.getElementById('view-place');
 
     let m = hash.match(/^\/place\/(.+)$/);
-    if (m && typeof mountPlace === 'function'){
+    if (m){
       const id = decodeURIComponent(m[1]);
-      if (placeGet(id)){ mountPlace(page, id); view('place'); return; }
+      /* placeGet() now answers for the whole atlas, so this route
+         would happily mount the American place page for a Mexican
+         place. Each country has its own page, so send the visitor
+         there instead. It matters for links made before the other
+         countries existed, and for anything shared or bookmarked
+         against the old path. */
+      if (typeof atlasCC === 'function'){
+        const cc = atlasCC(id);
+        if (cc && cc !== 'US'){
+          const href = atlasPlaceHref(id);
+          if (href !== '#/place/' + id){ location.replace(href); return; }
+        }
+      }
+      if (typeof mountPlace === 'function' && placeGet(id)){
+        mountPlace(page, id); view('place'); return;
+      }
     }
 
     /* The escape hatch, before anything else can get in the way: if
@@ -280,6 +303,10 @@
     }
     if (hash === '/morocco' && typeof mountMorocco === 'function'){
       mountMorocco(page); view('morocco'); return;
+    }
+
+    if (hash === '/world' && typeof mountWorld === 'function'){
+      mountWorld(page); view('world'); return;
     }
 
     if (hash === '/map' && typeof mountMapPage === 'function'){

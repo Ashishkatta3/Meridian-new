@@ -47,13 +47,24 @@ function cycleMark(id){
   return markOf(id);
 }
 
+/* The world page marks whole COUNTRIES been or want, and those live
+   in this same store under a key no place can have ("c:MX"), so
+   that they ride the same cloud sync and the same offline copy with
+   no second table to keep in step. Everything that counts or lists
+   places has to step over them, or the atlas counter on the home
+   page starts reporting countries as though they were cities. */
+function markIsCountry(id){ return String(id || '').slice(0, 2) === 'c:'; }
+
 function markCounts(){
   let been = 0, want = 0;
-  for (const k in MARKS){ if (MARKS[k] === 'been') been++; else if (MARKS[k] === 'want') want++; }
+  for (const k in MARKS){
+    if (markIsCountry(k)) continue;
+    if (MARKS[k] === 'been') been++; else if (MARKS[k] === 'want') want++;
+  }
   return { been: been, want: want, total: been + want };
 }
 
-/* Everything marked, as ids. */
+/* Everything marked, as ids. Places only, for the same reason. */
 function markedIds(kind){
-  return Object.keys(MARKS).filter(id => !kind || MARKS[id] === kind);
+  return Object.keys(MARKS).filter(id => !markIsCountry(id) && (!kind || MARKS[id] === kind));
 }

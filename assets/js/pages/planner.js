@@ -95,7 +95,11 @@ function plTripDates(t){
     +   '<button class="pg-btn pg-btn-go" id="plDatesSave">Save</button>'
     +   (t.start || t.end ? '<button class="pg-btn" id="plDatesClear">Clear</button>' : '')
     +   '<p class="pl-dates-msg" id="plDatesMsg"></p>'
-    + '</div></div>';
+    + '</div></div>'
+    /* What those dates mean where the trip is going. Filled in by
+       wireSeason() once the curated advice is assembled and the two
+       live sources have answered. */
+    + '<div class="pl-season" id="plSeason" hidden></div>';
 }
 
 /* What the trip actually costs, in miles, hours and dollars.
@@ -573,8 +577,20 @@ function mountPlanner(host, tripIdOrNull){
     mountPlanner(host, id);
   };
 
+  wireSeason(host, id);
+
   host.querySelectorAll('[data-day]').forEach(el => {
-    el.addEventListener('blur', () => tripRenameDay(id, el.dataset.day, el.textContent.trim()));
+    el.addEventListener('blur', () => {
+      const t0 = tripGet(id);
+      const before = t0 ? t0.days.map(d => d.label).join('\u0000') : '';
+      tripRenameDay(id, el.dataset.day, el.textContent.trim());
+      /* Clearing a day's name hands it back to automatic numbering,
+         which can renumber the days after it too, so the board has to
+         be redrawn. Only when something actually moved: a repaint on
+         every blur would be a flicker for nothing. */
+      const t1 = tripGet(id);
+      if (t1 && t1.days.map(d => d.label).join('\u0000') !== before) repaint();
+    });
     el.addEventListener('keydown', e => { if (e.key === 'Enter'){ e.preventDefault(); el.blur(); } });
   });
 
@@ -1369,6 +1385,69 @@ const MPG = 30;
    writing it into the one on screen is how a two-hour day ended up
    claiming fifteen. */
 let PG_MOUNT = 0;
+
+/* ===========================================================
+   WHAT THE DATES MEAN
+
+   The dates were already here; all they did was number the days.
+   This is what makes them worth filling in: given the dates and
+   wherever the trip actually goes, what a person would want to
+   have been told before booking. The knowledge is in
+   core/season.js; this draws it.
+
+   Curated notes come back immediately and the live ones (public
+   holidays, and the real temperature over those dates in recent
+   years) fill in behind, so the panel is useful at once and
+   better a second later. With no dates, or no stops, there is
+   nothing honest to say and the panel stays hidden.
+   =========================================================== */
+async function wireSeason(host, id){
+  const slot = host.querySelector('#plSeason');
+  if (!slot) return;
+  const t = tripGet(id);
+  if (!t || !t.start || typeof seasonNotes !== 'function'){ slot.hidden = true; return; }
+
+  const mount = PG_MOUNT;
+  const mine = () => host.isConnected && PG_MOUNT === mount && tripGet(id);
+
+  const draw = (notes, waiting) => {
+    if (!mine()) return;
+    if (!notes.length && !waiting){ slot.hidden = true; slot.innerHTML = ''; return; }
+    if (!notes.length) return;              /* nothing yet; wait for the live half */
+
+    /* Warnings first: the thing that would change a decision is
+       the thing to read first. Within a tier the order the advice
+       came back in, which runs season, then weather, then what is
+       on, and reads like a paragraph. */
+    /* The rank of a warning is zero, and `order[tier] || 9` turned
+       that zero into a nine, which sorted every warning to the
+       bottom: the Inca Trail closure came last, under the average
+       overnight temperature. */
+    const order = { warn: 0, good: 1, note: 2 };
+    const rank = n => (n.tier in order) ? order[n.tier] : 9;
+    const rows = notes.slice().sort((a, b) => rank(a) - rank(b));
+
+    slot.innerHTML =
+        '<h3 class="pl-season-h">Those dates, where you are going'
+      +   (waiting ? '<span class="pl-season-wait">checking holidays and past weather…</span>' : '')
+      + '</h3>'
+      + '<ul class="pl-season-l">'
+      + rows.map(n =>
+          '<li class="pl-season-i is-' + n.tier + '">'
+          + '<b>' + plEsc(n.title) + (n.scope ? ' <i>' + plEsc(n.scope) + '</i>' : '') + '</b>'
+          + '<p>' + plEsc(n.text) + '</p></li>').join('')
+      + '</ul>';
+    slot.hidden = false;
+  };
+
+  /* The curated half needs no network, so it is on screen before
+     the first request has left. */
+  try { draw(seasonCurated(t), true); } catch(e){}
+
+  let all = [];
+  try { all = await seasonNotes(t); } catch(e){ all = []; }
+  draw(all, false);
+}
 
 async function wireTotals(host, id, mount){
   const strip = host.querySelector('#pgTotals');

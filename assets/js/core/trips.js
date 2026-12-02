@@ -92,6 +92,16 @@ function tripsIntegrity(why){
       }
       dayIds[d.id] = 1;
     });
+
+    /* Heal trips saved while day numbers were stamped on at creation:
+       those can hold two days both called "Day 3". Renumbering only
+       touches labels that are still the generated kind, so a day the
+       traveller named stays named. */
+    const before = t.days.map(d => d.label).join('\u0000');
+    tripRenumberDays(t);
+    if (t.days.map(d => d.label).join('\u0000') !== before){
+      fixed.push('day numbers that had fallen out of order in "' + (t.name || t.id) + '"');
+    }
   }
 
   if (fixed.length){
@@ -147,7 +157,7 @@ function tripCreate(name){
   const t = { id: tripId(), name: tripUniqueName(name || 'Untitled trip'), created: Date.now(), updated: Date.now(),
               start: '', end: '',
               days: [{ id: 'd' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
-                       label: 'Day 1', stops: [] }], ideas: [], notes: {} };
+                       label: 'Day 1', auto: true, stops: [] }], ideas: [], notes: {} };
   TRIPS.push(t); tripsSave(); return t;
 }
 /* ---- travel dates ----
@@ -301,28 +311,67 @@ function tripMove(id, pid, toList, toIndex){
   t.updated = Date.now(); tripsSave();
 }
 
-/* ---- days ---- */
+/* ---- days ----
+
+   A day carries a number only for as long as nobody has given it a
+   name of their own. Numbering from days.length broke the moment a day
+   in the middle was removed: delete Day 2 of three, add a day, and the
+   trip holds two days both called Day 3, because the new one counts
+   the survivors instead of looking at what is already on the board. So
+   numbers are not stamped on at creation; they are derived from
+   position every time the list changes.
+
+   `auto` records whether a label is still the generated one. Trips
+   saved before this flag existed have no `auto` field, so fall back to
+   reading the label: anything of the exact form "Day 7" counts as
+   generated, anything else as the traveller's own. Someone who
+   deliberately typed "Day 7" over the automatic name does lose it at
+   the next renumber, which is the price of not stranding the trips
+   already sitting in local storage. */
+function tripDayIsAuto(d){
+  return (d.auto === undefined) ? /^Day \d+$/.test(d.label || '') : !!d.auto;
+}
+function tripRenumberDays(t){
+  if (!t || !t.days) return;
+  t.days.forEach((d, i) => {
+    if (tripDayIsAuto(d)){ d.label = 'Day ' + (i + 1); d.auto = true; }
+    else d.auto = false;
+  });
+}
 function tripAddDay(id){
   const t = tripGet(id); if (!t) return;
-  const n = t.days.length + 1;
   /* The id must be unique within the trip. Date.now() alone is not:
      two days added in the same millisecond get the same id, and then
      stops silently land in the wrong day. Add randomness, and check. */
   let did;
   do { did = 'd' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); }
   while (t.days.some(d => d.id === did));
-  t.days.push({ id: did, label: 'Day ' + n, stops: [] });
+  t.days.push({ id: did, label: '', auto: true, stops: [] });
+  tripRenumberDays(t);
   t.updated = Date.now(); tripsSave();
 }
 function tripRenameDay(id, dayId, label){
   const t = tripGet(id); if (!t) return;
-  const d = t.days.find(x => x.id === dayId); if (d){ d.label = label || d.label; t.updated = Date.now(); tripsSave(); }
+  const d = t.days.find(x => x.id === dayId); if (!d) return;
+  const next = (label || '').trim();
+  const i = t.days.indexOf(d);
+  /* Clearing the name, or typing back exactly the number it would have
+     had anyway, hands the day back to automatic numbering rather than
+     freezing that text in place. */
+  if (!next || next === 'Day ' + (i + 1)){
+    d.auto = true; tripRenumberDays(t);
+  } else {
+    d.label = next; d.auto = false;
+  }
+  t.updated = Date.now(); tripsSave();
 }
 function tripRemoveDay(id, dayId){
   const t = tripGet(id); if (!t || t.days.length <= 1) return;
   const i = t.days.findIndex(d => d.id === dayId); if (i === -1) return;
   t.ideas = t.ideas.concat(t.days[i].stops);     // never lose a stop
-  t.days.splice(i, 1); t.updated = Date.now(); tripsSave();
+  t.days.splice(i, 1);
+  tripRenumberDays(t);
+  t.updated = Date.now(); tripsSave();
 }
 
 /* ---- comments ---- */

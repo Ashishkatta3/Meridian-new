@@ -60,22 +60,46 @@ function stopInfo(sid){
              href: 'https://www.google.com/maps/search/?api=1&query=' + d.la + ',' + d.lo };
   }
 
+  /* Any country's place, not just an American one. A trip can hold
+     Kyoto and Oaxaca and Reykjavík alongside Moab, so this resolves
+     through the atlas registry and keeps the country on the second
+     line, where a bare region name would be ambiguous once there is
+     more than one Córdoba in the index. */
   if (!stopIsSpot(sid)){
-    const p = placeGet(sid);
+    const p = atStop(sid);
     if (!p) return null;
-    return { kind: 'place', id: sid, name: p.name, sub: stateName(p.abbr),
-             lat: p.lat, lon: p.lon, photoId: sid, href: '#/place/' + sid, parent: sid };
+    return { kind: 'place', id: sid, name: p.name, sub: atStopSub(p),
+             cc: p.cc || 'US', lat: p.lat, lon: p.lon, photoId: sid,
+             href: atStopHref(sid), parent: sid };
   }
 
   const bits = sid.split('#');
-  const p = placeGet(bits[0]);
+  const p = atStop(bits[0]);
   const list = (typeof SPOTS !== 'undefined' && SPOTS[bits[0]]) || [];
   const s = list[+bits[1]];
   if (!p || !s) return null;
-  return { kind: 'spot', id: sid, name: s[0], sub: p.name + ', ' + stateName(p.abbr),
-           lat: p.lat, lon: p.lon,
+  return { kind: 'spot', id: sid, name: s[0], sub: p.name + ', ' + atStopSub(p),
+           cc: p.cc || 'US', lat: p.lat, lon: p.lon,
            /* no picture of its own yet, so it shows its city's */
-           photoId: bits[0], href: '#/place/' + bits[0], parent: bits[0], note: s[1] || '' };
+           photoId: bits[0], href: atStopHref(bits[0]), parent: bits[0], note: s[1] || '' };
+}
+
+/* The three lookups above, each with the pre-atlas behaviour as a
+   fallback so this file still works on its own. */
+function atStop(id){
+  if (typeof atlasPlaceGet === 'function'){
+    const p = atlasPlaceGet(id);
+    if (p) return p;
+  }
+  return (typeof placeGet === 'function') ? placeGet(id) : null;
+}
+function atStopSub(p){
+  if (!p) return '';
+  const region = p.regionName || (typeof stateName === 'function' ? stateName(p.abbr) : p.abbr);
+  return (p.cc && p.cc !== 'US') ? region + ', ' + p.country : region;
+}
+function atStopHref(id){
+  return (typeof atlasPlaceHref === 'function') ? atlasPlaceHref(id) : '#/place/' + id;
 }
 
 /* what to paint a photo from — a spot falls back to its city */

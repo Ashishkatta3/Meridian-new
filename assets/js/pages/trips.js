@@ -21,7 +21,7 @@ const TR_FLAG = ['food','nightlife','hiking','camping','darksky','wildlife','win
    good for families, known for its food" is a real question and the
    old single-selection could not ask it. Pressing a chip that is
    already on turns it off again. */
-let TR_SEL = { land: 'beach', who: '', flags: '', st: '' };
+let TR_SEL = { land: 'beach', who: '', flags: '', cc: '', st: '' };
 let TR_TAB = 'ideas';                    /* ideas | road | bucket */
 let TR_BUCKET = { cat: '', st: '', price: '', weather: '' };
 
@@ -43,9 +43,7 @@ function renderTrips(){
      + group('Geography', 'land', TR_GEO)
      + group('Who it suits', 'who', TR_WHO)
      + group('Known for', 'flags', TR_FLAG)
-     + '<div class="tr-g"><span class="tr-g-l">State</span><select id="trState"><option value="">Anywhere</option>'
-     + MAP_STATES.map(s => '<option value="' + s[0] + '"' + (TR_SEL.st === s[0] ? ' selected' : '') + '>' + plEsc(s[1]) + '</option>').join('')
-     + '</select></div>'
+     + trWhereHTML()
      + (trAny() ? '<button class="tr-clear" id="trClear">Clear all</button>' : '')
      + '</div>';
 
@@ -74,7 +72,45 @@ function trNote(axis, tag){
   return (map && map[tag] && map[tag][1]) || '';
 }
 
-function trAny(){ return !!(TR_SEL.land || TR_SEL.who || TR_SEL.flags || TR_SEL.st); }
+function trAny(){ return !!(TR_SEL.land || TR_SEL.who || TR_SEL.flags || TR_SEL.cc || TR_SEL.st); }
+
+/* Country, then the regions inside it.
+
+   This was one select of American states, which was honest while
+   the atlas was one country. With thirteen it needs two steps,
+   because two hundred and seventy-seven regions in a single list is
+   not a list anyone reads. The second select only appears once a
+   country is chosen, so the common case stays one control. */
+function trWhereHTML(){
+  const groups = (typeof atlasByContinent === 'function') ? atlasByContinent() : [];
+  let h = '<div class="tr-g"><span class="tr-g-l">Country</span>'
+        + '<select id="trCountry"><option value="">Anywhere</option>';
+  groups.forEach(g => {
+    h += '<optgroup label="' + plEsc(g.continent) + '">'
+       + g.countries.map(c => '<option value="' + c.cc + '"'
+           + (TR_SEL.cc === c.cc ? ' selected' : '') + '>' + plEsc(c.name) + '</option>').join('')
+       + '</optgroup>';
+  });
+  h += '</select></div>';
+
+  if (!TR_SEL.cc) return h;
+
+  const c = atlasCountry(TR_SEL.cc);
+  const regions = (c && c.regions()) || {};
+  /* The United States calls them states; everywhere else the word
+     differs enough that "Region" is the only label that is not
+     wrong somewhere. */
+  const label = TR_SEL.cc === 'US' ? 'State' : 'Region';
+  const rows = Object.keys(regions)
+    .map(code => [code, c.region(code)])
+    .sort((a, b) => a[1].localeCompare(b[1]));
+  h += '<div class="tr-g"><span class="tr-g-l">' + label + '</span>'
+     + '<select id="trState"><option value="">Anywhere in ' + plEsc(c.name) + '</option>'
+     + rows.map(r => '<option value="' + r[0] + '"'
+         + (TR_SEL.st === r[0] ? ' selected' : '') + '>' + plEsc(r[1]) + '</option>').join('')
+     + '</select></div>';
+  return h;
+}
 
 function grid(){
   /* every chosen axis narrows the set; an axis with nothing chosen
@@ -85,9 +121,13 @@ function grid(){
     const set = placesWithTag(a, TR_SEL[a]);
     ids = ids === null ? set.slice() : ids.filter(id => set.indexOf(id) !== -1);
   });
-  if (ids === null) ids = Object.keys(PLACES).sort((a, b) =>
-    (placeGet(b).prom || 0) - (placeGet(a).prom || 0));
-  if (TR_SEL.st) ids = ids.filter(id => placeGet(id).abbr === TR_SEL.st);
+  if (ids === null){
+    const all = (typeof atlasAllIds === 'function') ? atlasAllIds().slice() : Object.keys(PLACES);
+    const prom = id => { const p = placeGet(id); return (p && p.prom) || 0; };
+    ids = all.sort((a, b) => prom(b) - prom(a));
+  }
+  if (TR_SEL.cc && typeof atlasCC === 'function') ids = ids.filter(id => atlasCC(id) === TR_SEL.cc);
+  if (TR_SEL.st) ids = ids.filter(id => { const p = placeGet(id); return p && p.abbr === TR_SEL.st; });
 
   const title = axes.length ? axes.map(a => trLabel(a, TR_SEL[a])).join(' · ')
                             : 'The whole atlas';
@@ -104,14 +144,23 @@ function grid(){
     + '<p class="pg-note">Turn one of the filters off — pressing a chip that is already on clears it.</p></div>';
 
   h += '<div class="tr-grid">' + ids.slice(0, 60).map(id => {
-    const p = placeGet(id), m = markOf(id);
-    return '<a class="tr-card' + (m ? ' is-' + m : '') + '" href="#/place/' + id + '">'
+    const p = placeGet(id); if (!p) return '';
+    const m = markOf(id);
+    /* Each country keeps its places under its own route, and the
+       region alone is ambiguous once there is a Córdoba in two
+       countries, so the card names the country as well. */
+    const where = (p.cc && p.cc !== 'US')
+      ? (p.regionName || p.abbr) + ', ' + p.country
+      : stateName(p.abbr);
+    const href = (typeof atlasPlaceHref === 'function') ? atlasPlaceHref(id) : '#/place/' + id;
+    return '<a class="tr-card' + (m ? ' is-' + m : '') + '" href="' + href + '">'
       + '<span class="tr-card-ph" data-pgphoto="' + id + '"></span>'
-      + '<span class="tr-card-tx"><i>' + plEsc(stateName(p.abbr)) + '</i>'
+      + '<span class="tr-card-tx"><i>' + plEsc(where) + '</i>'
       + '<b>' + plEsc(p.name) + '</b>'
       + '<em title="Popularity">' + (p.prom || 1) + '/10</em></span></a>';
   }).join('') + '</div>';
-  if (ids.length > 60) h += '<p class="pg-note">Showing the 60 most popular. Narrow it with a state.</p>';
+  if (ids.length > 60) h += '<p class="pg-note">Showing the 60 most popular of ' + ids.length
+    + '. Narrow it with a country.</p>';
   return h;
 }
 
@@ -152,10 +201,18 @@ function mountTrips(host){
     TR_SEL[axis] = TR_SEL[axis] === tag ? '' : tag;
     mountTrips(host);
   });
+  /* Changing country redraws the whole bar, because the region
+     select below it belongs to the country above it and a region
+     code from the old country would filter everything away. The
+     region select on its own only needs the grid back. */
+  const cSel = host.querySelector('#trCountry');
+  if (cSel) cSel.onchange = () => {
+    TR_SEL.cc = cSel.value; TR_SEL.st = ''; mountTrips(host);
+  };
   const sel = host.querySelector('#trState');
   if (sel) sel.onchange = () => { TR_SEL.st = sel.value; refresh(); };
   const clr = host.querySelector('#trClear');
-  if (clr) clr.onclick = () => { TR_SEL = { land:'', who:'', flags:'', st:'' }; mountTrips(host); };
+  if (clr) clr.onclick = () => { TR_SEL = { land:'', who:'', flags:'', cc:'', st:'' }; mountTrips(host); };
 
   function refresh(){ host.querySelector('#trGrid').innerHTML = grid(); paintGrid(); }
   function paintGrid(){ host.querySelectorAll('[data-pgphoto]').forEach(el => pgPhoto(el, placeGet(el.dataset.pgphoto))); }

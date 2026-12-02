@@ -99,3 +99,23 @@ function guideReady(country){
 function guideWarm(country){
   try { guideReady(country); } catch (e){}
 }
+
+/* ---------- the world map ----------
+
+   Natural Earth outlines for thirteen countries plus a backdrop of
+   everywhere else: a quarter of a megabyte, read by exactly one
+   view. The same argument as the guides, so the same treatment.
+   The world page draws its country list first and awaits this
+   after, so the page is useful before the map arrives and is not
+   broken if it never does. */
+function worldMapReady(){
+  if (typeof WORLD_SHAPES !== 'undefined') return Promise.resolve(true);
+  return loadScriptOnce('assets/js/map/world.js');
+}
+
+/* Opening "The World" in the nav is a fair bet that the map is
+   about to be wanted, and the fetch then overlaps with the time it
+   takes to move the pointer down to the link. */
+function worldMapWarm(){
+  try { worldMapReady(); } catch (e){}
+}
