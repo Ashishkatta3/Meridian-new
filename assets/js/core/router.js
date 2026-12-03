@@ -26,7 +26,8 @@
      more; they live behind "The world", so that is what lights up
      for all of them as well as for the world page itself. */
   const NAV_UNDER_WORLD = ['world', 'italy', 'costarica', 'india', 'japan', 'spain',
-    'egypt', 'iceland', 'mexico', 'peru', 'france', 'portugal', 'morocco'];
+    'egypt', 'iceland', 'mexico', 'peru', 'france', 'portugal', 'morocco',
+    'thailand', 'vietnam', 'korea'];
 
   /* light up the matching nav item */
   function navMark(name){
@@ -303,6 +304,54 @@
     }
     if (hash === '/morocco' && typeof mountMorocco === 'function'){
       mountMorocco(page); view('morocco'); return;
+    }
+
+    /* ---- Thailand ---- */
+    m = hash.match(/^\/thailand\/place\/(.+)$/);
+    if (m && typeof mountThPlace === 'function'){
+      const pid = decodeURIComponent(m[1]);
+      if (typeof thPlaceGet === 'function' && thPlaceGet(pid)){
+        mountThPlace(page, pid); view('thailand'); return;
+      }
+    }
+    m = hash.match(/^\/thailand\/region\/([A-Za-z]{3})$/);
+    if (m && typeof mountThRegion === 'function'){
+      mountThRegion(page, m[1].toUpperCase()); view('thailand'); return;
+    }
+    if (hash === '/thailand' && typeof mountThailand === 'function'){
+      mountThailand(page); view('thailand'); return;
+    }
+
+    /* ---- Vietnam ---- */
+    m = hash.match(/^\/vietnam\/place\/(.+)$/);
+    if (m && typeof mountVnPlace === 'function'){
+      const pid = decodeURIComponent(m[1]);
+      if (typeof vnPlaceGet === 'function' && vnPlaceGet(pid)){
+        mountVnPlace(page, pid); view('vietnam'); return;
+      }
+    }
+    m = hash.match(/^\/vietnam\/region\/([A-Za-z]{3})$/);
+    if (m && typeof mountVnRegion === 'function'){
+      mountVnRegion(page, m[1].toUpperCase()); view('vietnam'); return;
+    }
+    if (hash === '/vietnam' && typeof mountVietnam === 'function'){
+      mountVietnam(page); view('vietnam'); return;
+    }
+
+    /* ---- Korea ---- */
+    m = hash.match(/^\/korea\/place\/(.+)$/);
+    if (m && typeof mountKrPlace === 'function'){
+      const pid = decodeURIComponent(m[1]);
+      if (typeof krPlaceGet === 'function' && krPlaceGet(pid)){
+        mountKrPlace(page, pid); view('korea'); return;
+      }
+    }
+    m = hash.match(/^\/korea\/region\/([A-Za-z]{3})$/);
+    if (m && typeof mountKrRegion === 'function'){
+      mountKrRegion(page, m[1].toUpperCase()); view('korea'); return;
+    }
+    if (hash === '/korea' && typeof mountKorea === 'function'){
+      mountKorea(page); view('korea'); return;
     }
 
     if (hash === '/world' && typeof mountWorld === 'function'){

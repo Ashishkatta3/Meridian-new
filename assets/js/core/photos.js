@@ -563,6 +563,180 @@ function photoTitlesMA(place){
   return out.filter((t, i) => t && out.indexOf(t) === i);
 }
 
+/* ---------- Thailand ----------
+
+   Two problems, both about transliteration rather than language.
+   The island prefix is spelled Ko in the romanisation Thailand
+   itself uses and Koh almost everywhere else, so Ko Samui and Koh
+   Samui are both live article titles depending on the island; and
+   the generic words that start half the names — Wat for a temple,
+   Doi for a northern mountain, Khao for a southern one, Ao for a
+   bay, Hat for a beach — are sometimes part of the article title
+   and sometimes dropped for an English equivalent. Both forms go
+   in, most specific first. */
+function photoTitlesTH(place){
+  const raw = String(place.name || '').trim();
+  const out = [];
+  try {
+    if (typeof TH_WIKI !== 'undefined' && TH_WIKI[place.id]) out.push(TH_WIKI[place.id]);
+  } catch(e){}
+
+  /* "Wat Rong Khun, the White Temple" is two usable titles, and
+     "Ko Mook & the Emerald Cave" is two places in one entry. */
+  const parts = raw.split(/\s*(?:&|,)\s*/)
+    .map(x => x.replace(/^the\s+/i, '').trim());
+  parts.forEach(x => x && out.push(x));
+
+  const n = parts[0] || raw;
+
+  /* Ko and Koh are the same word. Offer whichever this is not. */
+  if (/^Ko\s/i.test(n))       out.push(n.replace(/^Ko\s/i, 'Koh '));
+  else if (/^Koh\s/i.test(n)) out.push(n.replace(/^Koh\s/i, 'Ko '));
+
+  /* The generic word dropped, which is how several of these are
+     filed: Inthanon rather than Doi Inthanon. */
+  const stripped = n.replace(/^(Wat|Doi|Khao|Ao|Hat|Laem|Mu Ko|Tham|Prasat|Phu)\s+/i, '');
+  if (stripped && stripped !== n) out.push(stripped);
+
+  /* The Thai generic word goes on the front only when it is not
+     already there, so that Tham Lod does not become Tham Tham Lod. */
+  const pre = (word, s) => {
+    if (new RegExp('^' + word + '\\s', 'i').test(s)) return;
+    out.push(word + ' ' + s);
+  };
+  if (place.kind === 'wat')                                       pre('Wat', n);
+  if (place.kind === 'island'   && !/Island/i.test(n))          { pre('Ko', n); out.push(n + ' Island'); }
+  if (place.kind === 'park'     && !/National Park$/i.test(n))    out.push(n + ' National Park');
+  if (place.kind === 'marine'   && !/National Park$/i.test(n))    out.push(n + ' National Park');
+  if (place.kind === 'falls'    && !/Waterfall|Falls$/i.test(n))  out.push(n + ' Waterfall');
+  if (place.kind === 'cave'     && !/Cave$/i.test(n))           { out.push(n + ' Cave'); pre('Tham', n); }
+  if (place.kind === 'mountain' && !/^Khao\s/i.test(n))           pre('Doi', n);
+  if (place.kind === 'beach'    && !/Beach$/i.test(n))          { out.push(n + ' Beach'); pre('Hat', n); }
+
+  out.push(n + ', Thailand', n + ' (Thailand)');
+  return out.filter((t, i) => t && out.indexOf(t) === i);
+}
+
+/* ---------- Vietnam ----------
+
+   Vietnamese is written with a lot of diacritics and Wikipedia
+   files most of these under the accented form — Hạ Long, Hội An,
+   Đà Nẵng — with the plain-ASCII spelling as a redirect. The
+   plain form is what this atlas carries and what is tried first,
+   because a redirect resolves perfectly well; the generic words
+   are then offered in both languages, since Chua and Pagoda,
+   Nui and Mountain, Hang and Cave are all live article titles
+   somewhere in the country. Saigon is kept beside Ho Chi Minh
+   City because the older name is still the commoner one in
+   article titles about the city's districts. */
+function photoTitlesVN(place){
+  const raw = String(place.name || '').trim();
+  const out = [];
+  try {
+    if (typeof VN_WIKI !== 'undefined' && VN_WIKI[place.id]) out.push(VN_WIKI[place.id]);
+  } catch(e){}
+
+  const parts = raw.split(/\s*(?:&|,)\s*/)
+    .map(x => x.replace(/^the\s+/i, '').trim());
+  parts.forEach(x => x && out.push(x));
+
+  const n = parts[0] || raw;
+
+  const stripped = n.replace(/^(Hang|Chua|Nui|Vinh|Ho|Bai|Cho|Dinh|Thap|Cu Lao)\s+/i, '');
+  if (stripped && stripped !== n) out.push(stripped);
+
+  /* The Vietnamese generic goes on the front only when it is not
+     already there: Hang Son Doong is a cave called Hang Son Doong,
+     not a cave called Hang Hang Son Doong. */
+  const pre = (word, s) => {
+    if (new RegExp('^' + word + '\\s', 'i').test(s)) return;
+    out.push(word + ' ' + s);
+  };
+  if (place.kind === 'cave'     && !/Cave$/i.test(n))          { out.push(n + ' Cave'); pre('Hang', n); }
+  if (place.kind === 'pagoda'   && !/Pagoda$/i.test(n))        { out.push(n + ' Pagoda'); pre('Chua', n); }
+  if (place.kind === 'temple'   && !/Temple$/i.test(n))          out.push(n + ' Temple');
+  if (place.kind === 'park'     && !/National Park$/i.test(n))   out.push(n + ' National Park');
+  if (place.kind === 'island'   && !/Island$/i.test(n))        { out.push(n + ' Island'); pre('Cu Lao', n); }
+  if (place.kind === 'mountain' && !/Mountain$/i.test(n))      { pre('Mount', n); pre('Nui', n); }
+  if (place.kind === 'bay'      && !/Bay$/i.test(n))           { out.push(n + ' Bay'); pre('Vinh', n); }
+  if (place.kind === 'beach'    && !/Beach$/i.test(n))         { out.push(n + ' Beach'); pre('Bai', n); }
+  if (place.kind === 'market'   && !/Market$/i.test(n))        { out.push(n + ' Market'); pre('Cho', n); }
+  if (place.kind === 'pass'     && !/Pass$/i.test(n))            out.push(n + ' Pass');
+
+  if (/Saigon/i.test(n))             out.push(n.replace(/Saigon/i, 'Ho Chi Minh City'));
+  if (/Ho Chi Minh City/i.test(n))   out.push(n.replace(/Ho Chi Minh City/i, 'Saigon'));
+
+  out.push(n + ', Vietnam', n + ' (Vietnam)');
+  return out.filter((t, i) => t && out.indexOf(t) === i);
+}
+
+/* ---------- South Korea ----------
+
+   Korean place names carry their category as a suffix rather than
+   a separate word: -sa is a temple, -san a mountain, -gung a
+   palace, -do an island, -cheon a stream, -seowon an academy. So
+   Bulguksa already means Bulguk Temple and Wikipedia files it
+   under the fused form, which is what this atlas carries and what
+   goes in first. The split forms go in behind it, because a
+   handful are filed the other way round: Mount Seorak and Seorak
+   Mountain both resolve.
+
+   The second problem is that Korea changed romanisation system in
+   2000. McCune-Reischauer, which everything published before then
+   used, writes the same consonants as k, t, p and ch where Revised
+   Romanisation writes g, d, b and j: Gyeongju and Kyongju, Busan
+   and Pusan. Older photographs are filed under the older spelling,
+   so the initial consonant is offered both ways. */
+function photoTitlesKR(place){
+  const raw = String(place.name || '').trim();
+  const out = [];
+  try {
+    if (typeof KR_WIKI !== 'undefined' && KR_WIKI[place.id]) out.push(KR_WIKI[place.id]);
+  } catch(e){}
+
+  const parts = raw.split(/\s*(?:&|,)\s*/)
+    .map(x => x.replace(/^the\s+/i, '').trim());
+  parts.forEach(x => x && out.push(x));
+
+  const n = parts[0] || raw;
+
+  /* The fused suffix unpacked into English, for the few filed
+     that way, and the bare stem for the ones filed under it. */
+  const suffix = [
+    [/san$/i,     [' Mountain', ''], 'Mount '],
+    [/sa$/i,      [' Temple',   '']],
+    [/gung$/i,    [' Palace',   '']],
+    [/gul$/i,     [' Cave',     '']],
+    [/sanseong$/i,[' Fortress', '']],
+    [/seowon$/i,  [' Confucian Academy', '']]
+  ];
+  suffix.forEach(([re, [word, _], pre]) => {
+    if (!re.test(n)) return;
+    const stem = n.replace(re, '');
+    if (!stem) return;
+    out.push(stem + word);
+    if (pre) out.push(pre + stem);
+  });
+
+  if (place.kind === 'temple'   && !/sa$|Temple$/i.test(n))       out.push(n + ' Temple');
+  if (place.kind === 'mountain' && !/san$|Mountain$/i.test(n))    out.push(n + 'san', 'Mount ' + n);
+  if (place.kind === 'park'     && !/National Park$/i.test(n))    out.push(n + ' National Park');
+  if (place.kind === 'island'   && !/do$|Island$/i.test(n))       out.push(n + 'do', n + ' Island');
+  if (place.kind === 'market'   && !/Market$/i.test(n))           out.push(n + ' Market');
+  if (place.kind === 'fortress' && !/Fortress$/i.test(n))         out.push(n + ' Fortress');
+  if (place.kind === 'tomb'     && !/Tomb|tumul/i.test(n))         out.push(n + ' Tombs');
+
+  /* The pre-2000 romanisation of the initial consonant, applied
+     only to single-word names. Those are the Korean ones, where
+     the swap is the point; a name with a space in it has English
+     words in it, and turning Third into Dhird helps nobody. */
+  const mr = { G: 'K', D: 'T', B: 'P', J: 'Ch', K: 'G', T: 'D', P: 'B' };
+  if (!/\s/.test(n) && mr[n.charAt(0)]) out.push(mr[n.charAt(0)] + n.slice(1));
+
+  out.push(n + ', South Korea', n + ' (South Korea)');
+  return out.filter((t, i) => t && out.indexOf(t) === i);
+}
+
 function photoTitles(place){
   if (place && place.country === 'IT') return photoTitlesIT(place);
   if (place && place.country === 'CR') return photoTitlesCR(place);
@@ -576,6 +750,9 @@ function photoTitles(place){
   if (place && place.country === 'FR') return photoTitlesFR(place);
   if (place && place.country === 'PT') return photoTitlesPT(place);
   if (place && place.country === 'MA') return photoTitlesMA(place);
+  if (place && place.country === 'TH') return photoTitlesTH(place);
+  if (place && place.country === 'VN') return photoTitlesVN(place);
+  if (place && place.country === 'KR') return photoTitlesKR(place);
   const st = STATE_FULL[place.abbr] || place.abbr;
   const n  = place.name;
   /* Shared name: qualify first, bare name only as a last resort. */

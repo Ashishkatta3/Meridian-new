@@ -267,6 +267,77 @@ const SEASON = {
   },
 
   /* ---------------- Asia ---------------- */
+  TH: {
+    peak:     { m: [11, 12, 1, 2], line: 'The cool, dry season and the busiest months of the year. Christmas and New Year on the islands are booked out and priced accordingly, and the whole country is pleasant.' },
+    shoulder: { m: [3, 4, 10], line: 'Hotter or wetter than the peak but much better value, with the sights far quieter.' },
+    low:      { m: [5, 6, 7, 8, 9], line: 'The green season. Rain in heavy bursts rather than all day, the lowest prices of the year, and the gulf islands at their best while the Andaman gets the monsoon.' },
+    weather: [
+      { m: [3, 4, 5], name: 'The hot season', line: 'April is the hottest month in the country, regularly past 40C in the central plain, and the open ruin sites at Ayutthaya and Sukhothai are punishing after about ten in the morning.' },
+      { m: [2, 3, 4], name: 'The burning season', line: 'Stubble and forest burning fills the northern valleys with smoke from February to April, and Chiang Mai regularly tops the world air-quality tables. Nobody mentions this when recommending the cool season.',
+        where: ['CHM', 'CRI', 'MHS', 'SUK'] },
+      { m: [5, 6, 7, 8, 9, 10], name: 'Southwest monsoon on the Andaman', line: 'Heavy rain and real swell on the west coast, with the Similan and Surin marine parks closed outright from about mid-May to mid-October. The gulf islands are dry.',
+        where: ['PHU', 'KRB', 'TRG'] },
+      { m: [10, 11, 12], name: 'Northeast monsoon on the gulf', line: 'November is the wettest month on Samui and Pha Ngan and boats are cancelled in a blow, which is exactly when the Andaman is drying out.',
+        where: ['SAM', 'HUA', 'PAT', 'CHG'] }
+    ],
+    events: [
+      { from: [4, 11], to: [4, 17], name: 'Songkran',
+        line: 'Thai new year, and a nationwide water fight for three days. Banks and many businesses close, long-distance transport fills, and anything electronic needs a dry bag.' },
+      { from: [11, 1], to: [11, 20], name: 'Loi Krathong and Yi Peng',
+        line: 'The November full moon, when floats go onto every waterway. In Chiang Mai it coincides with Yi Peng and the lanterns, and every bed in the city goes months ahead.',
+        where: ['CHM', 'CRI', 'SUK'] },
+      { from: [9, 25], to: [10, 20], name: 'The Vegetarian Festival',
+        line: 'Nine days observed hardest in Phuket, with street processions that involve a degree of self-mortification visitors are not always prepared for, and excellent meat-free food everywhere.',
+        where: ['PHU'] }
+    ]
+  },
+
+  VN: {
+    peak:     { m: [12, 1, 2, 3], line: 'The dry months in the south and the cool, clear ones in the north. Christmas, New Year and Tet are the three weeks to book furthest ahead.' },
+    shoulder: { m: [4, 10, 11], line: 'Spring and autumn in the north, which are the best weeks there, though the centre is wet in October and November.' },
+    low:      { m: [5, 6, 7, 8, 9], line: 'Hot and wet almost everywhere, with the southern downpour arriving most afternoons and the northern terraces at their greenest.' },
+    weather: [
+      { m: [9, 10, 11, 12], name: 'The central wet season', line: 'The thing that catches everyone out: Hue and Hoi An get their rain when the north and the south are dry. October and November are the wettest months of the year here, with flooding in the Hoi An old town most years.',
+        where: ['QBI', 'HUE', 'DNG', 'QNH'] },
+      { m: [12, 1, 2], name: 'The northern winter', line: 'Hanoi drops to around ten degrees and sits under grey drizzle, Sapa and Ha Giang go close to freezing and occasionally see snow, and almost nothing is heated.',
+        where: ['HAN', 'HAG', 'HAL', 'SAP', 'NBI'] },
+      { m: [6, 7, 8, 9, 10, 11], name: 'Typhoon season', line: 'Storms track south through the season and the centre takes the worst of it in September and October. Landfall closes Ha Long Bay cruises and the Phu Quoc and Con Dao ferries for days at a time.' },
+      { m: [9, 10], name: 'The rice harvest', line: 'The northern terraces are gold for about three weeks from the middle of September, which is the narrow window every photograph of Sapa and Mu Cang Chai is taken in.',
+        where: ['SAP', 'HAG'] }
+    ],
+    events: [
+      { from: [1, 20], to: [2, 20], name: 'Tet',
+        line: 'The lunar new year, and the one week the country stops. Transport sells out weeks ahead, a great many businesses close for three to five days, and prices rise. The exact date moves between late January and mid-February.' },
+      { from: [2, 1], to: [8, 31], name: 'The Phong Nha cave season',
+        line: 'The expedition caves, Son Doong and Hang En among them, run only from February to August. The river caves flood and close when the water is high, usually September to November.',
+        where: ['QBI'] },
+      { from: [4, 30], to: [5, 3], name: 'Reunification Day and Labour Day',
+        line: 'Two public holidays back to back at the end of April, which the country travels for. Domestic flights and beach hotels fill.' }
+    ]
+  },
+
+  KR: {
+    peak:     { m: [4, 5, 10], line: 'Blossom in April, green hills in May and the autumn colour in October, which are the three things Koreans themselves travel for. Mountain parks and Jeju book out.' },
+    shoulder: { m: [3, 6, 9, 11], line: 'Either side of the best weeks: cheaper, quieter and still good, with the first or last of the colour.' },
+    low:      { m: [12, 1, 2, 7, 8], line: 'Deep winter and the hot, wet middle of summer. The ski resorts are the winter exception and are themselves at their peak.' },
+    weather: [
+      { m: [12, 1, 2], name: 'Winter', line: 'Cold, dry and often brilliantly clear, with real snow in Gangwon and on the east coast. The wind comes off the Asian landmass and makes it feel colder than the number.' },
+      { m: [3, 4, 5], name: 'Yellow dust', line: 'Spring brings sand off the Gobi and the north China plain, and the west of the country can sit under it for days. It is the one air-quality fact that changes what you do on a given morning.' },
+      { m: [6, 7], name: 'Jangma, the rainy season', line: 'A stationary front sits over the peninsula from about the end of June to late July and delivers a third of the annual rain. National park trails close for landslide risk and the closures are enforced.' },
+      { m: [7, 8], name: 'Summer heat', line: 'Hot and very humid, past 35C in the cities with little relief at night. Everyone who can leaves for the coast or the mountains.' }
+    ],
+    events: [
+      { from: [3, 20], to: [4, 15], name: 'Cherry blossom',
+        line: 'The front moves north: Jeju from about the third week of March, Busan and the south coast a few days later, Seoul around the 5th to the 10th of April. Full bloom lasts roughly a week in any one place.' },
+      { from: [10, 10], to: [11, 10], name: 'Autumn colour',
+        line: 'The other front, running the other way: Seoraksan from the last week of September, the central mountains through October, the southern parks in the first ten days of November. The mountain parks are at their busiest of the year.' },
+      { from: [9, 10], to: [10, 10], name: 'Chuseok',
+        line: 'The harvest holiday, on the eighth lunar month’s full moon. Three days when the country travels home, trains sell out weeks ahead and many restaurants close, though the palaces open free.' },
+      { from: [1, 20], to: [2, 20], name: 'Seollal',
+        line: 'The lunar new year. Three days of closures and full transport, with the same pattern as Chuseok.' }
+    ]
+  },
+
   IN: {
     peak:     { m: [11, 12, 1, 2], line: 'The cool, dry months and the right time for almost the whole country. Christmas and New Year in Rajasthan, Goa and Kerala are booked out and priced accordingly.' },
     shoulder: { m: [3, 10], line: 'Warming up or drying out, with the sights far quieter than in the peak.' },

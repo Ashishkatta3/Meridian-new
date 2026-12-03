@@ -39,8 +39,9 @@ function buildSearchIndex(){
     atlasAllIds().forEach(id => {
       const p = atlasPlaceGet(id);
       if (!p) return;
+      const sub = p.cc === 'US' ? p.regionName : p.regionName + ', ' + p.country;
       idx.push({ id: id, name: p.name, lname: p.name.toLowerCase(),
-                 sub: p.cc === 'US' ? p.regionName : p.regionName + ', ' + p.country,
+                 sub: sub, lsub: sub.toLowerCase(),
                  cc: p.cc, country: p.country, href: p.href,
                  kind: p.kind, prom: p.prom || 1, isPlace: true });
     });
@@ -50,8 +51,9 @@ function buildSearchIndex(){
     PLACE_IDS.forEach(id => {
       const p = placeGet(id);
       if (!p) return;
+      const sub = stateName(p.abbr);
       idx.push({ id: id, name: p.name, lname: p.name.toLowerCase(),
-                 sub: stateName(p.abbr), cc: 'US', href: '#/place/' + id,
+                 sub: sub, lsub: sub.toLowerCase(), cc: 'US', href: '#/place/' + id,
                  kind: p.kind, prom: p.prom || 1, isPlace: true });
     });
   }
@@ -70,7 +72,7 @@ function buildSearchIndex(){
       SPOTS[pid].forEach((s, i) => {
         if (!s || !s[0]) return;
         idx.push({ id: spotId(pid, i), name: s[0], lname: s[0].toLowerCase(),
-                   sub: sub, cc: 'US', href: '#/place/' + pid,
+                   sub: sub, lsub: sub.toLowerCase(), cc: 'US', href: '#/place/' + pid,
                    kind: 'spot', prom: (p.prom || 1) - 2, isPlace: false });
       });
     });
@@ -91,10 +93,23 @@ function searchAll(query, limit){
   for (let i = 0; i < idx.length; i++){
     const r = idx[i];
     const at = r.lname.indexOf(q);
-    if (at === -1) continue;
-    let score = at === 0 ? 1000 : 500 - Math.min(at, 100);
-    if (r.lname === q) score += 500;
-    if (r.isPlace) score += 120;
+    let score;
+    if (at !== -1){
+      score = at === 0 ? 1000 : 500 - Math.min(at, 100);
+      if (r.lname === q) score += 500;
+      if (r.isPlace) score += 120;
+    } else {
+      /* Fall back to where the place IS, not only what it is
+         called. Searching "gyeongju" used to return nothing,
+         because none of the dozen places in Gyeongju happens to
+         have the city in its name; so did "thailand", "tuscany"
+         and every other region and country in the atlas. These
+         score far below any name match, so a real name always
+         wins and the region matches fill in underneath. */
+      if (!r.lsub || r.lsub.indexOf(q) === -1) continue;
+      score = 200 - Math.min(r.lsub.indexOf(q), 60);
+      if (r.isPlace) score += 40;
+    }
     score += (r.prom || 0) * 4;
     out.push({ id: r.id, name: r.name, sub: r.sub, cc: r.cc, country: r.country,
                href: r.href, kind: r.kind, isPlace: r.isPlace, score: score });
