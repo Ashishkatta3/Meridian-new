@@ -1,11 +1,75 @@
-# Meridian, v39
+# Meridian, v40
 
 The whole site, not a patch. Everything the site needs is in this
 folder; push it as it stands.
 
-Service worker version is **v39** and every asset tag in
-`index.html` is stamped `?v=39` to match. Do not bump one without
+Service worker version is **v40** and every asset tag in
+`index.html` is stamped `?v=40` to match. Do not bump one without
 the other.
+
+---
+
+## 0. Wave one of the new countries: Thailand, Vietnam, South Korea
+
+Three countries, 510 places, all written up to the same depth as
+Italy rather than summarised. They are in the atlas from the start,
+which means they are in the search box, the planner, trips and the
+world map on the same footing as the twelve that came before.
+
+**Scale.** Thailand 170 places across 15 regions, Vietnam 170
+across 14, South Korea 170 across 14. Every place has three
+paragraphs of introduction, six things to see and the four
+practical lines, which averages 324, 322 and 308 words a guide.
+
+**New data files.**
+
+- `assets/js/data/th.places.js`, `vn.places.js`, `kr.places.js` —
+  the place tables, region tables and the helper predicates each
+  country's live panel needs.
+- `assets/js/data/th.guide.js`, `vn.guide.js`, `kr.guide.js` — the
+  written guides, plus a `TH_WIKI` / `VN_WIKI` / `KR_WIKI` override
+  list for the photograph lookup (39, 59 and 53 entries).
+- `assets/js/core/th.live.js`, `vn.live.js`, `kr.live.js` — the
+  live panels: local time against the sun, season note, weather,
+  sea state, air quality, holidays, sunrise and moon.
+- `assets/js/pages/th.js`, `vn.js`, `kr.js` — the country, region
+  and place views, generated from the shared page template.
+
+**Wired into everything that already existed.**
+
+- `core/atlas.js` carries three more rows, so 114 new region codes
+  join the registry. All 391 codes checked for collisions; none.
+- `core/season.js` has curated peak, shoulder and low months for
+  each, plus the weather and event windows the planner reads when
+  you put dates on a trip: Thailand's burning season and the two
+  monsoons on opposite coasts, Vietnam's central wet season and the
+  two rice harvests, Korea's blossom front and foliage line.
+- `core/lazy.js` loads each guide file only when you open a place
+  in that country, which keeps the first paint the same size as
+  before.
+- `tools/gen-world.js` now emits Thailand, Vietnam and Korea on the
+  world map, each with a click radius capped at half the distance
+  to its nearest neighbour. Thailand and Vietnam sit thirteen
+  pixels apart at this projection, so two equal discs would have
+  meant clicking one and getting the other.
+- `core/photos.js` has a resolver per country, because the
+  transliteration differs: Ko against Koh and the generic words
+  Wat, Doi, Khao and Ao for Thailand; the accented and plain forms
+  plus Chua, Nui and Hang for Vietnam; the fused suffixes -sa,
+  -san, -gung and the pre-2000 romanisation of the initial
+  consonant for Korea.
+
+**Korea-specific detail.** `kr.places.js` computes a blossom date
+and a foliage date per place from its latitude and elevation,
+because the cherry front moves north up the peninsula over about
+three weeks and the autumn colour line moves south. `kr.live.js`
+reads both, so a place page says how many days from blossom or
+foliage *that* place is rather than quoting one national date.
+
+**Still to come.** Wave two is Turkey, Indonesia and China at the
+same depth, with Indonesia at 260 places and China at 320. Their
+region codes are already reserved and checked against the existing
+391, so nothing in this release has to move when they land.
 
 ---
 

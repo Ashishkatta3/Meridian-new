@@ -34,7 +34,7 @@
    caches are named from it, so a new version cannot read an old
    shell — the bug where a phone holds one new file next to one old
    one is impossible by construction here. */
-const VERSION = 'v39';
+const VERSION = 'v40';
 
 const SHELL  = 'meridian-shell-'  + VERSION;
 const DATA   = 'meridian-data-'   + VERSION;
@@ -95,6 +95,9 @@ const SHELL_FILES = [
   'assets/js/core/fr.live.js',
   'assets/js/core/pt.live.js',
   'assets/js/core/ma.live.js',
+  'assets/js/core/th.live.js',
+  'assets/js/core/vn.live.js',
+  'assets/js/core/kr.live.js',
   'assets/js/core/offline.js',
 
   'assets/js/map/icons.js',
@@ -123,6 +126,9 @@ const SHELL_FILES = [
   'assets/js/pages/fr.js',
   'assets/js/pages/pt.js',
   'assets/js/pages/ma.js',
+  'assets/js/pages/th.js',
+  'assets/js/pages/vn.js',
+  'assets/js/pages/kr.js',
   'assets/js/pages/world.js',
 
 
@@ -145,6 +151,9 @@ const SHELL_FILES = [
   'assets/js/data/fr.places.js',
   'assets/js/data/pt.places.js',
   'assets/js/data/ma.places.js',
+  'assets/js/data/th.places.js',
+  'assets/js/data/vn.places.js',
+  'assets/js/data/kr.places.js',
   'assets/js/core/atlas.js',
   'assets/js/core/season.js',
 

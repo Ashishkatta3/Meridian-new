@@ -17,7 +17,10 @@ const WANT = {
   US: ['840'], MX: ['484'], CR: ['188'], PE: ['604'],
   IT: ['380'], ES: ['724'], IS: ['352'], FR: ['250'], PT: ['620'],
   EG: ['818'], MA: ['504', '732'],
-  IN: ['356'], JP: ['392']
+  IN: ['356'], JP: ['392'],
+  /* Wave one of the six new countries. Indonesia, Turkey and
+     China follow in wave two. */
+  TH: ['764'], VN: ['704'], KR: ['410']
 };
 
 /* Pieces to leave out: territories that belong to a country
@@ -133,8 +136,9 @@ const head = `/* ===========================================================
    WORLD_GRATICULE   meridians and parallels every twenty degrees
    WORLD_REST        all the land not yet in the atlas, as one path
    WORLD_SHAPES      cc -> { d, cx, cy }, the countries that are,
-                     cx and cy being the centre of area, which for
-                     all thirteen of these falls on land
+                     cx and cy being the centre of the country's
+                     largest landmass, and r a click radius capped
+                     so that neighbouring countries never overlap
 
    Regenerate with tools/gen-world.js when a country is added.
    =========================================================== */
@@ -146,8 +150,26 @@ const WORLD_REST = '${restD}';
 const WORLD_SHAPES = {
 `;
 
+/* A click target for each country, because Costa Rica is about
+   twenty pixels across at this size and Iceland not much better.
+   The radius is capped at half the distance to the nearest other
+   country's anchor, so that neighbours never overlap: Thailand and
+   Vietnam sit thirteen pixels apart and two thirteen-pixel discs
+   over them would mean clicking one and getting the other. */
+const keys = Object.keys(out);
+keys.forEach(cc => {
+  const a = out[cc];
+  let nearest = Infinity;
+  keys.forEach(other => {
+    if (other === cc) return;
+    const b = out[other];
+    nearest = Math.min(nearest, Math.hypot(a.cx - b.cx, a.cy - b.cy));
+  });
+  a.r = Math.max(4, Math.min(13, Math.floor(nearest / 2)));
+});
+
 const body = Object.entries(out)
-  .map(([cc, v]) => `  ${cc}: { d: '${v.d}', cx: ${v.cx}, cy: ${v.cy} }`)
+  .map(([cc, v]) => `  ${cc}: { d: '${v.d}', cx: ${v.cx}, cy: ${v.cy}, r: ${v.r} }`)
   .join(',\n');
 
 fs.writeFileSync('world.js', head + body + '\n};\n');
@@ -158,4 +180,4 @@ console.log('  rest     ' + kb(restD.length));
 console.log('  graticule' + kb(grat.length));
 Object.entries(out).sort((a, b) => b[1].d.length - a[1].d.length)
   .forEach(([cc, v]) => console.log('  ' + cc + '  ' + kb(v.d.length).padStart(9)
-    + '   centroid ' + v.cx + ',' + v.cy));
+    + '   anchor ' + v.cx + ',' + v.cy + '  r' + v.r));
