@@ -96,30 +96,14 @@ function mountPortugal(host){
    =========================================================== */
 function renderPtRegion(code){
   const r = PT_REGIONS[code];
-  /* A mistyped or stale region code should not be a dead end:
-     name the country, say what went wrong and list the regions
-     that do exist so the reader can carry on from here. */
-  if (!r){
-    const all = PT_REGION_IDS.map(code =>
-      '<a class="tr-card" href="#/portugal/region/' + code + '">'
-      + '<span class="tr-card-tx"><i>' + ptEsc(PT_REGIONS[code][1]) + '</i>'
-      + '<b>' + ptEsc(PT_REGIONS[code][0]) + '</b>'
-      + '<em title="Places in the atlas">' + ptRegionPlaces(code).length + '</em>'
-      + '</span></a>').join('');
-    return '<section class="wrap pg">'
-      + '<a class="pl-back" href="#/portugal">&larr; Portugal</a>'
-      + '<div class="pg-head"><div><span class="lab">Not found</span>'
-      + '<h1>No region ' + ptEsc(code) + '</h1>'
-      + '<p class="pg-sub">That code is not one of the ' + PT_REGION_IDS.length
-      + ' regions of Portugal. Here they all are.</p></div></div>'
-      + '<div class="pg-sec"><div class="tr-grid">' + all + '</div></div></section>';
-  }
+  if (!r) return '<section class="wrap pg"><a class="pl-back" href="#/portugal">&larr; Portugal</a>'
+    + '<p>No such region.</p></section>';
 
   const ids = ptRegionPlaces(code);
   let h = '<section class="wrap pg">'
     + '<a class="pl-back" href="#/portugal">&larr; Portugal</a>'
     + '<div class="pg-head"><div>'
-    + '<span class="lab">Community &middot; ' + ptEsc(r[1]) + '</span>'
+    + '<span class="lab">Region &middot; ' + ptEsc(r[1]) + '</span>'
     + '<h1>' + ptEsc(r[0]) + '</h1>'
     + '<p class="pg-sub">' + ptEsc(r[3]) + '</p>'
     + '<p class="pg-note">' + ids.length + (ids.length === 1 ? ' place' : ' places')
@@ -336,20 +320,11 @@ async function wirePtLive(host, p){
     }
   }
 
-  /* --- the Azores run an hour behind, which catches people
-         out at the connection --- */
-  if (typeof ptClockNote === 'function'){
-    const cn = ptClockNote(p);
-    if (cn) rows.push(ptRow('Time zone', 'Note', ptEsc(cn)));
+  /* --- what is open, which is the Portugal question --- */
+  if (typeof ptMealClock === 'function'){
+    const m = ptMealClock(p);
+    if (m) rows.push(ptRow('Right now', ptEsc(m.now), ptEsc(m.note)));
   }
-
-  /* --- island weather, which is a different animal --- */
-  if (typeof ptIslandNote === 'function'){
-    const il = ptIslandNote(p);
-    if (il) rows.push(ptRow(ptEsc(il.title), 'Note', ptEsc(il.note)));
-  }
-
-  /* --- the levadas, which close after rain and have no railing --- */
   draw();
 
   /* --- weather --- */
@@ -378,8 +353,11 @@ async function wirePtLive(host, p){
   let air = null;
   if (typeof ptLiveAir === 'function'){
     air = await ptLiveAir(p);
-    /* Nothing country-specific to add from the air feed here;
-       the general air quality row below covers it. */
+    if (typeof ptCalima === 'function'){
+      const cal = ptCalima(air, p);
+      if (cal) rows.push(ptRow('Calima',
+        'PM10 ' + cal.pm10, ptEsc(cal.note)));
+    }
     draw();
   }
 
@@ -415,15 +393,9 @@ async function wirePtLive(host, p){
         + '</em></span>').join('');
       rows.push('<div class="pl-fc">' + strip + '</div>');
     }
-    /* The nortada, which turns a hot morning into a cold
-       afternoon on the whole west coast. */
-    if (typeof ptNortadaNote === 'function'){
-      const no = ptNortadaNote(p, wx);
-      if (no) rows.push(ptRow('Nortada', no.speed + ' km/h', ptEsc(no.note)));
-    }
-    if (typeof ptLevadaNote === 'function'){
-      const lv = ptLevadaNote(p, wx);
-      if (lv) rows.push(ptRow(ptEsc(lv.title), 'Before you go', ptEsc(lv.note)));
+    if (typeof ptSnowNote === 'function'){
+      const sn = ptSnowNote(p, wx);
+      if (sn) rows.push(ptRow('Snow forecast', sn.cm + ' cm', ptEsc(sn.note)));
     }
     draw();
   }
@@ -471,8 +443,11 @@ async function wirePtLive(host, p){
         'up ' + ptEsc(lkClock(sun.sunrise, tz)) + ' · down ' + ptEsc(lkClock(sun.sunset, tz)), ''));
     }
   }
-  /* --- nothing further; the sun and moon rows above cover
-         what Portugal needs here --- */
+  if (typeof ptClockVsSun === 'function'){
+    const cs = ptClockVsSun(p);
+    if (cs) rows.push(ptRow('Sun vs clock',
+      cs.mins + ' min ' + (cs.early ? 'early' : 'late'), ptEsc(cs.note)));
+  }
   if (typeof ptMoon === 'function'){
     const moon = ptMoon();
     if (moon) rows.push(ptRow('Moon', ptEsc(moon.name),

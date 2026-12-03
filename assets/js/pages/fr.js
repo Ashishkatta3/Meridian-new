@@ -96,30 +96,14 @@ function mountFrance(host){
    =========================================================== */
 function renderFrRegion(code){
   const r = FR_REGIONS[code];
-  /* A mistyped or stale region code should not be a dead end:
-     name the country, say what went wrong and list the regions
-     that do exist so the reader can carry on from here. */
-  if (!r){
-    const all = FR_REGION_IDS.map(code =>
-      '<a class="tr-card" href="#/france/region/' + code + '">'
-      + '<span class="tr-card-tx"><i>' + frEsc(FR_REGIONS[code][1]) + '</i>'
-      + '<b>' + frEsc(FR_REGIONS[code][0]) + '</b>'
-      + '<em title="Places in the atlas">' + frRegionPlaces(code).length + '</em>'
-      + '</span></a>').join('');
-    return '<section class="wrap pg">'
-      + '<a class="pl-back" href="#/france">&larr; France</a>'
-      + '<div class="pg-head"><div><span class="lab">Not found</span>'
-      + '<h1>No region ' + frEsc(code) + '</h1>'
-      + '<p class="pg-sub">That code is not one of the ' + FR_REGION_IDS.length
-      + ' regions of France. Here they all are.</p></div></div>'
-      + '<div class="pg-sec"><div class="tr-grid">' + all + '</div></div></section>';
-  }
+  if (!r) return '<section class="wrap pg"><a class="pl-back" href="#/france">&larr; France</a>'
+    + '<p>No such region.</p></section>';
 
   const ids = frRegionPlaces(code);
   let h = '<section class="wrap pg">'
     + '<a class="pl-back" href="#/france">&larr; France</a>'
     + '<div class="pg-head"><div>'
-    + '<span class="lab">Community &middot; ' + frEsc(r[1]) + '</span>'
+    + '<span class="lab">Region &middot; ' + frEsc(r[1]) + '</span>'
     + '<h1>' + frEsc(r[0]) + '</h1>'
     + '<p class="pg-sub">' + frEsc(r[3]) + '</p>'
     + '<p class="pg-note">' + ids.length + (ids.length === 1 ? ' place' : ' places')
@@ -336,26 +320,10 @@ async function wireFrLive(host, p){
     }
   }
 
-  /* --- what is open, which in France is a real question and
-         not a joke about lunch --- */
-  if (typeof frOpenNow === 'function'){
-    const o = frOpenNow(p);
-    if (o) rows.push(frRow('Right now', frEsc(o.now), frEsc(o.note)));
-  }
-
-  /* --- the tide, which on this coast has drowned people --- */
-  if (typeof frTideNote === 'function'){
-    const td = frTideNote(p);
-    if (td) rows.push(frRow('Tide', frEsc(td.title), frEsc(td.note)));
-  }
-
-  /* --- lavender, which is six weeks rather than a season --- */
-  if (typeof frLavenderNote === 'function'){
-    const lv = frLavenderNote(p);
-    if (lv) rows.push(frRow('Lavender',
-      lv.state === 'open' ? 'In flower'
-        : lv.state === 'starting' ? 'Turning'
-        : lv.state === 'cut' ? 'Cut' : 'Out of season', frEsc(lv.note)));
+  /* --- what is open, which is the France question --- */
+  if (typeof frMealClock === 'function'){
+    const m = frMealClock(p);
+    if (m) rows.push(frRow('Right now', frEsc(m.now), frEsc(m.note)));
   }
   draw();
 
@@ -385,11 +353,10 @@ async function wireFrLive(host, p){
   let air = null;
   if (typeof frLiveAir === 'function'){
     air = await frLiveAir(p);
-    /* August, which empties the restaurants and fills the
-       coast, and is a planning fact rather than a cliché. */
-    if (typeof frAugustNote === 'function'){
-      const au = frAugustNote(p);
-      if (au) rows.push(frRow(frEsc(au.title), 'Note', frEsc(au.note)));
+    if (typeof frCalima === 'function'){
+      const cal = frCalima(air, p);
+      if (cal) rows.push(frRow('Calima',
+        'PM10 ' + cal.pm10, frEsc(cal.note)));
     }
     draw();
   }
@@ -426,25 +393,9 @@ async function wireFrLive(host, p){
         + '</em></span>').join('');
       rows.push('<div class="pl-fc">' + strip + '</div>');
     }
-    /* The mistral, worked out from the wind rather than
-       assumed from the postcode. */
-    if (typeof frMistralNote === 'function'){
-      const mi = frMistralNote(p, wx);
-      if (mi) rows.push(frRow('Mistral', mi.speed + ' km/h', frEsc(mi.note)));
-    }
-    /* The alpine season, where the question is whether the pass
-       and the lift are open. */
-    if (typeof frAlpineNote === 'function'){
-      const al = frAlpineNote(p, null, wx);
-      if (al) rows.push(frRow('Mountain season',
-        al.state === 'winter' ? 'Ski season'
-          : al.state === 'summer' ? 'Walking season' : 'Between', frEsc(al.note)));
-    }
-    /* The harvest, which is September and October. */
-    if (typeof frHarvestNote === 'function'){
-      const hv = frHarvestNote(p);
-      if (hv) rows.push(frRow('Vendange',
-        hv.state === 'harvest' ? 'Harvest on' : 'Just after', frEsc(hv.note)));
+    if (typeof frSnowNote === 'function'){
+      const sn = frSnowNote(p, wx);
+      if (sn) rows.push(frRow('Snow forecast', sn.cm + ' cm', frEsc(sn.note)));
     }
     draw();
   }
@@ -492,11 +443,10 @@ async function wireFrLive(host, p){
         'up ' + frEsc(lkClock(sun.sunrise, tz)) + ' · down ' + frEsc(lkClock(sun.sunset, tz)), ''));
     }
   }
-  /* --- the queue, for the handful of places where the hour
-         is the whole difference --- */
-  if (typeof frCrowdNote === 'function'){
-    const cr = frCrowdNote(p);
-    if (cr) rows.push(frRow('Crowds', frEsc(cr.now), frEsc(cr.note)));
+  if (typeof frClockVsSun === 'function'){
+    const cs = frClockVsSun(p);
+    if (cs) rows.push(frRow('Sun vs clock',
+      cs.mins + ' min ' + (cs.early ? 'early' : 'late'), frEsc(cs.note)));
   }
   if (typeof frMoon === 'function'){
     const moon = frMoon();

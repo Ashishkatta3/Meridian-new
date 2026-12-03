@@ -95,30 +95,14 @@ function mountMorocco(host){
    =========================================================== */
 function renderMaRegion(code){
   const r = MA_REGIONS[code];
-  /* A mistyped or stale region code should not be a dead end:
-     name the country, say what went wrong and list the regions
-     that do exist so the reader can carry on from here. */
-  if (!r){
-    const all = MA_REGION_IDS.map(code =>
-      '<a class="tr-card" href="#/morocco/region/' + code + '">'
-      + '<span class="tr-card-tx"><i>' + maEsc(MA_REGIONS[code][1]) + '</i>'
-      + '<b>' + maEsc(MA_REGIONS[code][0]) + '</b>'
-      + '<em title="Places in the atlas">' + maRegionPlaces(code).length + '</em>'
-      + '</span></a>').join('');
-    return '<section class="wrap pg">'
-      + '<a class="pl-back" href="#/morocco">&larr; Morocco</a>'
-      + '<div class="pg-head"><div><span class="lab">Not found</span>'
-      + '<h1>No region ' + maEsc(code) + '</h1>'
-      + '<p class="pg-sub">That code is not one of the ' + MA_REGION_IDS.length
-      + ' regions of Morocco. Here they all are.</p></div></div>'
-      + '<div class="pg-sec"><div class="tr-grid">' + all + '</div></div></section>';
-  }
+  if (!r) return '<section class="wrap pg"><a class="pl-back" href="#/morocco">&larr; Morocco</a>'
+    + '<p>No such region.</p></section>';
 
   const ids = maRegionPlaces(code);
   let h = '<section class="wrap pg">'
     + '<a class="pl-back" href="#/morocco">&larr; Morocco</a>'
     + '<div class="pg-head"><div>'
-    + '<span class="lab">Community &middot; ' + maEsc(r[1]) + '</span>'
+    + '<span class="lab">Region &middot; ' + maEsc(r[1]) + '</span>'
     + '<h1>' + maEsc(r[0]) + '</h1>'
     + '<p class="pg-sub">' + maEsc(r[3]) + '</p>'
     + '<p class="pg-note">' + ids.length + (ids.length === 1 ? ' place' : ' places')
@@ -335,19 +319,10 @@ async function wireMaLive(host, p){
     }
   }
 
-  /* --- the Islamic calendar, which changes the hours of the
-         whole country for a month a year --- */
-  if (typeof maIslamicNote === 'function'){
-    const isl = maIslamicNote(p);
-    if (isl) rows.push(maRow('Islamic calendar', maEsc(isl.title),
-      maEsc(isl.note || '')));
-  }
-
-  /* --- whether the souk is up, which is the practical question
-         in a medina --- */
-  if (typeof maSoukClock === 'function'){
-    const sk = maSoukClock(p);
-    if (sk) rows.push(maRow('Right now', maEsc(sk.now), maEsc(sk.note)));
+  /* --- what is open, which is the Morocco question --- */
+  if (typeof maMealClock === 'function'){
+    const m = maMealClock(p);
+    if (m) rows.push(maRow('Right now', maEsc(m.now), maEsc(m.note)));
   }
   draw();
 
@@ -365,13 +340,9 @@ async function wireMaLive(host, p){
           + (c.relative_humidity_2m != null
              ? ' · ' + Math.round(c.relative_humidity_2m) + '% humidity' : '')));
 
-      if (typeof maHeatNote === 'function'){
-        const ht = maHeatNote(p, wx);
-        if (ht) rows.push(maRow('Heat',
-          ht.level === 'extreme' ? 'Dangerous'
-            : ht.level === 'severe' ? 'Very hot'
-            : ht.level === 'cold' ? 'Cold' : 'Hot', maEsc(ht.note)));
-      }
+      const heat = lkHeatAdvice(c.apparent_temperature);
+      if (heat) rows.push(maRow('Feels like',
+        Math.round(c.apparent_temperature) + '&deg;C', maEsc(heat)));
       sources.push('weather from Open-Meteo');
       draw();
     }
@@ -381,11 +352,10 @@ async function wireMaLive(host, p){
   let air = null;
   if (typeof maLiveAir === 'function'){
     air = await maLiveAir(p);
-    /* The chergui, which is wind direction and dust together
-       rather than either on its own. */
-    if (typeof maCherguiNote === 'function'){
-      const ch = maCherguiNote(p, wx, air);
-      if (ch) rows.push(maRow('Chergui', 'Off the desert', maEsc(ch.note)));
+    if (typeof maCalima === 'function'){
+      const cal = maCalima(air, p);
+      if (cal) rows.push(maRow('Calima',
+        'PM10 ' + cal.pm10, maEsc(cal.note)));
     }
     draw();
   }
@@ -422,21 +392,9 @@ async function wireMaLive(host, p){
         + '</em></span>').join('');
       rows.push('<div class="pl-fc">' + strip + '</div>');
     }
-    /* Snow and the passes, which shut without much warning. */
     if (typeof maSnowNote === 'function'){
       const sn = maSnowNote(p, wx);
-      if (sn) rows.push(maRow('Snow', sn.cm ? sn.cm + ' cm' : 'Season',
-        maEsc(sn.note)));
-    }
-    /* The desert at night, which nobody packs for. */
-    if (typeof maDesertNightNote === 'function'){
-      const dn = maDesertNightNote(p, wx);
-      if (dn) rows.push(maRow('Tonight', dn.low + '&deg;C', maEsc(dn.note)));
-    }
-    /* The trade wind coast, where the wind is the attraction. */
-    if (typeof maWindNote === 'function'){
-      const wn = maWindNote(p, wx);
-      if (wn) rows.push(maRow('Trade wind', wn.knots + ' kn', maEsc(wn.note)));
+      if (sn) rows.push(maRow('Snow forecast', sn.cm + ' cm', maEsc(sn.note)));
     }
     draw();
   }
@@ -484,10 +442,10 @@ async function wireMaLive(host, p){
         'up ' + maEsc(lkClock(sun.sunrise, tz)) + ' · down ' + maEsc(lkClock(sun.sunset, tz)), ''));
     }
   }
-  /* --- the desert sky, which is as dark as it gets --- */
-  if (typeof maSkyNote === 'function'){
-    const sk = maSkyNote(p);
-    if (sk) rows.push(maRow('The night sky', 'Dark', maEsc(sk)));
+  if (typeof maClockVsSun === 'function'){
+    const cs = maClockVsSun(p);
+    if (cs) rows.push(maRow('Sun vs clock',
+      cs.mins + ' min ' + (cs.early ? 'early' : 'late'), maEsc(cs.note)));
   }
   if (typeof maMoon === 'function'){
     const moon = maMoon();

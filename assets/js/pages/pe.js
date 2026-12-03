@@ -97,30 +97,14 @@ function mountPeru(host){
    =========================================================== */
 function renderPeRegion(code){
   const r = PE_REGIONS[code];
-  /* A mistyped or stale region code should not be a dead end:
-     name the country, say what went wrong and list the regions
-     that do exist so the reader can carry on from here. */
-  if (!r){
-    const all = PE_REGION_IDS.map(code =>
-      '<a class="tr-card" href="#/peru/region/' + code + '">'
-      + '<span class="tr-card-tx"><i>' + peEsc(PE_REGIONS[code][1]) + '</i>'
-      + '<b>' + peEsc(PE_REGIONS[code][0]) + '</b>'
-      + '<em title="Places in the atlas">' + peRegionPlaces(code).length + '</em>'
-      + '</span></a>').join('');
-    return '<section class="wrap pg">'
-      + '<a class="pl-back" href="#/peru">&larr; Peru</a>'
-      + '<div class="pg-head"><div><span class="lab">Not found</span>'
-      + '<h1>No region ' + peEsc(code) + '</h1>'
-      + '<p class="pg-sub">That code is not one of the ' + PE_REGION_IDS.length
-      + ' regions of Peru. Here they all are.</p></div></div>'
-      + '<div class="pg-sec"><div class="tr-grid">' + all + '</div></div></section>';
-  }
+  if (!r) return '<section class="wrap pg"><a class="pl-back" href="#/peru">&larr; Peru</a>'
+    + '<p>No such region.</p></section>';
 
   const ids = peRegionPlaces(code);
   let h = '<section class="wrap pg">'
     + '<a class="pl-back" href="#/peru">&larr; Peru</a>'
     + '<div class="pg-head"><div>'
-    + '<span class="lab">Community &middot; ' + peEsc(r[1]) + '</span>'
+    + '<span class="lab">Region &middot; ' + peEsc(r[1]) + '</span>'
     + '<h1>' + peEsc(r[0]) + '</h1>'
     + '<p class="pg-sub">' + peEsc(r[3]) + '</p>'
     + '<p class="pg-note">' + ids.length + (ids.length === 1 ? ' place' : ' places')
@@ -337,30 +321,10 @@ async function wirePeLive(host, p){
     }
   }
 
-  /* --- altitude first, because it is the one thing here that
-         can put somebody in hospital --- */
-  if (typeof peAltitudeNote === 'function'){
-    const alt = peAltitudeNote(p);
-    if (alt){
-      rows.push(peRow('Altitude', peEsc(alt.title), peEsc(alt.note)));
-      if (typeof peAcclimatiseNote === 'function'){
-        const ac = peAcclimatiseNote(p);
-        if (ac) rows.push(peRow('Acclimatising', 'Order matters', peEsc(ac)));
-      }
-    }
-  }
-
-  /* --- permits, which sell out months ahead --- */
-  if (typeof pePermitNote === 'function'){
-    const pm = pePermitNote(p);
-    if (pm) rows.push(peRow('Permits',
-      pm.state === 'closed' ? 'Closed' : 'Capped', peEsc(pm.note)));
-  }
-
-  /* --- the condor hour, which is the whole trip to Colca --- */
-  if (typeof peCondorHour === 'function'){
-    const cd = peCondorHour(p);
-    if (cd) rows.push(peRow('Condors', peEsc(cd.now), peEsc(cd.note)));
+  /* --- what is open, which is the Peru question --- */
+  if (typeof peMealClock === 'function'){
+    const m = peMealClock(p);
+    if (m) rows.push(peRow('Right now', peEsc(m.now), peEsc(m.note)));
   }
   draw();
 
@@ -390,11 +354,10 @@ async function wirePeLive(host, p){
   let air = null;
   if (typeof peLiveAir === 'function'){
     air = await peLiveAir(p);
-    /* Lima's grey, which is not rain and is not in any
-       forecast as weather. */
-    if (typeof peGaruaNote === 'function'){
-      const g = peGaruaNote(p, wx);
-      if (g) rows.push(peRow(peEsc(g.title), 'Marine layer', peEsc(g.note)));
+    if (typeof peCalima === 'function'){
+      const cal = peCalima(air, p);
+      if (cal) rows.push(peRow('Calima',
+        'PM10 ' + cal.pm10, peEsc(cal.note)));
     }
     draw();
   }
@@ -431,18 +394,9 @@ async function wirePeLive(host, p){
         + '</em></span>').join('');
       rows.push('<div class="pl-fc">' + strip + '</div>');
     }
-    /* Trails the wet season makes a bad idea rather than
-       merely a wet one. */
-    if (typeof peTrailNote === 'function'){
-      const tn = peTrailNote(p);
-      if (tn) rows.push(peRow('On the trail', 'Wet season', peEsc(tn)));
-    }
-    /* River level, which in the selva decides where a boat can go. */
-    if (typeof peRiverNote === 'function'){
-      const rv = peRiverNote(p);
-      if (rv) rows.push(peRow('River level',
-        rv.state === 'high' ? 'High water'
-          : rv.state === 'low' ? 'Low water' : 'Turning', peEsc(rv.note)));
+    if (typeof peSnowNote === 'function'){
+      const sn = peSnowNote(p, wx);
+      if (sn) rows.push(peRow('Snow forecast', sn.cm + ' cm', peEsc(sn.note)));
     }
     draw();
   }
@@ -490,11 +444,10 @@ async function wirePeLive(host, p){
         'up ' + peEsc(lkClock(sun.sunrise, tz)) + ' · down ' + peEsc(lkClock(sun.sunset, tz)), ''));
     }
   }
-  /* --- the southern sky, which at this height is the best
-         part of the night --- */
-  if (typeof peSkyNote === 'function'){
-    const sk = peSkyNote(p);
-    if (sk) rows.push(peRow('The night sky', 'Southern', peEsc(sk)));
+  if (typeof peClockVsSun === 'function'){
+    const cs = peClockVsSun(p);
+    if (cs) rows.push(peRow('Sun vs clock',
+      cs.mins + ' min ' + (cs.early ? 'early' : 'late'), peEsc(cs.note)));
   }
   if (typeof peMoon === 'function'){
     const moon = peMoon();

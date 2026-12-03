@@ -103,13 +103,17 @@ function wdMapHTML(){
     + '</g>'
     /* Costa Rica is about twenty pixels across at this size and
        Iceland is not much better, so every country also gets an
-       invisible disc at its centre that is comfortably bigger than
-       a fingertip. Without these the small countries are clickable
-       in theory and not in practice. */
+       invisible disc at its anchor that is easier to hit than the
+       shape. The radius comes from the geometry file, where it is
+       capped at half the distance to the nearest other country:
+       Thailand and Vietnam sit thirteen pixels apart and two equal
+       discs over them would mean clicking one and getting the
+       other. */
     + '<g class="wd-hits">'
     + shapes.map(cc => {
         const s = WORLD_SHAPES[cc];
-        return '<circle class="wd-hit" data-ct="' + cc + '" cx="' + s.cx + '" cy="' + s.cy + '" r="13">'
+        return '<circle class="wd-hit" data-ct="' + cc + '" cx="' + s.cx + '" cy="' + s.cy
+          + '" r="' + (s.r || 10) + '">'
           + '<title>' + wdEsc(loaded[cc].name) + '</title></circle>';
       }).join('')
     + '</g>'

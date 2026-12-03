@@ -97,30 +97,14 @@ function mountMexico(host){
    =========================================================== */
 function renderMxRegion(code){
   const r = MX_REGIONS[code];
-  /* A mistyped or stale region code should not be a dead end:
-     name the country, say what went wrong and list the regions
-     that do exist so the reader can carry on from here. */
-  if (!r){
-    const all = MX_REGION_IDS.map(code =>
-      '<a class="tr-card" href="#/mexico/region/' + code + '">'
-      + '<span class="tr-card-tx"><i>' + mxEsc(MX_REGIONS[code][1]) + '</i>'
-      + '<b>' + mxEsc(MX_REGIONS[code][0]) + '</b>'
-      + '<em title="Places in the atlas">' + mxRegionPlaces(code).length + '</em>'
-      + '</span></a>').join('');
-    return '<section class="wrap pg">'
-      + '<a class="pl-back" href="#/mexico">&larr; Mexico</a>'
-      + '<div class="pg-head"><div><span class="lab">Not found</span>'
-      + '<h1>No region ' + mxEsc(code) + '</h1>'
-      + '<p class="pg-sub">That code is not one of the ' + MX_REGION_IDS.length
-      + ' regions of Mexico. Here they all are.</p></div></div>'
-      + '<div class="pg-sec"><div class="tr-grid">' + all + '</div></div></section>';
-  }
+  if (!r) return '<section class="wrap pg"><a class="pl-back" href="#/mexico">&larr; Mexico</a>'
+    + '<p>No such region.</p></section>';
 
   const ids = mxRegionPlaces(code);
   let h = '<section class="wrap pg">'
     + '<a class="pl-back" href="#/mexico">&larr; Mexico</a>'
     + '<div class="pg-head"><div>'
-    + '<span class="lab">Community &middot; ' + mxEsc(r[1]) + '</span>'
+    + '<span class="lab">Region &middot; ' + mxEsc(r[1]) + '</span>'
     + '<h1>' + mxEsc(r[0]) + '</h1>'
     + '<p class="pg-sub">' + mxEsc(r[3]) + '</p>'
     + '<p class="pg-note">' + ids.length + (ids.length === 1 ? ' place' : ' places')
@@ -337,26 +321,10 @@ async function wireMxLive(host, p){
     }
   }
 
-  /* --- which clock, because four zones and Quintana Roo
-         keeps its own --- */
-  if (typeof mxClockNote === 'function'){
-    const cn = mxClockNote(p);
-    if (cn) rows.push(mxRow('Time zone', 'Note', mxEsc(cn)));
-  }
-
-  /* --- the height, which is why the first evening feels odd --- */
-  if (typeof mxAltitudeNote === 'function'){
-    const alt = mxAltitudeNote(p);
-    if (alt) rows.push(mxRow('Altitude', mxEsc(alt.title), mxEsc(alt.note)));
-  }
-
-  /* --- the hurricane season, which decides whether to book --- */
-  if (typeof mxHurricaneNote === 'function'){
-    const hur = mxHurricaneNote(p);
-    if (hur && hur.state !== 'closed'){
-      rows.push(mxRow('Hurricane season',
-        hur.state === 'peak' ? 'Peak weeks' : 'In season', mxEsc(hur.note)));
-    }
+  /* --- what is open, which is the Mexico question --- */
+  if (typeof mxMealClock === 'function'){
+    const m = mxMealClock(p);
+    if (m) rows.push(mxRow('Right now', mxEsc(m.now), mxEsc(m.note)));
   }
   draw();
 
@@ -386,19 +354,10 @@ async function wireMxLive(host, p){
   let air = null;
   if (typeof mxLiveAir === 'function'){
     air = await mxLiveAir(p);
-    /* Mexico City sits in a bowl at two thousand two hundred
-       metres and the air stops moving in winter, which is a
-       different problem from Saharan dust. */
-    if (air && air.current && air.current.pm2_5 != null && p.abbr === 'CDX'){
-      const pm = Math.round(air.current.pm2_5);
-      if (pm >= 25){
-        rows.push(mxRow('Valley air', 'PM2.5 ' + pm,
-          mxEsc(pm >= 55
-            ? 'A contingencia level. The city restricts traffic at these readings and '
-              + 'the advice is to keep exercise indoors.'
-            : 'The valley traps it, particularly on still winter mornings. Noticeable '
-              + 'if you are running or asthmatic.')));
-      }
+    if (typeof mxCalima === 'function'){
+      const cal = mxCalima(air, p);
+      if (cal) rows.push(mxRow('Calima',
+        'PM10 ' + cal.pm10, mxEsc(cal.note)));
     }
     draw();
   }
@@ -435,18 +394,9 @@ async function wireMxLive(host, p){
         + '</em></span>').join('');
       rows.push('<div class="pl-fc">' + strip + '</div>');
     }
-    /* The wildlife calendars, both of which are hard seasons
-       and both of which people book the wrong month for. */
-    if (typeof mxMonarchNote === 'function'){
-      const mo = mxMonarchNote(p);
-      if (mo) rows.push(mxRow('Monarchs',
-        mo.state === 'open' ? 'In season' : 'Closed', mxEsc(mo.note)));
-    }
-    if (typeof mxWhaleNote === 'function'){
-      const wh = mxWhaleNote(p);
-      if (wh) rows.push(mxRow('Whales',
-        wh.state === 'open' ? 'In season'
-          : wh.state === 'starting' ? 'Starting' : 'Out of season', mxEsc(wh.note)));
+    if (typeof mxSnowNote === 'function'){
+      const sn = mxSnowNote(p, wx);
+      if (sn) rows.push(mxRow('Snow forecast', sn.cm + ' cm', mxEsc(sn.note)));
     }
     draw();
   }
@@ -494,12 +444,10 @@ async function wireMxLive(host, p){
         'up ' + mxEsc(lkClock(sun.sunrise, tz)) + ' · down ' + mxEsc(lkClock(sun.sunset, tz)), ''));
     }
   }
-  /* --- the hour to be at an open site, which for a pyramid
-         in the Yucatán is the whole visit --- */
-  if (typeof mxSiteHour === 'function'){
-    const sh = mxSiteHour(p, wx);
-    if (sh) rows.push(mxRow('Best hour on site',
-      mxEsc(sh.best) + ' <small>feels ' + sh.feels + '&deg;</small>', mxEsc(sh.note)));
+  if (typeof mxClockVsSun === 'function'){
+    const cs = mxClockVsSun(p);
+    if (cs) rows.push(mxRow('Sun vs clock',
+      cs.mins + ' min ' + (cs.early ? 'early' : 'late'), mxEsc(cs.note)));
   }
   if (typeof mxMoon === 'function'){
     const moon = mxMoon();

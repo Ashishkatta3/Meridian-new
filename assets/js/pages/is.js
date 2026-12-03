@@ -111,7 +111,7 @@ function renderIsRegion(code){
   let h = '<section class="wrap pg">'
     + '<a class="pl-back" href="#/iceland">&larr; Iceland</a>'
     + '<div class="pg-head"><div>'
-    + '<span class="lab">Community &middot; ' + isEsc(r[1]) + '</span>'
+    + '<span class="lab">Region &middot; ' + isEsc(r[1]) + '</span>'
     + '<h1>' + isEsc(r[0]) + '</h1>'
     + '<p class="pg-sub">' + isEsc(r[3]) + '</p>'
     + '<p class="pg-note">' + ids.length + (ids.length === 1 ? ' place' : ' places')

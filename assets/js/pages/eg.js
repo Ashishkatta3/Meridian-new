@@ -106,7 +106,7 @@ function renderEgRegion(code){
   let h = '<section class="wrap pg">'
     + '<a class="pl-back" href="#/egypt">&larr; Egypt</a>'
     + '<div class="pg-head"><div>'
-    + '<span class="lab">Community &middot; ' + egEsc(r[1]) + '</span>'
+    + '<span class="lab">Region &middot; ' + egEsc(r[1]) + '</span>'
     + '<h1>' + egEsc(r[0]) + '</h1>'
     + '<p class="pg-sub">' + egEsc(r[3]) + '</p>'
     + '<p class="pg-note">' + ids.length + (ids.length === 1 ? ' place' : ' places')
