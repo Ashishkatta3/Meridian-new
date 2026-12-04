@@ -22,12 +22,12 @@
     navMark(name);
   }
 
-  /* The twelve country views have no nav link of their own any
+  /* The country views have no nav link of their own any
      more; they live behind "The world", so that is what lights up
      for all of them as well as for the world page itself. */
   const NAV_UNDER_WORLD = ['world', 'italy', 'costarica', 'india', 'japan', 'spain',
     'egypt', 'iceland', 'mexico', 'peru', 'france', 'portugal', 'morocco',
-    'thailand', 'vietnam', 'korea'];
+    'thailand', 'vietnam', 'korea', 'turkey', 'indonesia', 'china'];
 
   /* light up the matching nav item */
   function navMark(name){
@@ -352,6 +352,54 @@
     }
     if (hash === '/korea' && typeof mountKorea === 'function'){
       mountKorea(page); view('korea'); return;
+    }
+
+    /* ---- Turkey ---- */
+    m = hash.match(/^\/turkey\/place\/(.+)$/);
+    if (m && typeof mountTrPlace === 'function'){
+      const pid = decodeURIComponent(m[1]);
+      if (typeof trPlaceGet === 'function' && trPlaceGet(pid)){
+        mountTrPlace(page, pid); view('turkey'); return;
+      }
+    }
+    m = hash.match(/^\/turkey\/region\/([A-Za-z]{3})$/);
+    if (m && typeof mountTrRegion === 'function'){
+      mountTrRegion(page, m[1].toUpperCase()); view('turkey'); return;
+    }
+    if (hash === '/turkey' && typeof mountTurkey === 'function'){
+      mountTurkey(page); view('turkey'); return;
+    }
+
+    /* ---- Indonesia ---- */
+    m = hash.match(/^\/indonesia\/place\/(.+)$/);
+    if (m && typeof mountIdPlace === 'function'){
+      const pid = decodeURIComponent(m[1]);
+      if (typeof idPlaceGet === 'function' && idPlaceGet(pid)){
+        mountIdPlace(page, pid); view('indonesia'); return;
+      }
+    }
+    m = hash.match(/^\/indonesia\/region\/([A-Za-z]{3})$/);
+    if (m && typeof mountIdRegion === 'function'){
+      mountIdRegion(page, m[1].toUpperCase()); view('indonesia'); return;
+    }
+    if (hash === '/indonesia' && typeof mountIndonesia === 'function'){
+      mountIndonesia(page); view('indonesia'); return;
+    }
+
+    /* ---- China ---- */
+    m = hash.match(/^\/china\/place\/(.+)$/);
+    if (m && typeof mountCnPlace === 'function'){
+      const pid = decodeURIComponent(m[1]);
+      if (typeof cnPlaceGet === 'function' && cnPlaceGet(pid)){
+        mountCnPlace(page, pid); view('china'); return;
+      }
+    }
+    m = hash.match(/^\/china\/region\/([A-Za-z]{3})$/);
+    if (m && typeof mountCnRegion === 'function'){
+      mountCnRegion(page, m[1].toUpperCase()); view('china'); return;
+    }
+    if (hash === '/china' && typeof mountChina === 'function'){
+      mountChina(page); view('china'); return;
     }
 
     if (hash === '/world' && typeof mountWorld === 'function'){

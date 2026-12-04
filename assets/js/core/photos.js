@@ -737,6 +737,218 @@ function photoTitlesKR(place){
   return out.filter((t, i) => t && out.indexOf(t) === i);
 }
 
+/* ---------- Turkey ----------
+
+   Turkish puts the generic word after the name and joins it on:
+   Nemrut Dagi is Mount Nemrut, Pamukkale is the cotton castle,
+   Sumela Manastiri is Sumela Monastery. Wikipedia files most of
+   these under the English form and keeps the Turkish as a
+   redirect, so both are offered. The dotted and dotless i and the
+   s-cedilla are the other half of the problem: this atlas carries
+   the Turkish spelling and the ASCII fold is tried alongside it,
+   because the fold is almost always a live redirect.             */
+function photoTitlesTR(place){
+  const raw = String(place.name || '').trim();
+  const out = [];
+  try {
+    if (typeof TR_WIKI !== 'undefined' && TR_WIKI[place.id]) out.push(TR_WIKI[place.id]);
+  } catch(e){}
+
+  const parts = raw.split(/\s*(?:&|,)\s*/)
+    .map(x => x.replace(/^the\s+/i, '').trim());
+  parts.forEach(x => x && out.push(x));
+
+  const n = parts[0] || raw;
+
+  /* The ASCII fold, which is what most redirects are filed under. */
+  const fold = str => str
+    .replace(/İ/g, 'I').replace(/ı/g, 'i')
+    .replace(/Ş/g, 'S').replace(/ş/g, 's')
+    .replace(/Ğ/g, 'G').replace(/ğ/g, 'g')
+    .replace(/Ç/g, 'C').replace(/ç/g, 'c')
+    .replace(/Ö/g, 'O').replace(/ö/g, 'o')
+    .replace(/Ü/g, 'U').replace(/ü/g, 'u');
+  const flat = fold(n);
+  if (flat !== n) out.push(flat);
+
+  /* A leading generic word dropped, which is how several are
+     filed: Nemrut rather than Mount Nemrut. */
+  const stripped = n.replace(/^(Mount|Lake|Cape|The)\s+/i, '');
+  if (stripped && stripped !== n){ out.push(stripped); if (fold(stripped) !== stripped) out.push(fold(stripped)); }
+
+  /* And a trailing Turkish generic dropped, for the same reason. */
+  const detail = n.replace(/\s+(Dagi|Dağı|Gol|Gölü|Manastiri|Manastırı|Camii|Kalesi|Hamami|Hamamı|Carsisi|Çarşısı|Sarayi|Sarayı)$/i, '');
+  if (detail && detail !== n) out.push(detail);
+
+  /* The English generic on the front, only where it is not there. */
+  const pre = (word, str) => {
+    if (new RegExp('^' + word + '\\s', 'i').test(str)) return;
+    out.push(word + ' ' + str);
+  };
+  if (place.kind === 'mountain' || place.kind === 'peak')         { pre('Mount', n); out.push(n + ' Dagi'); }
+  if (place.kind === 'lake'     && !/Lake/i.test(n))             { pre('Lake', n);  out.push(n + ' Golu'); }
+  if (place.kind === 'mosque'   && !/Mosque/i.test(n))             out.push(n + ' Mosque', n + ' Camii');
+  if (place.kind === 'monastery'&& !/Monastery/i.test(n))           out.push(n + ' Monastery', n + ' Manastiri');
+  if (place.kind === 'castle'   && !/Castle|Kalesi/i.test(n))      out.push(n + ' Castle', n + ' Kalesi');
+  if (place.kind === 'palace'   && !/Palace/i.test(n))             out.push(n + ' Palace', n + ' Sarayi');
+  if (place.kind === 'ruins' || place.kind === 'site')             out.push(n + ' (ancient city)', 'Ancient city of ' + n);
+  if (place.kind === 'island'   && !/Island/i.test(n))             out.push(n + ' Island', n + ' Adasi');
+  if (place.kind === 'beach'    && !/Beach/i.test(n))              out.push(n + ' Beach');
+  if (place.kind === 'falls'    && !/Waterfall|Falls/i.test(n))    out.push(n + ' Waterfall');
+  if (place.kind === 'canyon'   && !/Canyon/i.test(n))             out.push(n + ' Canyon');
+  if (place.kind === 'market'   && !/Bazaar|Market/i.test(n))      out.push(n + ' Bazaar');
+
+  out.push(n + ', Turkey', n + ' (Turkey)');
+  if (flat !== n) out.push(flat + ', Turkey');
+  return out.filter((t, i) => t && out.indexOf(t) === i);
+}
+
+/* ---------- Indonesia ----------
+
+   Indonesian builds place names out of generics that are joined
+   on the front: Gunung is a mountain, Pulau an island, Danau a
+   lake, Pura a Balinese temple, Candi a Javanese one, Air Terjun
+   a waterfall, Tanjung a cape, Teluk a bay, Goa a cave. Wikipedia
+   files these inconsistently, sometimes under the Indonesian
+   compound and sometimes under the bare name with Mount or Island
+   in English, so both are offered. Ko and Koh have no equivalent
+   here, but Jogja, Jogjakarta and Yogyakarta all resolve to the
+   same city and the first two are commoner in captions.          */
+function photoTitlesID(place){
+  const raw = String(place.name || '').trim();
+  const out = [];
+  try {
+    if (typeof ID_WIKI !== 'undefined' && ID_WIKI[place.id]) out.push(ID_WIKI[place.id]);
+  } catch(e){}
+
+  const parts = raw.split(/\s*(?:&|,)\s*/)
+    .map(x => x.replace(/^the\s+/i, '').trim());
+  parts.forEach(x => x && out.push(x));
+
+  const n = parts[0] || raw;
+
+  /* A leading Indonesian generic dropped, which is how a good
+     many of these are filed: Bromo rather than Gunung Bromo. */
+  const stripped = n.replace(/^(Gunung|Pulau|Danau|Pura|Candi|Goa|Gua|Air Terjun|Tanjung|Teluk|Pantai|Kawah|Taman Nasional|Mount|Lake)\s+/i, '');
+  if (stripped && stripped !== n) out.push(stripped);
+
+  /* The generic on the front, only where it is not there, so that
+     Gunung Bromo does not become Gunung Gunung Bromo. */
+  const pre = (word, str) => {
+    if (new RegExp('^' + word + '\\s', 'i').test(str)) return;
+    out.push(word + ' ' + str);
+  };
+  const base = stripped && stripped !== n ? stripped : n;
+
+  if (place.kind === 'volcano' || place.kind === 'mountain'){ pre('Mount', base); pre('Gunung', base); }
+  if (place.kind === 'island'  && !/Island/i.test(base))    { out.push(base + ' Island'); pre('Pulau', base); }
+  if (place.kind === 'lake'    && !/Lake/i.test(base))      { pre('Lake', base); pre('Danau', base); }
+  if (place.kind === 'temple')                              { pre('Pura', base); pre('Candi', base); }
+  if (place.kind === 'falls'   && !/Waterfall|Falls/i.test(base)) { out.push(base + ' Waterfall'); pre('Air Terjun', base); }
+  if (place.kind === 'cave'    && !/Cave/i.test(base))      { out.push(base + ' Cave'); pre('Goa', base); }
+  if (place.kind === 'beach'   && !/Beach/i.test(base))     { out.push(base + ' Beach'); pre('Pantai', base); }
+  if (place.kind === 'park'    && !/National Park$/i.test(base)) { out.push(base + ' National Park'); pre('Taman Nasional', base); }
+  if (place.kind === 'reserve' && !/National Park$/i.test(base))   out.push(base + ' National Park');
+  if (place.kind === 'bay'     && !/Bay/i.test(base))       { out.push(base + ' Bay'); pre('Teluk', base); }
+  if (place.kind === 'terrace')                               out.push(base + ' rice terraces');
+
+  /* Yogyakarta's short names, which a great many captions use. */
+  if (/^Yogyakarta/i.test(n)) out.push('Jogja', 'Jogjakarta');
+
+  out.push(n + ', Indonesia', n + ' (Indonesia)');
+  return out.filter((t, i) => t && out.indexOf(t) === i);
+}
+
+/* ---------- China ----------
+
+   Two spelling systems and a generic-word problem. Pinyin is what
+   this atlas carries and what Wikipedia files almost everything
+   under, but the older Wade-Giles forms are still the article
+   titles for a handful of famous things, and the pre-1980 names
+   turn up constantly in captions: Peking, Canton, Amoy, Nanking.
+   The generics are fused onto the end in pinyin, so Huangshan is
+   Mount Huang, Taishan is Mount Tai, Xi Hu is West Lake and
+   Shaolin Si is Shaolin Temple. Both forms are offered, because
+   Wikipedia is split roughly down the middle on which it uses.   */
+
+const CN_OLD_NAME = {
+  'Beijing': 'Peking', 'Guangzhou': 'Canton', 'Xiamen': 'Amoy',
+  'Nanjing': 'Nanking', 'Suzhou': 'Soochow', 'Hangzhou': 'Hangchow',
+  'Chongqing': 'Chungking', 'Qingdao': 'Tsingtao', 'Tianjin': 'Tientsin',
+  'Xi’an': 'Sian', 'Shantou': 'Swatow', 'Kashgar': 'Kashi',
+  'Ürümqi': 'Urumqi', 'Macau': 'Macao'
+};
+
+function photoTitlesCN(place){
+  const raw = String(place.name || '').trim();
+  const out = [];
+  try {
+    if (typeof CN_WIKI !== 'undefined' && CN_WIKI[place.id]) out.push(CN_WIKI[place.id]);
+  } catch(e){}
+
+  const parts = raw.split(/\s*(?:&|,)\s*/)
+    .map(x => x.replace(/^the\s+/i, '').trim());
+  parts.forEach(x => x && out.push(x));
+
+  const n = parts[0] || raw;
+
+  /* The curly apostrophe this atlas uses is not what article
+     titles use, so offer the straight one and the bare form. */
+  if (/’/.test(n)) out.push(n.replace(/’/g, "'"), n.replace(/’/g, ''));
+
+  /* Older romanisations and pre-1980 names, where there is one. */
+  const plain = n.replace(/’/g, '’');
+  if (CN_OLD_NAME[plain]) out.push(CN_OLD_NAME[plain]);
+
+  /* A leading English generic dropped. */
+  const stripped = n.replace(/^(Mount|Lake|The)\s+/i, '');
+  if (stripped && stripped !== n) out.push(stripped);
+
+  /* The fused pinyin generics split off the end, which is the
+     single most useful transform here: Huangshan to Mount Huang,
+     Taishan to Mount Tai, Shaolin Si to Shaolin Temple. */
+  if (/shan$/i.test(n) && n.length > 5){
+    const stem = n.replace(/shan$/i, '');
+    out.push('Mount ' + stem, stem + ' Mountain', stem + ' Shan');
+  }
+  if (/\s+Hu$/i.test(n)) out.push(n.replace(/\s+Hu$/i, '') + ' Lake');
+  if (/\s+Si$/i.test(n)) out.push(n.replace(/\s+Si$/i, '') + ' Temple');
+
+  /* The English generic on the end, only where it is not there. */
+  const pre = (word, str) => {
+    if (new RegExp('^' + word + '\\s', 'i').test(str)) return;
+    out.push(word + ' ' + str);
+  };
+  if (place.kind === 'mountain' || place.kind === 'peak'){
+    pre('Mount', n);
+    if (!/Mountain|Shan$/i.test(n)) out.push(n + ' Mountain');
+  }
+  if (place.kind === 'lake'      && !/Lake/i.test(n))      { pre('Lake', n); out.push(n + ' Lake'); }
+  if (place.kind === 'temple'    && !/Temple/i.test(n))       out.push(n + ' Temple');
+  if (place.kind === 'monastery' && !/Monastery/i.test(n))    out.push(n + ' Monastery');
+  if (place.kind === 'mosque'    && !/Mosque/i.test(n))       out.push(n + ' Mosque');
+  if (place.kind === 'pagoda'    && !/Pagoda/i.test(n))       out.push(n + ' Pagoda');
+  if (place.kind === 'palace'    && !/Palace/i.test(n))       out.push(n + ' Palace');
+  if (place.kind === 'garden'    && !/Garden/i.test(n))       out.push(n + ' Garden');
+  if (place.kind === 'grottoes'  && !/Caves|Grottoes/i.test(n)) out.push(n + ' Caves', n + ' Grottoes');
+  if (place.kind === 'island'    && !/Island/i.test(n))       out.push(n + ' Island');
+  if (place.kind === 'gorge'     && !/Gorge/i.test(n))        out.push(n + ' Gorge');
+  if (place.kind === 'falls'     && !/Waterfall|Falls/i.test(n)) out.push(n + ' Waterfall');
+  if (place.kind === 'dunes'     && !/Dunes/i.test(n))        out.push(n + ' Dunes');
+  if (place.kind === 'park'      && !/National Park$/i.test(n)) out.push(n + ' National Park');
+  if (place.kind === 'tomb'      && !/Tomb/i.test(n))         out.push(n + ' Tombs');
+  if (place.kind === 'grassland' && !/Grassland/i.test(n))    out.push(n + ' Grassland');
+  if (place.kind === 'terrace')                               out.push(n + ' rice terraces');
+  if (place.kind === 'market'    && !/Market|Bazaar/i.test(n)) out.push(n + ' Market');
+
+  /* Hong Kong and Macau are filed under their own names rather
+     than under China. */
+  const where = (place.abbr === 'HKG') ? 'Hong Kong'
+              : (place.abbr === 'MAC') ? 'Macau' : 'China';
+  out.push(n + ', ' + where, n + ' (' + where + ')');
+  return out.filter((t, i) => t && out.indexOf(t) === i);
+}
+
 function photoTitles(place){
   if (place && place.country === 'IT') return photoTitlesIT(place);
   if (place && place.country === 'CR') return photoTitlesCR(place);
@@ -753,6 +965,9 @@ function photoTitles(place){
   if (place && place.country === 'TH') return photoTitlesTH(place);
   if (place && place.country === 'VN') return photoTitlesVN(place);
   if (place && place.country === 'KR') return photoTitlesKR(place);
+  if (place && place.country === 'TR') return photoTitlesTR(place);
+  if (place && place.country === 'ID') return photoTitlesID(place);
+  if (place && place.country === 'CN') return photoTitlesCN(place);
   const st = STATE_FULL[place.abbr] || place.abbr;
   const n  = place.name;
   /* Shared name: qualify first, bare name only as a last resort. */

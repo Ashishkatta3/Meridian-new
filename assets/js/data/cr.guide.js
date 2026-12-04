@@ -39,7 +39,7 @@ const CR_GUIDE = {
 /* ===================== ARENAL & THE NORTHERN PLAINS ===================== */
 'ARE-arenal-volcano': {
   intro: [
-    'For forty-two years Arenal did the most reliable thing an active volcano can do: it erupted, visibly, more or less constantly. From 1968 — when it woke without warning and destroyed two villages — until 2010, you could sit on a terrace in La Fortuna after dark and watch incandescent rock bounce down the western flank. Then, in late 2010, it stopped. It is not extinct and nobody will tell you it is finished, but it has been in a resting phase ever since.',
+    'For forty-two years Arenal did the most reliable thing an active volcano can do: it erupted, visibly, more or less constantly. From 1968, when it woke without warning and destroyed two villages, until 2010, you could sit on a terrace in La Fortuna after dark and watch incandescent rock bounce down the western flank. Then, in late 2010, it stopped. It is not extinct and nobody will tell you it is finished, but it has been in a resting phase ever since.',
     'What that means for a visitor is that the thing to come for is no longer the eruption. It is the cone itself, which is as close to the platonic volcano shape as anything on earth, and the forest that has grown back over the lava. The 1968 flows are now covered in vegetation at every stage of succession, so a single trail takes you from bare clinker through scrub to closed canopy in under an hour, which is a geology and ecology lesson you can walk through.',
     'And the heat is still down there. Everything that makes La Fortuna a hot-springs town comes from the same magma body, and that has not gone anywhere.'
   ],
@@ -49,11 +49,11 @@ const CR_GUIDE = {
     { n: 'Cerro Chato, from a distance', t: 'the crater lake',
       d: 'The extinct cone on Arenal’s shoulder holds a green crater lake, and the climb to it was for years the hardest half-day in the area. The route through the national park has been closed for some time on erosion and safety grounds; access now depends on private land and changes often. Ask locally before you plan a day around it rather than turning up.' },
     { n: 'The hanging bridges', t: 'half a day',
-      d: 'Several operations on the volcano’s flank string suspension bridges across ravines at canopy height. It is a genuinely different view of rainforest — you are level with the epiphytes and the bird traffic rather than under it — and it is one of the few forest activities here that is easy on the legs.' },
+      d: 'Several operations on the volcano’s flank string suspension bridges across ravines at canopy height. It is a genuinely different view of rainforest, you are level with the epiphytes and the bird traffic rather than under it, and it is one of the few forest activities here that is easy on the legs.' },
     { n: 'The volcano after dark',
       d: 'Even dormant, the cone is worth staying up for. It generates its own cloud and spends much of the wet season hidden, so when it clears at night, with the lake below and no light pollution east of it, go outside and look.' }
   ],
-  when: 'The cone is most often clear between February and April. In the green season it frequently wears cloud all day and then uncovers at dusk — if it is hidden when you arrive, do not assume the whole trip is a write-off.',
+  when: 'The cone is most often clear between February and April. In the green season it frequently wears cloud all day and then uncovers at dusk, if it is hidden when you arrive, do not assume the whole trip is a write-off.',
   stay: 'The park itself is a half-day. People stay in the area three or four nights and use it as a base, which is the right call.',
   move: 'The park entrance is about fifteen kilometres west of La Fortuna on a paved road. Any car will do. There is no public bus to the gate, so it is a taxi, a tour or your own vehicle.',
   eat: 'Nothing at the park beyond a drinks kiosk. Eat in La Fortuna before or after.'
@@ -62,12 +62,12 @@ const CR_GUIDE = {
 'ARE-la-fortuna': {
   intro: [
     'La Fortuna was a farming village called El Borio until the volcano above it started erupting in 1968, which is one of the more dramatic pieces of luck in Costa Rican tourism. It is now the adventure capital of the country and makes no apology for it: the main street is a run of tour desks, and every hotel lobby will sell you canyoning, rafting, hanging bridges, horses, caves and three different hot springs before you have put your bag down.',
-    'That reputation puts some people off, and it should not. The commercialism is real but the underlying goods are genuine — the waterfall is spectacular, the springs are actually volcanically heated rather than a boiler in a shed, and the surrounding forest is full of animals. It is also one of the easiest places in the country to travel in: everything is organised, everyone speaks English, and the roads are paved.',
+    'That reputation puts some people off, and it should not. The commercialism is real but the underlying goods are genuine: the waterfall is spectacular, the springs are actually volcanically heated rather than a boiler in a shed, and the surrounding forest is full of animals. It is also one of the easiest places in the country to travel in: everything is organised, everyone speaks English, and the roads are paved.',
     'Treat it as the place you do the things that need infrastructure, and go somewhere quieter afterwards for the things that do not.'
   ],
   see: [
     { n: 'The hot springs', t: 'pick your scale',
-      d: 'Three tiers exist. The large resorts are landscaped, expensive and genuinely lovely. The mid-range places are simpler and cost a fraction. And the free option is the Río Chollín, a hot river under a bridge on the road to the resorts, where locals have been sitting for decades — bring footwear and watch your valuables.' },
+      d: 'Three tiers exist. The large resorts are landscaped, expensive and genuinely lovely. The mid-range places are simpler and cost a fraction. And the free option is the Río Chollín, a hot river under a bridge on the road to the resorts, where locals have been sitting for decades, bring footwear and watch your valuables.' },
     { n: 'Canyoning in the Lost Canyon', t: 'half a day',
       d: 'Abseiling down four or five waterfalls in a wetsuit, with the last one around forty metres. No experience needed and no real exposure to make it frightening. Easily the best adrenaline activity in the area.' },
     { n: 'The Arenal Observatory Lodge grounds', t: 'day pass',
@@ -80,7 +80,7 @@ const CR_GUIDE = {
   when: 'Year round, and it rains here in every month. February to April is driest. September and October are the wettest on this side but also the greenest and the cheapest.',
   stay: 'Three nights does the area properly. Two is tight. More than four and you will start repeating yourself unless you are using it as a base for Río Celeste and Caño Negro.',
   move: 'Paved road from San José, about three hours, or a shuttle. Within town you can walk; for the springs and the park you need a taxi, a tour or a car. The jeep-boat-jeep transfer across the lake to Monteverde is the standard onward route and is far better than the road around.',
-  eat: 'Casados and the best soda food is off the main drag — walk two streets back from the church. The town also has unusually good pizza and a strong coffee scene for its size.'
+  eat: 'Casados and the best soda food is off the main drag: walk two streets back from the church. The town also has unusually good pizza and a strong coffee scene for its size.'
 },
 
 'ARE-la-fortuna-waterfall': {
@@ -90,13 +90,13 @@ const CR_GUIDE = {
   ],
   see: [
     { n: 'The pool at the base',
-      d: 'You can swim, and you should, but not directly under the fall — the volume of water coming down creates a current that will hold you. The marked area to the side is calm, deep and cold in a way that is extremely welcome after the stairs.' },
+      d: 'You can swim, and you should, but not directly under the fall: the volume of water coming down creates a current that will hold you. The marked area to the side is calm, deep and cold in a way that is extremely welcome after the stairs.' },
     { n: 'The upper viewpoint',
       d: 'Before you commit to the descent, the platform at the top gives you the full drop in one frame. If anyone in the group is not going down, this is where they wait, and it is not a consolation prize.' },
     { n: 'The swimming hole downstream',
       d: 'Below the main pool the river widens into shallower, warmer water over smooth rock. Quieter than the base of the fall and easier for children.' }
   ],
-  when: 'The fall is fullest and most dramatic in the green season, and the water clearest in the dry. Arrive at opening — by mid-morning the stairs are a queue.',
+  when: 'The fall is fullest and most dramatic in the green season, and the water clearest in the dry. Arrive at opening, by mid-morning the stairs are a queue.',
   stay: 'Two to three hours including the climb back and a swim.',
   move: 'Six kilometres from La Fortuna on a paved road, then a short dirt section. Taxi, car or a sweaty bicycle ride. Admission is charged and is not trivial.',
   eat: 'There is a restaurant at the top with a view. Decent, aimed at visitors, priced accordingly.'
@@ -106,13 +106,13 @@ const CR_GUIDE = {
   intro: [
     'Lake Arenal is artificial, and the circumstances of its creation are worth knowing: in 1979 the government dammed the Arenal river, flooded the valley, and drowned the villages of Arenal and Tronadora, relocating their residents to new settlements. What was lost is under eighty metres of water. What was gained supplies a substantial share of the country’s electricity, both from the dam and from the wind farms along the ridges.',
     'The wind is the lake’s other characteristic. From roughly December to April, trade winds funnel down the axis of the valley with a consistency that put this lake on the international windsurfing map in the 1980s, long before anyone came here for the volcano.',
-    'The road along the north shore is also, quietly, one of the great drives in Costa Rica — forty kilometres of curves above the water with the cone at the far end.'
+    'The road along the north shore is also, quietly, one of the great drives in Costa Rica: forty kilometres of curves above the water with the cone at the far end.'
   ],
   see: [
     { n: 'The north shore road', t: 'about two hours with stops',
       d: 'From La Fortuna to Tilarán. Paved but twisting, with viewpoints, a German bakery at Nuevo Arenal, and howler monkeys in the trees above the road. Drive it in the morning when the volcano is most likely to be out.' },
     { n: 'Windsurfing and kiting at the west end', t: 'December to April',
-      d: 'The wind concentrates at the Tilarán end, and the established schools are there. It is a demanding spot — strong, gusty, cold water for the tropics — and not where you learn from scratch.' },
+      d: 'The wind concentrates at the Tilarán end, and the established schools are there. It is a demanding spot (strong, gusty, cold water for the tropics) and not where you learn from scratch.' },
     { n: 'Fishing for guapote',
       d: 'The rainbow bass is endemic to this part of Central America, aggressive and good-looking. Local guides run half-days out of several points on the shore.' },
     { n: 'The dam and the viewpoint at the east end',
@@ -121,7 +121,7 @@ const CR_GUIDE = {
   when: 'December to April for wind and for clear views of the volcano. The green season is calmer on the water and much greener on the hills.',
   stay: 'Half a day if you are driving through. Two or three nights if you came for the wind.',
   move: 'Your own car is by far the best way to see the lake. Buses run the shore road but stop where they stop.',
-  eat: 'Nuevo Arenal is the eating stop — a bakery, a couple of lakeside restaurants, and more German and Swiss influence than you would expect in Guanacaste province.'
+  eat: 'Nuevo Arenal is the eating stop: a bakery, a couple of lakeside restaurants, and more German and Swiss influence than you would expect in Guanacaste province.'
 },
 
 'ARE-el-castillo': {
@@ -133,14 +133,14 @@ const CR_GUIDE = {
     { n: 'The view, which is the point',
       d: 'From almost anywhere along the road the volcano stands clear across the valley. Lodges here are oriented around it and most have a terrace built for exactly this.' },
     { n: 'The Butterfly Conservatory', t: 'a couple of hours',
-      d: 'Far better than the name suggests — several habitat domes, a frog and insect collection, and a river trail. Run as a conservation and research operation rather than an attraction, and the staff will talk at length if you ask.' },
+      d: 'Far better than the name suggests: several habitat domes, a frog and insect collection, and a river trail. Run as a conservation and research operation rather than an attraction, and the staff will talk at length if you ask.' },
     { n: 'Walking the road at dusk',
       d: 'Howler monkeys, oropendolas and, if you are patient, an armadillo. There is almost no traffic.' }
   ],
   when: 'Same as the rest of the Arenal area. The road is rough but passable year round.',
   stay: 'Two or three nights, as a quieter alternative to La Fortuna rather than in addition to it.',
   move: 'Twenty minutes of dirt road from the main highway. A normal car manages it in the dry season; in heavy rain you will want clearance. No buses worth relying on.',
-  eat: 'A handful of small restaurants and whatever your lodge does. Nothing to plan around — this is a place you eat where you sleep.'
+  eat: 'A handful of small restaurants and whatever your lodge does. Nothing to plan around: this is a place you eat where you sleep.'
 },
 
 'ARE-nuevo-arenal': {
@@ -164,15 +164,15 @@ const CR_GUIDE = {
 
 'ARE-rio-celeste': {
   intro: [
-    'Two clear streams meet on the flank of Tenorio, and from the point where they join the river is an opaque, luminous pale blue — not a reflection, not an effect of the light, and visible on an overcast day. The phenomenon is called El Teñidero, the dyer, and the explanation is genuinely strange: aluminosilicate particles suspended in the water, which at that exact point aggregate into clusters of the right size to scatter blue light. Upstream of the junction, both streams are ordinary and clear.',
-    'The park protects the whole river and the volcano above it. The walk in is about six kilometres return, and in anything but the driest weeks it is a serious mud experience — many visitors hire rubber boots at the entrance and all of them are glad they did.',
+    'Two clear streams meet on the flank of Tenorio, and from the point where they join the river is an opaque, luminous pale blue, not a reflection, not an effect of the light, and visible on an overcast day. The phenomenon is called El Teñidero, the dyer, and the explanation is genuinely strange: aluminosilicate particles suspended in the water, which at that exact point aggregate into clusters of the right size to scatter blue light. Upstream of the junction, both streams are ordinary and clear.',
+    'The park protects the whole river and the volcano above it. The walk in is about six kilometres return, and in anything but the driest weeks it is a serious mud experience: many visitors hire rubber boots at the entrance and all of them are glad they did.',
     'It is also a victim of its own photographs. Heavy rain upstream turns the river grey-brown and the colour disappears for a day or more, and nothing at the gate will warn you.'
   ],
   see: [
     { n: 'The waterfall', t: 'two hundred and fifty steps down',
       d: 'The blue river falling into a blue pool, which is the image everyone comes for. You cannot swim here. The steps are steep and slick, and they are the first thing on the trail, so do them while you are fresh.' },
     { n: 'El Teñidero', t: 'the far end of the trail',
-      d: 'Where the two streams meet and the colour starts. Less photogenic than the waterfall and far more interesting — you can stand at the confluence and see clear water on both sides and blue below.' },
+      d: 'Where the two streams meet and the colour starts. Less photogenic than the waterfall and far more interesting: you can stand at the confluence and see clear water on both sides and blue below.' },
     { n: 'Los Borbollones',
       d: 'A stretch where volcanic gas bubbles up through the riverbed and the water smells of sulphur. Proof, if you wanted it, that this is a volcano you are standing on.' },
     { n: 'The mirador',
@@ -187,7 +187,7 @@ const CR_GUIDE = {
 'ARE-bijagua': {
   intro: [
     'Bijagua is a small agricultural town in the saddle between Tenorio and Miravalles, and until recently its only role in tourism was as the place you drove through on the way to Río Celeste. That has changed, and for a good reason: the forest around it is unusually productive for wildlife, and a group of local families have built a set of small reserves and lodges that are genuinely community-owned rather than branded as such.',
-    'It is now one of the better places in the country to see a sloth — not in a rescue centre, but in a tree, found by somebody who knows which tree.'
+    'It is now one of the better places in the country to see a sloth, not in a rescue centre, but in a tree, found by somebody who knows which tree.'
   ],
   see: [
     { n: 'A guided sloth walk', t: 'two to three hours',
@@ -210,7 +210,7 @@ const CR_GUIDE = {
   ],
   see: [
     { n: 'The boat trip', t: 'three hours, at dawn',
-      d: 'The only sensible way to see the refuge. Caiman and spectacled caiman on every bank, howler and spider monkeys in the gallery forest, anhingas, jacanas, roseate spoonbills and — the one everybody wants — the Nicaraguan grackle, which is found essentially nowhere else.' },
+      d: 'The only sensible way to see the refuge. Caiman and spectacled caiman on every bank, howler and spider monkeys in the gallery forest, anhingas, jacanas, roseate spoonbills and, the one everybody wants, the Nicaraguan grackle, which is found essentially nowhere else.' },
     { n: 'Birding from the village',
       d: 'You do not strictly need a boat. The edges of the village hold a lot, and a guide on foot for a morning is cheap and productive.' },
     { n: 'Fishing for tarpon and snook',
@@ -225,7 +225,7 @@ const CR_GUIDE = {
 'ARE-sarapiqui': {
   intro: [
     'Before the roads, the Sarapiquí river was how you got from the Central Valley to the Caribbean, and Puerto Viejo de Sarapiquí was the port at the end of it. The traffic moved elsewhere a century ago and the town settled into bananas, pineapple and, latterly, science.',
-    'The science is the reason to come. Three serious biological stations operate within half an hour — La Selva among them, which is one of the most intensively studied patches of tropical lowland rainforest anywhere on earth — and all of them take visitors. The result is that the guiding here is of a standard you rarely get elsewhere, because the guides are working alongside researchers.',
+    'The science is the reason to come. Three serious biological stations operate within half an hour: La Selva among them, which is one of the most intensively studied patches of tropical lowland rainforest anywhere on earth, and all of them take visitors. The result is that the guiding here is of a standard you rarely get elsewhere, because the guides are working alongside researchers.',
     'Do not confuse this town with Puerto Viejo de Talamanca on the Caribbean coast. They are five hours apart and people book the wrong one with some regularity.'
   ],
   see: [
@@ -238,7 +238,7 @@ const CR_GUIDE = {
     { n: 'Rafting the upper Sarapiquí', t: 'class II–III',
       d: 'Milder than the Pacuare and a good introduction, through forest the whole way.' }
   ],
-  when: 'Rain is likely in any month here — this is the wet side of the divide. February and March are the least wet.',
+  when: 'Rain is likely in any month here: this is the wet side of the divide. February and March are the least wet.',
   stay: 'Two nights. It pairs naturally with Arenal or with Braulio Carrillo on the way to or from San José.',
   move: 'Ninety minutes from San José through Braulio Carrillo on a good road, though that road has weather and landslide problems. Buses are frequent.',
   eat: 'Simple soda food, and river fish. The pineapple here is the best you will eat anywhere, and it is sold at the roadside for very little.'
@@ -247,7 +247,7 @@ const CR_GUIDE = {
 'ARE-boca-tapada': {
   intro: [
     'Boca Tapada is a long way up a dirt road in the northern lowlands, close enough to the Nicaraguan border that the river at the bottom of the valley is the frontier. There is very little here: farms, a few lodges, and a stretch of surviving wet lowland forest.',
-    'It exists on itineraries for one reason, and it is a very good one. This is the most reliable place on the planet to photograph the great green macaw — a bird down to perhaps a thousand individuals in the wild, dependent on the almendro tree, and more or less impossible to see well anywhere else.'
+    'It exists on itineraries for one reason, and it is a very good one. This is the most reliable place on the planet to photograph the great green macaw: a bird down to perhaps a thousand individuals in the wild, dependent on the almendro tree, and more or less impossible to see well anywhere else.'
   ],
   see: [
     { n: 'Great green macaws at the lodge feeders', t: 'dawn and late afternoon',
@@ -274,7 +274,7 @@ const CR_GUIDE = {
     { n: 'The bat chambers',
       d: 'Several species roost here in numbers. They are overhead for much of the route and entirely uninterested in you.' },
     { n: 'The showers afterwards',
-      d: 'Not a joke — the site provides them, you will need them, and bringing a change of clothes is the difference between a good afternoon and a bad drive home.' }
+      d: 'Not a joke: the site provides them, you will need them, and bringing a change of clothes is the difference between a good afternoon and a bad drive home.' }
   ],
   when: 'Year round, but the caves can close after heavy rain because the river inside rises. Check before setting out in the wet season.',
   stay: 'Half a day including the drive from La Fortuna.',
@@ -312,7 +312,7 @@ const CR_GUIDE = {
     { n: 'The Sendero Bosque Nuboso to the divide', t: 'about two hours',
       d: 'The main trail runs to a lookout on the continental divide, where the wind comes over the edge hard enough to lean on and the trees are stunted and bent by it. On a clear day you see down to the Gulf of Nicoya; most days you see cloud moving past at speed, which is better.' },
     { n: 'The resplendent quetzal', t: 'February to May',
-      d: 'Nesting season, when the males are in full tail and are calling. Hire a reserve guide — they know the active nests and the fruiting aguacatillo trees, and your odds go from poor to good.' },
+      d: 'Nesting season, when the males are in full tail and are calling. Hire a reserve guide: they know the active nests and the fruiting aguacatillo trees, and your odds go from poor to good.' },
     { n: 'The hanging bridge inside the reserve',
       d: 'A single long span at canopy level, which gets you up among the epiphytes and the mixed feeding flocks. Far quieter than the commercial bridge parks outside.' },
     { n: 'The hummingbird gallery at the entrance',
@@ -320,15 +320,15 @@ const CR_GUIDE = {
   ],
   when: 'The reserve caps daily entry, so book ahead in high season and arrive at opening. Quetzal season is February to May. The windiest and wettest months are the end of the year.',
   stay: 'Half a day inside. Two or three nights in the area to do the reserve, a night walk and one other forest.',
-  move: 'A guide is a genuine upgrade here and not an upsell — the forest is hard to read alone. Trails are well maintained but wet and often slippery.',
+  move: 'A guide is a genuine upgrade here and not an upsell: the forest is hard to read alone. Trails are well maintained but wet and often slippery.',
   eat: 'A café at the entrance. Everything else is down in Santa Elena.'
 },
 
 'MON-monteverde': {
   intro: [
-    'Monteverde is not really a town. It is a scattering of farms, lodges and reserves along a ridge, with the actual town — Santa Elena — sitting a few kilometres below and doing the ordinary business of shops, restaurants and buses.',
+    'Monteverde is not really a town. It is a scattering of farms, lodges and reserves along a ridge, with the actual town, Santa Elena, sitting a few kilometres below and doing the ordinary business of shops, restaurants and buses.',
     'Its origin is unusual and still visible. In 1951, a group of Quakers from Alabama, several of whom had been jailed for refusing to register for the draft, left the United States and bought land here. They set up a dairy, and crucially they set aside the forest above their farms to protect the watershed. That decision, made for practical reasons, is why the cloud forest reserve exists.',
-    'The modern town is a mix of that inheritance and what tourism did afterwards — the world’s first commercial zip line opened here — and the two sit side by side more comfortably than you would expect.'
+    'The modern town is a mix of that inheritance and what tourism did afterwards, the world’s first commercial zip line opened here, and the two sit side by side more comfortably than you would expect.'
   ],
   see: [
     { n: 'The cheese factory', t: 'tour or just the shop',
@@ -342,15 +342,15 @@ const CR_GUIDE = {
     { n: 'Café and coffee tours',
       d: 'Several working farms on the slopes run tours covering coffee, cacao and sugar cane. The good ones let you roast and grind, and the view down the mountain is part of the deal.' }
   ],
-  when: 'Drier and clearer February to April. December and January are windy — spectacularly so on the ridge. The green season brings cloud and quiet.',
+  when: 'Drier and clearer February to April. December and January are windy: spectacularly so on the ridge. The green season brings cloud and quiet.',
   stay: 'Three nights. Two leaves you rushing, and the weather here is variable enough that a spare day is worth having.',
-  move: 'The roads up are notoriously rough and that is partly deliberate — the community has resisted paving for decades. From La Fortuna, take the jeep-boat-jeep across Lake Arenal, which is faster and far more pleasant than driving around. Within the area, taxis and lodge shuttles.',
+  move: 'The roads up are notoriously rough and that is partly deliberate: the community has resisted paving for decades. From La Fortuna, take the jeep-boat-jeep across Lake Arenal, which is faster and far more pleasant than driving around. Within the area, taxis and lodge shuttles.',
   eat: 'Better than you would expect for a mountain village: a couple of genuinely good restaurants in Santa Elena, strong coffee everywhere, and the cheese factory’s own produce on most menus.'
 },
 
 'MON-santa-elena-reserve': {
   intro: [
-    'The Santa Elena reserve is higher, wetter and windier than Monteverde, sits on the Caribbean slope rather than the divide, and is run by the local high school — the entrance fees fund the school directly.',
+    'The Santa Elena reserve is higher, wetter and windier than Monteverde, sits on the Caribbean slope rather than the divide, and is run by the local high school: the entrance fees fund the school directly.',
     'It receives a fraction of the visitors, which for many people makes it the better experience. The forest is comparable and on a good day the views north to Arenal are better, because you are looking the right way.'
   ],
   see: [
@@ -361,7 +361,7 @@ const CR_GUIDE = {
     { n: 'Birding without a crowd',
       d: 'Quetzals, bellbirds and bare-necked umbrellabirds all occur. With fewer people on the trails you hear far more.' }
   ],
-  when: 'Same seasons as Monteverde. Wetter throughout — this is the windward side.',
+  when: 'Same seasons as Monteverde. Wetter throughout: this is the windward side.',
   stay: 'Three to four hours.',
   move: 'Six kilometres north of Santa Elena town on a rough road. Taxi or shuttle; walking it is possible but long and uphill.',
   eat: 'A small café at the entrance. Otherwise bring something.'
@@ -370,7 +370,7 @@ const CR_GUIDE = {
 'MON-childrens-eternal-rainforest': {
   intro: [
     'In 1987 a class of nine-year-olds in rural Sweden learned about rainforest loss and decided to raise money to buy some. They did. Other schools in over forty countries joined in, and the Bosque Eterno de los Niños is now the largest private reserve in Costa Rica at around twenty-three thousand hectares.',
-    'Most of it is strictly protected and not open to visitors, which is the correct arrangement. Two stations — Bajo del Tigre near Monteverde and San Gerardo further down the Caribbean slope — let people in.'
+    'Most of it is strictly protected and not open to visitors, which is the correct arrangement. Two stations, Bajo del Tigre near Monteverde and San Gerardo further down the Caribbean slope, let people in.'
   ],
   see: [
     { n: 'Bajo del Tigre', t: 'easy, close to town',
@@ -397,7 +397,7 @@ const CR_GUIDE = {
     { n: 'The early entry',
       d: 'Curi-Cancha opens before the other reserves and birders use it. The first ninety minutes are the productive ones.' },
     { n: 'The old farm trails',
-      d: 'Gentler gradients than the cloud forest reserves, with benches and long views — easier walking for anyone who found Monteverde’s trails hard going.' }
+      d: 'Gentler gradients than the cloud forest reserves, with benches and long views: easier walking for anyone who found Monteverde’s trails hard going.' }
   ],
   when: 'Dry season for quetzals and comfort. Entry is capped; book ahead.',
   stay: 'Three to four hours, ideally from opening.',
@@ -409,12 +409,12 @@ const CR_GUIDE = {
 'GUA-rincon-de-la-vieja': {
   intro: [
     'Rincón de la Vieja is a volcano with its plumbing exposed. The summit crater is active and usually closed, but the real attraction is lower down, where the geothermal field vents through the dry forest: mud pots that plop and burp, fumaroles hissing out of cracks, a stream that runs grey-blue with sulphur, and the whole area smelling faintly of struck matches.',
-    'The forest around it is tropical dry forest, which is a far rarer habitat than rainforest and much more legible. In the dry season most of the trees drop their leaves, the canopy opens, and seeing animals goes from difficult to easy — this is the time of year when you actually spot the coatis, agoutis and howler monkeys rather than just hearing them.',
+    'The forest around it is tropical dry forest, which is a far rarer habitat than rainforest and much more legible. In the dry season most of the trees drop their leaves, the canopy opens, and seeing animals goes from difficult to easy: this is the time of year when you actually spot the coatis, agoutis and howler monkeys rather than just hearing them.',
     'The park has two sectors. Las Pailas is the one with the geothermal loop and most of the trails. Santa María is quieter, has hot springs, and takes a rougher road.'
   ],
   see: [
     { n: 'Las Pailas loop', t: 'about two hours',
-      d: 'A three-kilometre circuit past the boiling mud, the fumaroles and a miniature volcano that puffs steam. Stay on the boardwalks and the marked path — the crust over some of this is thin, and people have been badly burned stepping off it.' },
+      d: 'A three-kilometre circuit past the boiling mud, the fumaroles and a miniature volcano that puffs steam. Stay on the boardwalks and the marked path: the crust over some of this is thin, and people have been badly burned stepping off it.' },
     { n: 'La Cangreja waterfall', t: 'five hours return',
       d: 'A long, hot, mostly level walk out through dry forest to a slender fall dropping into an improbably blue pool. Start early, carry more water than you think, and swim when you get there.' },
     { n: 'Hot springs and mud baths on the flanks',
@@ -434,7 +434,7 @@ const CR_GUIDE = {
   intro: [
     'Santa Rosa was the first national park in Costa Rica, declared in 1971, and it protects two different things at once. The first is history: the Casona, a colonial hacienda where in 1856 a Costa Rican militia routed the filibuster army of the American adventurer William Walker in a battle lasting about fourteen minutes. It is the founding story of Costa Rican nationhood and every schoolchild knows it.',
     'The second is ecology, and it matters more. This is the largest remaining stand of tropical dry forest in Central America, a habitat that once ran from Mexico to Panama and has been reduced to a few per cent of its range. The restoration project here, run over decades with the Guanacaste Conservation Area, is one of the most ambitious ecological experiments anywhere.',
-    'And at the bottom of a very rough track is Playa Naranjo, with Witch’s Rock standing offshore — one of the most famous surf breaks in the world.'
+    'And at the bottom of a very rough track is Playa Naranjo, with Witch’s Rock standing offshore: one of the most famous surf breaks in the world.'
   ],
   see: [
     { n: 'La Casona and the battlefield', t: 'an hour',
@@ -444,7 +444,7 @@ const CR_GUIDE = {
     { n: 'Turtle nesting at Playa Nancite', t: 'restricted',
       d: 'One of the world’s major olive ridley arribada beaches. Access is limited to researchers and permit holders, which is why it still works.' },
     { n: 'The dry forest trails near the Casona',
-      d: 'Short, well-marked loops. In the dry months the bare canopy makes this some of the easiest wildlife watching in the country — white-faced capuchins, howlers, coatis, deer.' }
+      d: 'Short, well-marked loops. In the dry months the bare canopy makes this some of the easiest wildlife watching in the country: white-faced capuchins, howlers, coatis, deer.' }
   ],
   when: 'December to April for access and visibility. The arribadas at Nancite peak in the wet season, which is also when the tracks close.',
   stay: 'A day. Camping is permitted at the administrative area and is basic but pleasant.',
@@ -454,9 +454,9 @@ const CR_GUIDE = {
 
 'GUA-tamarindo': {
   intro: [
-    'Tamarindo is the most developed beach town on the Pacific coast and attracts a certain amount of sneering for it — Tamagringo is the standing joke. The criticism is not baseless: this is condominiums, surf schools, real-estate offices and a lot of English. But it is also very good at the thing it does, and the thing it does is get people into the water.',
+    'Tamarindo is the most developed beach town on the Pacific coast and attracts a certain amount of sneering for it: Tamagringo is the standing joke. The criticism is not baseless: this is condominiums, surf schools, real-estate offices and a lot of English. But it is also very good at the thing it does, and the thing it does is get people into the water.',
     'The wave is the reason. The beach break at the river mouth is forgiving, consistent and works at most tides, which makes it close to ideal for learning. There are more surf schools per metre of sand here than anywhere else in the country and the competition keeps them decent.',
-    'The wider bay is also a national marine park, because the beach immediately north is one of the most important leatherback nesting sites in the eastern Pacific — a fact that sits oddly alongside the nightlife and is worth knowing.'
+    'The wider bay is also a national marine park, because the beach immediately north is one of the most important leatherback nesting sites in the eastern Pacific: a fact that sits oddly alongside the nightlife and is worth knowing.'
   ],
   see: [
     { n: 'Learning to surf', t: 'any morning',
@@ -464,7 +464,7 @@ const CR_GUIDE = {
     { n: 'The estuary at Las Baulas', t: 'by boat, at dusk',
       d: 'The mangrove estuary behind the beach holds crocodiles, howler monkeys and a great deal of birdlife. Go late afternoon when everything comes down to the water.' },
     { n: 'Playa Langosta', t: 'twenty minutes’ walk south',
-      d: 'Rockier, far quieter, and the sunset spot locals actually use. Not a swimming beach — there is a strong rip — but a very good walking one.' },
+      d: 'Rockier, far quieter, and the sunset spot locals actually use. Not a swimming beach, there is a strong rip, but a very good walking one.' },
     { n: 'A boat out to Witch’s Rock and Ollie’s Point', t: 'full day',
       d: 'The surf trip that made this coast famous. Boats run north into Santa Rosa, which is the only practical way to reach either break.' },
     { n: 'Sunset on the main beach',
@@ -472,14 +472,14 @@ const CR_GUIDE = {
   ],
   when: 'December to April for sun and reliable conditions. The green season has fewer people, better prices and surf that is often bigger.',
   stay: 'Three or four nights, more if you are learning to surf and want to make progress.',
-  move: 'An hour and a quarter from Liberia airport on good road. The town itself is walkable. For Avellanas or Playa Negra you want a car — the roads south are dirt and the river crossings are real.',
+  move: 'An hour and a quarter from Liberia airport on good road. The town itself is walkable. For Avellanas or Playa Negra you want a car: the roads south are dirt and the river crossings are real.',
   eat: 'The best range on the coast: proper ceviche, a strong taco scene, several good breakfast places, and genuine fine dining if you want it. Prices are the highest in Guanacaste.'
 },
 
 'GUA-playa-conchal': {
   intro: [
     'Conchal is not sand. It is billions of crushed shell fragments, built up over millennia, and the practical consequences are immediate: it is hard to walk on barefoot, it does not stick to you, and it does not get hot. The water off it is clearer than anywhere else on this stretch of coast, because shell does not cloud up the way sand does.',
-    'It is backed by a large all-inclusive resort, which controls the road access. The beach itself is public, as every beach in Costa Rica is below the high-tide line, and the way in is to walk from Brasilito at the north end — about twenty minutes along the sand.'
+    'It is backed by a large all-inclusive resort, which controls the road access. The beach itself is public, as every beach in Costa Rica is below the high-tide line, and the way in is to walk from Brasilito at the north end, about twenty minutes along the sand.'
   ],
   see: [
     { n: 'The walk in from Brasilito',
@@ -497,15 +497,15 @@ const CR_GUIDE = {
 
 'GUA-playa-grande': {
   intro: [
-    'Playa Grande is the beach directly north of Tamarindo across the estuary, and it is a completely different proposition. There is almost no development, because the whole beach is Las Baulas National Marine Park and building has been restricted for decades — a restriction that has been fought over in court repeatedly.',
-    'The reason is the leatherback. This is one of the most significant nesting beaches for the species in the eastern Pacific, and the leatherback is the largest turtle on earth — up to two metres and several hundred kilograms. Numbers here have fallen alarmingly, which is precisely why the lights stay off.',
+    'Playa Grande is the beach directly north of Tamarindo across the estuary, and it is a completely different proposition. There is almost no development, because the whole beach is Las Baulas National Marine Park and building has been restricted for decades: a restriction that has been fought over in court repeatedly.',
+    'The reason is the leatherback. This is one of the most significant nesting beaches for the species in the eastern Pacific, and the leatherback is the largest turtle on earth: up to two metres and several hundred kilograms. Numbers here have fallen alarmingly, which is precisely why the lights stay off.',
     'By day it is a long, open, powerful beach break with few people on it. By night in season it is closed except to guided tours.'
   ],
   see: [
     { n: 'A leatherback tour', t: 'October to February, by permit',
       d: 'Strictly controlled: small groups, a guide, no torches, no cameras, and a wait at the ranger station until a nesting female is located. There is no guarantee on any given night. When it happens it is extraordinary.' },
     { n: 'Surfing', t: 'all year',
-      d: 'A consistent, punchy beach break with several peaks along its length. More powerful than Tamarindo and far less crowded — a step up rather than a place to start.' },
+      d: 'A consistent, punchy beach break with several peaks along its length. More powerful than Tamarindo and far less crowded: a step up rather than a place to start.' },
     { n: 'The sunset, with nothing in the way',
       d: 'No buildings, no lights, almost nobody. The contrast with Tamarindo twenty minutes away is the whole point of coming here.' },
     { n: 'The estuary by kayak',
@@ -519,7 +519,7 @@ const CR_GUIDE = {
 
 'GUA-papagayo': {
   intro: [
-    'The Papagayo Peninsula is a planned tourism development — a government concession dating to the 1970s, built out over the last twenty-five years into a strip of large resorts along a series of protected coves.',
+    'The Papagayo Peninsula is a planned tourism development: a government concession dating to the 1970s, built out over the last twenty-five years into a strip of large resorts along a series of protected coves.',
     'What it has, which most of this coast does not, is genuinely calm water. The peninsula shelters a succession of small bays from the swell, so this is one of the few places in Guanacaste where the sea is reliably swimmable rather than something to be surfed or respected.',
     'It is also where the serious money is, and it feels it. Access to much of the peninsula goes through a security gate, though the beaches themselves remain public.'
   ],
@@ -542,7 +542,7 @@ const CR_GUIDE = {
 'GUA-liberia': {
   intro: [
     'Liberia is called the White City, for the pale limestone its older houses were built from and the white dust that used to cover everything in the dry season. It is the capital of Guanacaste and the hinge of the entire region: the international airport is here, and every road to every beach starts from it.',
-    'Most visitors pass straight through, and that is a reasonable decision — this is a working provincial city, not a resort. But the old quarter south of the main square has a run of genuine colonial adobe houses with corner doors, and the whole place has a distinct identity. Guanacaste was part of Nicaragua until 1824 and voted to join Costa Rica; the regional culture, the marimba music and the sabanero cattle tradition all come from that history.'
+    'Most visitors pass straight through, and that is a reasonable decision: this is a working provincial city, not a resort. But the old quarter south of the main square has a run of genuine colonial adobe houses with corner doors, and the whole place has a distinct identity. Guanacaste was part of Nicaragua until 1824 and voted to join Costa Rica; the regional culture, the marimba music and the sabanero cattle tradition all come from that history.'
   ],
   see: [
     { n: 'Calle Real', t: 'an hour on foot',
@@ -563,7 +563,7 @@ const CR_GUIDE = {
 'GUA-palo-verde': {
   intro: [
     'Palo Verde sits on the floodplain of the Tempisque, where seasonal marsh spreads out below a limestone ridge. It floods in the wet season and shrinks through the dry, and that cycle is the whole ecological point: as the water contracts, every wading bird for a hundred kilometres is concentrated onto what is left.',
-    'The result, in March and April, is one of the great bird concentrations in Central America — jabiru storks, roseate spoonbills, wood storks, herons and thousands of ducks on a few hectares of shrinking water.',
+    'The result, in March and April, is one of the great bird concentrations in Central America: jabiru storks, roseate spoonbills, wood storks, herons and thousands of ducks on a few hectares of shrinking water.',
     'The park also holds a research station run by the Organization for Tropical Studies, which takes visitors and has the best guides in the area.'
   ],
   see: [
@@ -585,11 +585,11 @@ const CR_GUIDE = {
 'GUA-playas-del-coco': {
   intro: [
     'Playas del Coco is an actual Costa Rican town that happens to be on a beach, rather than a resort that happens to have Costa Ricans working in it. The sand is grey and volcanic, the bay is full of moored fishing and dive boats, and the waterfront is a mix of sodas, bars and tackle shops.',
-    'That makes it the least polished and most sociable of the northern beach towns, and it is the diving capital of the region — the boats for the Catalina Islands and the Bat Islands leave from here.'
+    'That makes it the least polished and most sociable of the northern beach towns, and it is the diving capital of the region: the boats for the Catalina Islands and the Bat Islands leave from here.'
   ],
   see: [
     { n: 'Diving the Bat Islands', t: 'advanced only',
-      d: 'The Big Scare — a site where bull sharks congregate — is one of the few reliable bull shark dives anywhere. Strong currents, deep, and genuinely not for new divers.' },
+      d: 'The Big Scare, a site where bull sharks congregate, is one of the few reliable bull shark dives anywhere. Strong currents, deep, and genuinely not for new divers.' },
     { n: 'Diving or snorkelling the Catalinas',
       d: 'Much gentler. Giant manta rays pass through between December and April, along with rays, turtles and large schools of fish.' },
     { n: 'The beach at sunset',
@@ -605,7 +605,7 @@ const CR_GUIDE = {
 
 'GUA-playa-hermosa-gte': {
   intro: [
-    'This Playa Hermosa — there is another one near Jacó, and people book the wrong one with some regularity — is a grey-sand crescent just around the headland from Playas del Coco. It is calm, shallow, and almost entirely free of surf.',
+    'This Playa Hermosa (there is another one near Jacó, and people book the wrong one with some regularity) is a grey-sand crescent just around the headland from Playas del Coco. It is calm, shallow, and almost entirely free of surf.',
     'That makes it the beach in northern Guanacaste that families with small children actually use. It is quiet, slightly residential, and has none of Coco’s nightlife, which depending on your trip is either the attraction or the problem.'
   ],
   see: [
@@ -624,7 +624,7 @@ const CR_GUIDE = {
 
 'GUA-playa-flamingo': {
   intro: [
-    'Flamingo sits on a headland between two bays, with pale sand that is genuinely white rather than the grey of most of this coast. It is the upmarket end of the region — villas on the hillside, a marina, and the sportfishing fleet that works out of it.',
+    'Flamingo sits on a headland between two bays, with pale sand that is genuinely white rather than the grey of most of this coast. It is the upmarket end of the region: villas on the hillside, a marina, and the sportfishing fleet that works out of it.',
     'The marina reopened after many years of closure and has brought the area back as a boating centre. For a visitor the practical appeal is a good swimming beach, a good sunset, and easy access to the string of beaches either side.'
   ],
   see: [
@@ -639,14 +639,14 @@ const CR_GUIDE = {
   ],
   when: 'December to April. The green season is much quieter here than in Tamarindo.',
   stay: 'Two or three nights, usually as part of a wider Guanacaste trip.',
-  move: 'An hour from Liberia on paved road. A car is close to essential — this is a spread-out, hilly place.',
+  move: 'An hour from Liberia on paved road. A car is close to essential: this is a spread-out, hilly place.',
   eat: 'A small number of good restaurants aimed at the villa crowd, priced for it. Brasilito, five minutes away, is where you eat cheaply.'
 },
 
 'GUA-miravalles': {
   intro: [
     'Miravalles is the highest volcano in the Guanacaste range at just over two thousand metres, and it is being quietly put to work. The geothermal field on its southern flank generates a meaningful share of national electricity, and the steam plumes from the plant are visible from the highway.',
-    'For visitors it is the less famous alternative to Rincón de la Vieja — the same volcanic plumbing, fewer people, and a cluster of hot springs and mud pots along the approach.'
+    'For visitors it is the less famous alternative to Rincón de la Vieja: the same volcanic plumbing, fewer people, and a cluster of hot springs and mud pots along the approach.'
   ],
   see: [
     { n: 'Las Hornillas', t: 'half a day',
@@ -666,7 +666,7 @@ const CR_GUIDE = {
 
 'GUA-playa-avellanas': {
   intro: [
-    'Avellanas is twenty minutes of bad road south of Tamarindo and it is where the people who are serious about surfing go. Two kilometres of beach holds half a dozen distinct breaks — a beach break, a reef, a river mouth, and a left that works on a big swell — so the crowd spreads out and nobody is fighting for the same peak.',
+    'Avellanas is twenty minutes of bad road south of Tamarindo and it is where the people who are serious about surfing go. Two kilometres of beach holds half a dozen distinct breaks (a beach break, a reef, a river mouth, and a left that works on a big swell) so the crowd spreads out and nobody is fighting for the same peak.',
     'There is no town. There is a famous beach bar, a few surf lodges, and a great deal of sand.'
   ],
   see: [
@@ -700,7 +700,7 @@ const CR_GUIDE = {
   ],
   when: 'April to October for the biggest swell. Year round for something.',
   stay: 'Two or three nights, almost always surf-driven.',
-  move: 'Dirt roads from either Tamarindo or Paraíso. Four-wheel drive in the wet season. Isolated — stock up before you come.',
+  move: 'Dirt roads from either Tamarindo or Paraíso. Four-wheel drive in the wet season. Isolated: stock up before you come.',
   eat: 'Lodge restaurants, one or two of them surprisingly good.'
 },
 
@@ -725,7 +725,7 @@ const CR_GUIDE = {
 
 'GUA-llanos-de-cortes': {
   intro: [
-    'Llanos de Cortés is a broad curtain of water dropping about fifteen metres into a wide sandy pool, and it is wider than it is tall — closer to a miniature Iguazú than to the narrow chutes most Costa Rican waterfalls make.',
+    'Llanos de Cortés is a broad curtain of water dropping about fifteen metres into a wide sandy pool, and it is wider than it is tall: closer to a miniature Iguazú than to the narrow chutes most Costa Rican waterfalls make.',
     'It sits just off the Pan-American near Bagaces, which makes it the easiest significant waterfall in the country to reach. The site is managed by the local community and the entrance fee funds a nearby school.'
   ],
   see: [
@@ -736,7 +736,7 @@ const CR_GUIDE = {
     { n: 'The short walk in',
       d: 'Five minutes down a steep path from the car park. Easier than most waterfall approaches here.' }
   ],
-  when: 'Fuller in the wet season, clearer in the dry. Go early — it fills with Costa Rican families at weekends.',
+  when: 'Fuller in the wet season, clearer in the dry. Go early: it fills with Costa Rican families at weekends.',
   stay: 'Two hours.',
   move: 'Signposted off the Pan-American about twenty-five minutes south of Liberia, then a short dirt road. Any car.',
   eat: 'Simple food at the entrance. Bagaces has sodas.'
@@ -744,7 +744,7 @@ const CR_GUIDE = {
 
 'GUA-guanacaste-np': {
   intro: [
-    'Guanacaste National Park was created to solve an ecological problem rather than to show anybody anything. As the climate shifts, dry forest species need to be able to move uphill, and the park provides the corridor — linking the lowland dry forest of Santa Rosa to the wet forests on the Orosí and Cacao volcanoes.',
+    'Guanacaste National Park was created to solve an ecological problem rather than to show anybody anything. As the climate shifts, dry forest species need to be able to move uphill, and the park provides the corridor, linking the lowland dry forest of Santa Rosa to the wet forests on the Orosí and Cacao volcanoes.',
     'It is a research park. There are biological stations rather than visitor centres, access is limited, and almost nobody goes. For anyone interested in how large-scale restoration actually works, it is one of the more important pieces of land in the Americas.'
   ],
   see: [
@@ -793,21 +793,21 @@ const CR_GUIDE = {
     { n: 'Sunset on the beach', t: 'the daily event',
       d: 'West-facing, with a long flat horizon. The whole town comes out, fire dancers and all, and it is as good as the reputation.' },
     { n: 'Yoga', t: 'morning and evening',
-      d: 'A serious scene rather than a token one — several established shalas with proper teachers, many of them drop-in.' },
+      d: 'A serious scene rather than a token one: several established shalas with proper teachers, many of them drop-in.' },
     { n: 'Eating', t: 'genuinely a thing to do here',
       d: 'For a town on a dirt road, the food is extraordinary: Italian, Israeli, Japanese, Argentine, and excellent Costa Rican. A consequence of a long-settled international community.' },
     { n: 'A day trip to Montezuma or Cabo Blanco',
       d: 'Both within an hour. Cabo Blanco is the country’s oldest reserve and makes a good contrast to the beach.' }
   ],
   when: 'December to April is dry, dusty and busiest. The green season brings bigger surf, afternoon rain and a much quieter town. The roads get genuinely difficult from September.',
-  stay: 'Four nights minimum — the journey is too long for less. Many people intend three and stay a fortnight.',
+  stay: 'Four nights minimum: the journey is too long for less. Many people intend three and stay a fortnight.',
   move: 'From San José, the bus-and-ferry via Puntarenas, or fly to Tambor and drive an hour. Four-wheel drive is strongly advised and essential in the wet. Quad bikes and scooters are the local transport, and the dust and loose gravel cause a steady stream of injuries.',
   eat: 'The best eating of any small town in Costa Rica. Fresh fish daily, a real bakery scene, and prices above the national average but below Tamarindo’s.'
 },
 
 'NIC-nosara': {
   intro: [
-    'Nosara is not one place but several — the inland Tico village, the beach at Playa Guiones where most visitors stay, Playa Pelada to the north, and the Ostional refuge beyond that. They are distinct and a few kilometres apart, which confuses people on arrival.',
+    'Nosara is not one place but several: the inland Tico village, the beach at Playa Guiones where most visitors stay, Playa Pelada to the north, and the Ostional refuge beyond that. They are distinct and a few kilometres apart, which confuses people on arrival.',
     'What makes Guiones unusual is a zoning rule: construction must stay behind the tree line, so from the sand you see forest rather than hotels. The Nosara Civic Association has defended that for decades and it is why the beach looks the way it does.',
     'The wave is a consistent, gentle beach break that is close to ideal for learning and improving, which together with a long-established yoga community has made this the wellness capital of the country. It is also, by any measure, expensive.'
   ],
@@ -825,14 +825,14 @@ const CR_GUIDE = {
   ],
   when: 'December to April is dry and busy. The green season has better surf and a greener landscape; the roads deteriorate badly.',
   stay: 'Four or five nights. People come for a week and extend.',
-  move: 'Fly to Nosara and skip the drive, or four to five hours from San José with a lot of dirt at the end. Four-wheel drive is close to essential. Within Nosara, a bicycle or quad — things are too spread out to walk.',
+  move: 'Fly to Nosara and skip the drive, or four to five hours from San José with a lot of dirt at the end. Four-wheel drive is close to essential. Within Nosara, a bicycle or quad: things are too spread out to walk.',
   eat: 'Health-forward and expensive, with excellent fish. The village of Nosara inland has proper sodas at a third of the price.'
 },
 
 'NIC-montezuma': {
   intro: [
-    'Montezuma is a small town wedged into a cove at the southern tip of the peninsula, and it has been a bohemian outpost since the 1980s — long enough that the nickname Montefuma has had time to become slightly dated. It is tiny: three streets, a beach, and a waterfall ten minutes’ walk inland.',
-    'It has resisted becoming Santa Teresa, partly by geography — the cove is small and there is nowhere to expand — and partly by inclination. The result is a town that feels lived-in rather than built, with a strong artistic streak and a pace that is genuinely slow.'
+    'Montezuma is a small town wedged into a cove at the southern tip of the peninsula, and it has been a bohemian outpost since the 1980s: long enough that the nickname Montefuma has had time to become slightly dated. It is tiny: three streets, a beach, and a waterfall ten minutes’ walk inland.',
+    'It has resisted becoming Santa Teresa, partly by geography, the cove is small and there is nowhere to expand, and partly by inclination. The result is a town that feels lived-in rather than built, with a strong artistic streak and a pace that is genuinely slow.'
   ],
   see: [
     { n: 'The Montezuma waterfall', t: 'a twenty-minute scramble',
@@ -849,7 +849,7 @@ const CR_GUIDE = {
   when: 'Dry season for the roads, green season for the waterfall at full volume.',
   stay: 'Three nights. Easily combined with Santa Teresa, forty minutes away.',
   move: 'Ferry from Puntarenas to Paquera, then about ninety minutes. The last descent into town is steep and in poor condition. The town itself is walkable end to end in five minutes.',
-  eat: 'Good for its size — fish, Italian, a long-standing bakery, and cheap casados if you look away from the beachfront.'
+  eat: 'Good for its size: fish, Italian, a long-standing bakery, and cheap casados if you look away from the beachfront.'
 },
 
 'NIC-samara': {
@@ -871,7 +871,7 @@ const CR_GUIDE = {
   ],
   when: 'Dry season for sun; the bay stays swimmable all year, which is more than most of this coast manages.',
   stay: 'Three or four nights.',
-  move: 'About five hours from San José, with the last stretch paved — easier than most of the peninsula. Buses run daily. Walkable once there.',
+  move: 'About five hours from San José, with the last stretch paved: easier than most of the peninsula. Buses run daily. Walkable once there.',
   eat: 'Simple and good: whole fried fish at the beachfront sodas, a couple of Italian places, decent bakeries.'
 },
 
@@ -879,7 +879,7 @@ const CR_GUIDE = {
   intro: [
     'Ostional is a black-sand beach north of Nosara where, several times a year, something genuinely extraordinary happens. Tens of thousands of olive ridley turtles come ashore over three or four consecutive nights to nest, in a synchronised mass event called an arribada. At peak it is possible to walk the beach and never be out of sight of a nesting female.',
     'The refuge operates an unusual arrangement: the local community is legally permitted to harvest eggs from the first night of each arribada. The reasoning is that those eggs would mostly be destroyed by later-arriving turtles digging the same sand, and the legal harvest removes the incentive for poaching. It is controversial and, by most measures, it has worked.',
-    'Arribadas cannot be scheduled. They usually fall in the last quarter of the moon, usually in the wet season, and usually last a few days — but none of that is a guarantee.'
+    'Arribadas cannot be scheduled. They usually fall in the last quarter of the moon, usually in the wet season, and usually last a few days, but none of that is a guarantee.'
   ],
   see: [
     { n: 'An arribada', t: 'if your timing is lucky',
@@ -887,7 +887,7 @@ const CR_GUIDE = {
     { n: 'Hatchlings',
       d: 'Roughly forty-five to fifty days after an arribada, the beach fills with hatchlings heading for the sea, usually at dawn or dusk.' },
     { n: 'The beach itself, on an ordinary day',
-      d: 'Wild, black-sand, strong surf, almost nobody. Not a swimming beach — the rips are serious and there are crocodiles at the river mouth.' }
+      d: 'Wild, black-sand, strong surf, almost nobody. Not a swimming beach: the rips are serious and there are crocodiles at the river mouth.' }
   ],
   when: 'Arribadas are most frequent from July to December. Ask in Nosara; the village knows days in advance when one is starting.',
   stay: 'A night or two, or visit from Nosara twenty minutes away.',
@@ -926,7 +926,7 @@ const CR_GUIDE = {
     { n: 'The fishing cove at the end of the road',
       d: 'Boats pulled up on the sand, pelicans waiting, and fish sold straight off them in the morning. The least touristy scene on this stretch.' },
     { n: 'Surfing the rockier breaks',
-      d: 'Less forgiving than Santa Teresa — reef and rock rather than open sand — and correspondingly less crowded.' },
+      d: 'Less forgiving than Santa Teresa, reef and rock rather than open sand, and correspondingly less crowded.' },
     { n: 'Tide pools at low water',
       d: 'Extensive along this shore, and good for an hour of poking about.' },
     { n: 'Cabo Blanco, just south',
@@ -940,7 +940,7 @@ const CR_GUIDE = {
 
 'NIC-barra-honda': {
   intro: [
-    'Barra Honda is a limestone ridge riddled with caves — over forty known, most of them never fully explored, formed in a reef that was uplifted out of the sea around sixty million years ago. From the outside it looks like an ordinary dry-forest hill, which is exactly what it was assumed to be until the 1960s.',
+    'Barra Honda is a limestone ridge riddled with caves: over forty known, most of them never fully explored, formed in a reef that was uplifted out of the sea around sixty million years ago. From the outside it looks like an ordinary dry-forest hill, which is exactly what it was assumed to be until the 1960s.',
     'The one open to visitors is Terciopelo, and you enter it the way cavers do: down a vertical aluminium ladder, roped, with a guide above you. It is about seventeen metres straight down into the dark.'
   ],
   see: [
@@ -953,7 +953,7 @@ const CR_GUIDE = {
     { n: 'La Cascada',
       d: 'A terraced limestone formation, dry for much of the year and running in the wet season, like a small travertine staircase.' }
   ],
-  when: 'The caves are open in the dry season only, roughly December to April — they flood otherwise. Book in advance; daily numbers are limited.',
+  when: 'The caves are open in the dry season only, roughly December to April: they flood otherwise. Book in advance; daily numbers are limited.',
   stay: 'A half-day, usually from Nicoya or Sámara.',
   move: 'About an hour from Nicoya town, the last part on dirt. Caving gear is provided.',
   eat: 'A small soda near the entrance run by the local association. Simple and good.'
@@ -984,7 +984,7 @@ const CR_GUIDE = {
   intro: [
     'Puntarenas is a city built on a sandspit eight kilometres long and in places only a couple of hundred metres wide, with the Gulf of Nicoya on one side and an estuary on the other. It was Costa Rica’s principal Pacific port for over a century, the terminus of the coffee railway and the point from which the country’s exports left.',
     'Containerisation moved that business to Caldera in the early 1980s and Puntarenas has been declining ever since. It is hot, faded and visibly poorer than the beach towns.',
-    'It is also completely unlike them, which is its interest. The Paseo de los Turistas along the gulf-facing shore is a genuine Costa Rican seaside promenade, busy at weekends with families from San José, and it is where you eat a churchill — a local shaved-ice confection with syrup, powdered milk and ice cream that exists nowhere else.'
+    'It is also completely unlike them, which is its interest. The Paseo de los Turistas along the gulf-facing shore is a genuine Costa Rican seaside promenade, busy at weekends with families from San José, and it is where you eat a churchill: a local shaved-ice confection with syrup, powdered milk and ice cream that exists nowhere else.'
   ],
   see: [
     { n: 'The Paseo de los Turistas',
@@ -1005,7 +1005,7 @@ const CR_GUIDE = {
 'NIC-isla-tortuga': {
   intro: [
     'Isla Tortuga is a pair of small islands an hour out into the Gulf of Nicoya, with white sand and water far clearer than the mainland beaches opposite. It is privately held and run as a day-trip destination, and on a busy day several boats land at once.',
-    'Judged as a wilderness experience it does not rate. Judged as what it actually is — an easy, pretty day on clear water with lunch included — it is good, and for anyone based in Puntarenas or Montezuma it is the obvious outing.'
+    'Judged as a wilderness experience it does not rate. Judged as what it actually is (an easy, pretty day on clear water with lunch included) it is good, and for anyone based in Puntarenas or Montezuma it is the obvious outing.'
   ],
   see: [
     { n: 'The beach and the snorkelling',
@@ -1023,14 +1023,14 @@ const CR_GUIDE = {
 
 'NIC-tambor': {
   intro: [
-    'Tambor sits on Bahía Ballena, a wide sheltered bay on the gulf side of the peninsula with grey sand and almost no surf. It has an airstrip, which is its main practical significance — flying here and driving on is much the fastest way to reach Santa Teresa or Montezuma.',
+    'Tambor sits on Bahía Ballena, a wide sheltered bay on the gulf side of the peninsula with grey sand and almost no surf. It has an airstrip, which is its main practical significance, flying here and driving on is much the fastest way to reach Santa Teresa or Montezuma.',
     'The village itself is quiet to the point of sleepy, with a large all-inclusive at one end and very little at the other.'
   ],
   see: [
     { n: 'The bay',
       d: 'Calm, shallow and safe for swimming, which makes it genuinely useful for families. Not dramatic.' },
     { n: 'Whale watching', t: 'in season',
-      d: 'Humpbacks use the bay — the name Bahía Ballena is not decorative. Boats go out from the village.' },
+      d: 'Humpbacks use the bay: the name Bahía Ballena is not decorative. Boats go out from the village.' },
     { n: 'Curú refuge, fifteen minutes north',
       d: 'A small and excellent wildlife refuge, and the best reason to linger in this part of the peninsula.' },
     { n: 'Horse riding on the beach',
@@ -1044,7 +1044,7 @@ const CR_GUIDE = {
 
 'NIC-curu': {
   intro: [
-    'Curú is a small private wildlife refuge on a working farm, protected since 1933 by the Schutt family long before anyone was obliged to, and formally declared a refuge in 1983. It is only about eighty hectares of protected land within a larger estate, but it packs in five distinct habitats — mangrove, dry forest, semi-deciduous forest, beach and estuary — within walking distance of each other.',
+    'Curú is a small private wildlife refuge on a working farm, protected since 1933 by the Schutt family long before anyone was obliged to, and formally declared a refuge in 1983. It is only about eighty hectares of protected land within a larger estate, but it packs in five distinct habitats (mangrove, dry forest, semi-deciduous forest, beach and estuary) within walking distance of each other.',
     'The consequence is a remarkable density of animals for the size, and because they have been undisturbed for ninety years, they have almost no fear of people. The white-faced capuchins in particular will come close enough to be a nuisance with food.'
   ],
   see: [
@@ -1067,7 +1067,7 @@ const CR_GUIDE = {
   intro: [
     'Isla San Lucas was a prison from 1873 until 1991, and it had a reputation as the most brutal in Central America. The writer José León Sánchez, imprisoned here for twenty years, made it nationally famous with a memoir that is still read in schools.',
     'It became a national park in 2020. The cell blocks are still standing, with prisoner drawings and graffiti on the walls, and the forest that has grown back over the rest of the island is full of deer, peacocks and white-tailed deer that wander the paths between the ruins.',
-    'The combination — a decaying prison being digested by returning forest, twenty minutes from a beach resort — is unlike anywhere else in the country.'
+    'The combination (a decaying prison being digested by returning forest, twenty minutes from a beach resort) is unlike anywhere else in the country.'
   ],
   see: [
     { n: 'The prison buildings',
@@ -1088,7 +1088,7 @@ const CR_GUIDE = {
 'NIC-nicoya': {
   intro: [
     'Nicoya was the seat of the Chorotega people before the Spanish arrived, and the chief Nicoya who gave the town and the peninsula their name received the first Spanish expedition here in 1523. It is one of the oldest colonial settlements in the country and the administrative centre of the peninsula.',
-    'It is also at the heart of one of the world’s five Blue Zones — the regions identified as having an unusual concentration of people living past ninety. The explanations offered range from the calcium-rich water to the diet of maize, beans and squash to the strength of family networks; the demographers are still arguing.',
+    'It is also at the heart of one of the world’s five Blue Zones: the regions identified as having an unusual concentration of people living past ninety. The explanations offered range from the calcium-rich water to the diet of maize, beans and squash to the strength of family networks; the demographers are still arguing.',
     'For a visitor it is mostly a transit town, but it is a real one, with a working market and almost no tourism.'
   ],
   see: [
@@ -1097,7 +1097,7 @@ const CR_GUIDE = {
     { n: 'The central market',
       d: 'Produce, prepared food and the ordinary commerce of the peninsula. Good and cheap.' },
     { n: 'Blue Zone food',
-      d: 'The three sisters — maize, beans, squash — done the way they have been here for centuries. Ask for a casado in any soda and you are eating it.' },
+      d: 'The three sisters (maize, beans, squash) done the way they have been here for centuries. Ask for a casado in any soda and you are eating it.' },
     { n: 'Barra Honda, an hour away',
       d: 'The caves are the nearest major attraction and Nicoya is the usual base.' }
   ],
@@ -1110,8 +1110,8 @@ const CR_GUIDE = {
 /* ===================== CENTRAL PACIFIC ===================== */
 'CPA-manuel-antonio': {
   intro: [
-    'Manuel Antonio is the smallest national park in Costa Rica and by a wide margin the most visited, and both of those facts matter. Fewer than two thousand hectares of rainforest run down to a series of white beaches and a tombolo — a sand bridge connecting a former island to the mainland — and the whole thing can be walked in a morning.',
-    'The density of animals is the attraction. Three-toed and two-toed sloths, white-faced capuchins, howlers and the Central American squirrel monkey — which exists only on this stretch of coast and in western Panama — are all commonly seen within metres of the path. It is the easiest serious wildlife watching in the country.',
+    'Manuel Antonio is the smallest national park in Costa Rica and by a wide margin the most visited, and both of those facts matter. Fewer than two thousand hectares of rainforest run down to a series of white beaches and a tombolo, a sand bridge connecting a former island to the mainland, and the whole thing can be walked in a morning.',
+    'The density of animals is the attraction. Three-toed and two-toed sloths, white-faced capuchins, howlers and the Central American squirrel monkey, which exists only on this stretch of coast and in western Panama, are all commonly seen within metres of the path. It is the easiest serious wildlife watching in the country.',
     'The cost of that is crowds. Daily numbers are capped and tickets must be bought online in advance, which helps, but on a high-season morning the main trail is a queue. Go at opening or do not go at all.'
   ],
   see: [
@@ -1120,13 +1120,13 @@ const CR_GUIDE = {
     { n: 'Punta Catedral loop', t: 'an hour',
       d: 'The circuit around the former island, climbing through forest to viewpoints over both bays. Steeper, quieter and the best views in the park.' },
     { n: 'Hiring a park guide',
-      d: 'Guides work the entrance with telescopes and know where the sloths have been sleeping. For anything small or motionless — and most of it is — a guide is the difference between seeing nothing and seeing everything.' },
+      d: 'Guides work the entrance with telescopes and know where the sloths have been sleeping. For anything small or motionless, and most of it is, a guide is the difference between seeing nothing and seeing everything.' },
     { n: 'Playa Espadilla Sur',
       d: 'Inside the park, calmer than the public beach outside, and where the squirrel monkeys often come down in the late afternoon.' },
     { n: 'Watching your bag',
       d: 'Not a joke. The capuchins and raccoons here are expert thieves, they know what a backpack is, and food should be in something that latches.' }
   ],
-  when: 'The park is closed one day a week — currently Tuesdays, but confirm. Dry season for weather, green season for far fewer people. Animals are most active in the first two hours after opening.',
+  when: 'The park is closed one day a week: currently Tuesdays, but confirm. Dry season for weather, green season for far fewer people. Animals are most active in the first two hours after opening.',
   stay: 'Half a day inside the park. Two or three nights in the area.',
   move: 'Tickets online in advance; they sell out in high season. The park entrance is a few kilometres from Quepos along a single hilly road, served by a frequent cheap bus.',
   eat: 'Nothing inside beyond water. The road between Quepos and the park has the restaurants, several with the view that the hillside is famous for.'
@@ -1134,7 +1134,7 @@ const CR_GUIDE = {
 
 'CPA-jaco': {
   intro: [
-    'Jacó is ninety minutes from San José on a good road, and that single fact explains the town. It is where the capital goes for the weekend, which makes it the busiest, loudest and least subtle beach town in Costa Rica — a long grey beach, a main strip of bars, surf shops and sodas, and a frank nightlife that gives the place a reputation.',
+    'Jacó is ninety minutes from San José on a good road, and that single fact explains the town. It is where the capital goes for the weekend, which makes it the busiest, loudest and least subtle beach town in Costa Rica: a long grey beach, a main strip of bars, surf shops and sodas, and a frank nightlife that gives the place a reputation.',
     'It is not where you come for unspoiled anything. It is a very efficient place to learn to surf, eat late, and reach a dozen other things within an hour.'
   ],
   see: [
@@ -1162,7 +1162,7 @@ const CR_GUIDE = {
   ],
   see: [
     { n: 'The Universal Access trail', t: 'about an hour',
-      d: 'A flat, paved loop suitable for wheelchairs — rare in a Costa Rican park — through tall primary forest. Excellent for birds and the easiest walking in any rainforest in the country.' },
+      d: 'A flat, paved loop suitable for wheelchairs, rare in a Costa Rican park, through tall primary forest. Excellent for birds and the easiest walking in any rainforest in the country.' },
     { n: 'The Laguna Meándrica trail',
       d: 'Longer and rougher, out to an oxbow lake. Crocodiles, waterbirds and a good chance of monkeys. Can flood in the wet season.' },
     { n: 'Scarlet macaws at dusk',
@@ -1187,7 +1187,7 @@ const CR_GUIDE = {
     { n: 'The marina and the waterfront',
       d: 'Pleasant in the evening, with restaurants looking out over the boats.' },
     { n: 'The mangroves at Damas Island',
-      d: 'Boat and kayak trips into the estuary north of town — monkeys, crocodiles, herons and silver-cheeked bats on the trunks.' },
+      d: 'Boat and kayak trips into the estuary north of town: monkeys, crocodiles, herons and silver-cheeked bats on the trunks.' },
     { n: 'Rafting the Savegre or Naranjo',
       d: 'Both rivers are close and run class II–IV depending on section and season. Half-day trips.' },
     { n: 'The Friday market',
@@ -1227,7 +1227,7 @@ const CR_GUIDE = {
   ],
   see: [
     { n: 'The crocodile bridge',
-      d: 'Park at either end — carefully, and leave nothing visible in the car; this spot has a theft problem. Walk out and look over. Best at low tide when the banks are exposed.' },
+      d: 'Park at either end: carefully, and leave nothing visible in the car; this spot has a theft problem. Walk out and look over. Best at low tide when the banks are exposed.' },
     { n: 'A river boat trip',
       d: 'Two-hour trips go up the estuary for crocodiles at close range and a great deal of birdlife in the mangroves. Some operators feed the animals, which is worth avoiding.' },
     { n: 'Scarlet macaws',
@@ -1243,7 +1243,7 @@ const CR_GUIDE = {
 
 'CPA-herradura': {
   intro: [
-    'Herradura is a horseshoe bay just north of Jacó — the name means horseshoe — with much calmer water than its neighbour and a large marina and resort development at one end.',
+    'Herradura is a horseshoe bay just north of Jacó, the name means horseshoe, with much calmer water than its neighbour and a large marina and resort development at one end.',
     'The beach is dark sand and the swimming is genuinely easy, which on this stretch of coast is unusual. It is quieter than Jacó without being remote.'
   ],
   see: [
@@ -1262,7 +1262,7 @@ const CR_GUIDE = {
 
 'CPA-rainmaker': {
   intro: [
-    'Rainmaker is a private reserve in a steep river valley in the Fila Chonta mountains, and it holds the oldest canopy bridge walk in Costa Rica — built in the early 1990s, before the idea had spread.',
+    'Rainmaker is a private reserve in a steep river valley in the Fila Chonta mountains, and it holds the oldest canopy bridge walk in Costa Rica: built in the early 1990s, before the idea had spread.',
     'It gets a fraction of the visitors Manuel Antonio does, twenty minutes away, and the forest is denser and wilder. The trade-off is that wildlife is harder to see here precisely because the forest is better.'
   ],
   see: [
@@ -1271,7 +1271,7 @@ const CR_GUIDE = {
     { n: 'The river trail and swimming holes',
       d: 'A series of pools and small falls along the valley floor, cold and clear, with a natural waterslide at one of them.' },
     { n: 'The night tour',
-      d: 'Frogs in particular — this is a very wet valley and the amphibian list is long.' },
+      d: 'Frogs in particular: this is a very wet valley and the amphibian list is long.' },
     { n: 'Birding at dawn',
       d: 'Early entry can be arranged. Tanagers, trogons and, with luck, a black-faced solitaire.' }
   ],
@@ -1283,12 +1283,12 @@ const CR_GUIDE = {
 
 'CPA-esterillos': {
   intro: [
-    'Esterillos is a long stretch of grey sand between Jacó and Parrita, split into three villages — Este, Centro and Oeste — with very little connecting them but the beach itself. It is the quiet alternative to Jacó, twenty minutes up the road.',
+    'Esterillos is a long stretch of grey sand between Jacó and Parrita, split into three villages (Este, Centro and Oeste) with very little connecting them but the beach itself. It is the quiet alternative to Jacó, twenty minutes up the road.',
     'There is a bronze mermaid on a rock at the eastern end, placed by a local hotel, which is reachable at low tide and is the only landmark anyone mentions.'
   ],
   see: [
     { n: 'The empty beach',
-      d: 'Kilometres of it, often with nobody in sight. Strong currents — this is for walking and surfing rather than casual swimming.' },
+      d: 'Kilometres of it, often with nobody in sight. Strong currents: this is for walking and surfing rather than casual swimming.' },
     { n: 'Surfing',
       d: 'Several uncrowded peaks along the length. Less powerful than Playa Hermosa and far quieter than Jacó.' },
     { n: 'The mermaid at Esterillos Este',
@@ -1307,7 +1307,7 @@ const CR_GUIDE = {
   intro: [
     'Corcovado covers about a third of the Osa Peninsula and protects the last substantial tract of lowland tropical rainforest on the Pacific coast of Central America. National Geographic described it as the most biologically intense place on earth, and while that phrase has been worked hard by tour operators, nobody has seriously argued with it.',
     'The numbers behind it: roughly half of all species in Costa Rica occur here, including all four Costa Rican monkeys, Baird’s tapir, scarlet macaws in numbers, and the country’s most viable population of jaguar and puma. The forest is tall, structurally complex and in large part has never been logged.',
-    'It is also properly difficult. Independent entry is not permitted — a certified guide is compulsory — numbers are capped, permits must be arranged in advance, and the walking is long, hot and humid. Nothing about this is a casual day out, and that is exactly why it still looks the way it does.'
+    'It is also properly difficult. Independent entry is not permitted, a certified guide is compulsory, numbers are capped, permits must be arranged in advance, and the walking is long, hot and humid. Nothing about this is a casual day out, and that is exactly why it still looks the way it does.'
   ],
   see: [
     { n: 'Sirena station', t: 'the heart of the park',
@@ -1353,7 +1353,7 @@ const CR_GUIDE = {
 
 'SPA-drake-bay': {
   intro: [
-    'Drake Bay is named for Francis Drake, who is supposed to have anchored here in 1579, and until recently the only way in was by boat up the Sierpe river and out through the river mouth into the sea — a crossing that is genuinely exciting when the bar is breaking.',
+    'Drake Bay is named for Francis Drake, who is supposed to have anchored here in 1579, and until recently the only way in was by boat up the Sierpe river and out through the river mouth into the sea: a crossing that is genuinely exciting when the bar is breaking.',
     'A road now exists, and it is bad enough that most people still take the boat. The village is small, strung along a shore of coves, with no bank and intermittent power in places.',
     'It is the northern gateway to Corcovado and the launching point for Caño Island, and those two things are why people come. The forest right around the village is also excellent in its own right.'
   ],
@@ -1370,7 +1370,7 @@ const CR_GUIDE = {
       d: 'The boat trips frequently encounter both, and in season humpbacks are common.' }
   ],
   when: 'December to April for the calmest sea and the easiest access. The river mouth crossing can be rough and trips are sometimes cancelled.',
-  stay: 'Three nights minimum — getting here is a commitment.',
+  stay: 'Three nights minimum, getting here is a commitment.',
   move: 'Boat from Sierpe, about ninety minutes including the river mouth. Or fly into the airstrip. The road is four-wheel drive only and frequently impassable in the wet.',
   eat: 'Lodge meals mostly, often included. A few small restaurants in the village.'
 },
@@ -1401,13 +1401,13 @@ const CR_GUIDE = {
 'SPA-dominical': {
   intro: [
     'Dominical is a surf town on a dirt grid behind a long beach, and for years it had a reputation as the scruffy, slightly lawless alternative to everywhere else on this coast. The paving of the coastal highway changed that somewhat, but it has kept more of its character than most.',
-    'The wave is a powerful beach break with a river mouth at one end, and the rip currents here are among the strongest on the coast — the lifeguard service was set up after a run of drownings and it is worth paying attention to their flags.'
+    'The wave is a powerful beach break with a river mouth at one end, and the rip currents here are among the strongest on the coast: the lifeguard service was set up after a run of drownings and it is worth paying attention to their flags.'
   ],
   see: [
     { n: 'Surfing',
       d: 'Consistent and heavy, best at mid tide. A step beyond beginner level. Schools operate on the gentler inside sections.' },
     { n: 'Nauyaca Waterfalls', t: 'half a day',
-      d: 'Up the hill behind town — two falls, the lower one forty-five metres into a huge pool. Reached on foot, on horseback or by truck.' },
+      d: 'Up the hill behind town: two falls, the lower one forty-five metres into a huge pool. Reached on foot, on horseback or by truck.' },
     { n: 'Hacienda Barú',
       d: 'A private reserve just north with forest trails, a canopy platform and a long beach, and far fewer people than any national park.' },
     { n: 'The Sunday farmers market',
@@ -1418,7 +1418,7 @@ const CR_GUIDE = {
   when: 'Surf is biggest from April to October. The dry season is sunnier and busier.',
   stay: 'Three nights.',
   move: 'On the coastal highway, forty minutes south of Quepos. The town streets are dirt; everything is walkable.',
-  eat: 'Good casual food — fish tacos, barbecue, a strong smoothie culture. Ojochal, half an hour south, is where you go for a proper dinner.'
+  eat: 'Good casual food: fish tacos, barbecue, a strong smoothie culture. Ojochal, half an hour south, is where you go for a proper dinner.'
 },
 
 'SPA-cabo-matapalo': {
@@ -1445,7 +1445,7 @@ const CR_GUIDE = {
 
 'SPA-cano-island': {
   intro: [
-    'Caño Island sits about twenty kilometres off the Osa Peninsula and is a biological reserve with the best underwater visibility on the Costa Rican Pacific — regularly fifteen to twenty metres, against a handful of metres at most mainland sites.',
+    'Caño Island sits about twenty kilometres off the Osa Peninsula and is a biological reserve with the best underwater visibility on the Costa Rican Pacific: regularly fifteen to twenty metres, against a handful of metres at most mainland sites.',
     'It also holds an archaeological puzzle. The pre-Columbian Diquís people used the island as a cemetery, and some of their stone spheres were placed here, on an island with no suitable stone, which means they were transported across open sea.',
     'Landing on the island is now restricted to protect both the archaeology and the forest, so most visits are in the water around it.'
   ],
@@ -1467,7 +1467,7 @@ const CR_GUIDE = {
 
 'SPA-nauyaca': {
   intro: [
-    'Nauyaca is two waterfalls on the Barú river — a short upper drop of about twenty metres into a shallow basin, and immediately below it a forty-five metre fall into a pool big enough to swim across properly.',
+    'Nauyaca is two waterfalls on the Barú river: a short upper drop of about twenty metres into a shallow basin, and immediately below it a forty-five metre fall into a pool big enough to swim across properly.',
     'The land is privately owned by a family who have run access for decades, and there are three ways in: walking, on horseback, or in the back of a truck. The walk is about four kilometres each way on a dirt road with a serious climb on the return.'
   ],
   see: [
@@ -1480,7 +1480,7 @@ const CR_GUIDE = {
     { n: 'The river below',
       d: 'Quieter pools downstream where almost nobody goes.' }
   ],
-  when: 'Fullest in the green season; clearest and most swimmable in the dry. Go early — the pool gets busy by late morning.',
+  when: 'Fullest in the green season; clearest and most swimmable in the dry. Go early: the pool gets busy by late morning.',
   stay: 'Half a day.',
   move: 'The access road is twelve kilometres inland from Dominical. Driving yourself is possible to the car park; beyond that it is walk, horse or the official truck.',
   eat: 'Food at the entrance and usually included on the horse tours.'
@@ -1488,7 +1488,7 @@ const CR_GUIDE = {
 
 'SPA-pavones': {
   intro: [
-    'Pavones is a left-hand point break on the eastern side of the Golfo Dulce, and on a big southern swell the ride is measured in minutes rather than seconds — commonly cited as one of the two or three longest left-handers on earth. Two minutes is not a myth here; it is a good day.',
+    'Pavones is a left-hand point break on the eastern side of the Golfo Dulce, and on a big southern swell the ride is measured in minutes rather than seconds: commonly cited as one of the two or three longest left-handers on earth. Two minutes is not a myth here; it is a good day.',
     'Getting there is eight hours from San José on progressively worse roads, and that has kept the village tiny. It also has a complicated recent history involving land disputes between squatters and foreign owners that turned violent in the 1990s, which is worth knowing even though the place is entirely peaceful now.'
   ],
   see: [
@@ -1532,7 +1532,7 @@ const CR_GUIDE = {
 'SPA-sierpe': {
   intro: [
     'Sierpe is a small river town that exists for a single practical reason: it is where you get the boat to Drake Bay. Everything else about it is incidental.',
-    'What makes it worth more than a car park, though, is the Térraba-Sierpe wetland that begins right below it — the largest mangrove system in Central America, over twenty-two thousand hectares, and a Ramsar site. The boat ride down to the sea goes through the middle of it, which turns a transfer into one of the better wildlife trips in the country.',
+    'What makes it worth more than a car park, though, is the Térraba-Sierpe wetland that begins right below it: the largest mangrove system in Central America, over twenty-two thousand hectares, and a Ramsar site. The boat ride down to the sea goes through the middle of it, which turns a transfer into one of the better wildlife trips in the country.',
     'The river mouth at the end is the part people remember. The bar there breaks hard and crossing it in a small boat is genuinely exciting.'
   ],
   see: [
@@ -1554,7 +1554,7 @@ const CR_GUIDE = {
 'SPA-piedras-blancas': {
   intro: [
     'Piedras Blancas protects lowland rainforest on the mainland side of the Golfo Dulce, directly across the water from Corcovado and ecologically continuous with it. It was separated administratively but the forest is the same forest.',
-    'A large part of it was bought back from logging interests in the 1990s with money raised in Austria — the Regenwald der Österreicher, the rainforest of the Austrians — which is still the local name for it. A biological station there remains active.',
+    'A large part of it was bought back from logging interests in the 1990s with money raised in Austria (the Regenwald der Österreicher, the rainforest of the Austrians) which is still the local name for it. A biological station there remains active.',
     'For a visitor it offers most of what Corcovado does, with a fraction of the permits, the cost and the people.'
   ],
   see: [
@@ -1585,7 +1585,7 @@ const CR_GUIDE = {
     { n: 'The Golfito Wildlife Refuge',
       d: 'Forest directly behind the town, reached on a road that climbs steeply. Birds, monkeys and a view over the gulf.' },
     { n: 'Boat trips on the Golfo Dulce',
-      d: 'A tropical fjord — unusually deep and still — with resident bottlenose dolphins and seasonal humpbacks.' },
+      d: 'A tropical fjord, unusually deep and still, with resident bottlenose dolphins and seasonal humpbacks.' },
     { n: 'Casa Orquídeas', t: 'by boat',
       d: 'A private botanical garden on the far shore, reachable only by water, with an exceptional collection built up over decades.' }
   ],
@@ -1597,15 +1597,15 @@ const CR_GUIDE = {
 
 'SPA-diquis-spheres': {
   intro: [
-    'Somewhere between about 300 and 1500 AD, the Diquís people carved hundreds of stone spheres — granodiorite, up to two and a half metres across and sixteen tonnes, and accurate to within a couple of centimetres of true sphericity. Then they moved them, sometimes many kilometres, and arranged them in deliberate alignments outside their chiefs’ houses.',
-    'Nobody knows what they meant. The settlements were abandoned before the Spanish arrived and no oral tradition survived to explain them. Most of the spheres were moved in the twentieth century — banana companies bulldozed sites, and people took them for garden ornaments — so the ones still in their original positions are precious, and four of those sites were made a UNESCO World Heritage listing in 2014.',
+    'Somewhere between about 300 and 1500 AD, the Diquís people carved hundreds of stone spheres: granodiorite, up to two and a half metres across and sixteen tonnes, and accurate to within a couple of centimetres of true sphericity. Then they moved them, sometimes many kilometres, and arranged them in deliberate alignments outside their chiefs’ houses.',
+    'Nobody knows what they meant. The settlements were abandoned before the Spanish arrived and no oral tradition survived to explain them. Most of the spheres were moved in the twentieth century (banana companies bulldozed sites, and people took them for garden ornaments) so the ones still in their original positions are precious, and four of those sites were made a UNESCO World Heritage listing in 2014.',
     'Finca 6, near Palmar Sur, is the one set up for visitors.'
   ],
   see: [
     { n: 'Finca 6', t: 'the main site',
       d: 'Spheres in their original alignments, a small museum explaining the archaeology and the destruction, and the excavated remains of settlement mounds. Modest, well done and quiet.' },
     { n: 'The museum displays',
-      d: 'The best account anywhere of how the spheres were probably made — pecking and grinding with harder stone, then polishing — and of how much was lost before anyone thought to protect them.' },
+      d: 'The best account anywhere of how the spheres were probably made (pecking and grinding with harder stone, then polishing) and of how much was lost before anyone thought to protect them.' },
     { n: 'Spheres elsewhere in the region',
       d: 'Once you know to look, they turn up in town squares, outside schools and in front gardens all over the south, almost all of them moved from where they meant something.' }
   ],
@@ -1618,7 +1618,7 @@ const CR_GUIDE = {
 'SPA-la-amistad': {
   intro: [
     'La Amistad is shared with Panama, covers over four hundred thousand hectares across the two countries, and is larger than every other Costa Rican national park put together. It protects the Talamanca range, which was never glaciated and never connected to the volcanic chain, and as a result holds an extraordinary concentration of species found nowhere else.',
-    'It is also, by any practical measure, trackless. There are no roads through it, few marked trails, and the interior is genuinely wild — one of the few places in Central America where that word is justified.',
+    'It is also, by any practical measure, trackless. There are no roads through it, few marked trails, and the interior is genuinely wild: one of the few places in Central America where that word is justified.',
     'Visitors enter at the edges, through a handful of ranger stations, and almost nobody goes far.'
   ],
   see: [
@@ -1644,7 +1644,7 @@ const CR_GUIDE = {
   ],
   see: [
     { n: 'Dinner',
-      d: 'French, Indonesian, Mediterranean and modern Costa Rican, several of them genuinely very good. Most are small, open limited nights and close in the low season — book, and check they are open.' },
+      d: 'French, Indonesian, Mediterranean and modern Costa Rican, several of them genuinely very good. Most are small, open limited nights and close in the low season: book, and check they are open.' },
     { n: 'Playa Tortuga',
       d: 'The beach below the village, with a turtle conservation project and a river mouth. Quiet and not for swimming.' },
     { n: 'The waterfalls behind the village',
@@ -1679,8 +1679,8 @@ const CR_GUIDE = {
 
 'SPA-san-vito': {
   intro: [
-    'San Vito was founded in the 1950s by Italian settlers under a government colonisation scheme, and the inheritance is still obvious — Italian surnames, a few restaurants doing genuine pasta, and an Italian cultural centre in a town otherwise entirely Costa Rican.',
-    'The reason most visitors come, though, is three kilometres down the road. The Wilson Botanical Garden, now run by the Organization for Tropical Studies, holds one of the most important tropical plant collections in the world — around a thousand genera, including a palm collection and a heliconia collection of international significance.'
+    'San Vito was founded in the 1950s by Italian settlers under a government colonisation scheme, and the inheritance is still obvious: Italian surnames, a few restaurants doing genuine pasta, and an Italian cultural centre in a town otherwise entirely Costa Rican.',
+    'The reason most visitors come, though, is three kilometres down the road. The Wilson Botanical Garden, now run by the Organization for Tropical Studies, holds one of the most important tropical plant collections in the world: around a thousand genera, including a palm collection and a heliconia collection of international significance.'
   ],
   see: [
     { n: 'Wilson Botanical Garden', t: 'half a day',
@@ -1692,7 +1692,7 @@ const CR_GUIDE = {
     { n: 'La Amistad access',
       d: 'San Vito is one of the gateways to the southern end of the park.' }
   ],
-  when: 'Drier from December to April. It is cool here — around twelve hundred metres — which is a relief after the coast.',
+  when: 'Drier from December to April. It is cool here, around twelve hundred metres, which is a relief after the coast.',
   stay: 'Two nights, one of them ideally at the garden itself.',
   move: 'A long drive from the coast up a winding road, or a flight to Coto 47 and a transfer.',
   eat: 'Italian, unexpectedly and genuinely, plus ordinary good sodas.'
@@ -1702,12 +1702,12 @@ const CR_GUIDE = {
 'TAL-chirripo': {
   intro: [
     'Cerro Chirripó is the highest point in Costa Rica at 3,820 metres, and the climb to it is the most serious thing an ordinary visitor can undertake in this country. It is about twenty kilometres from the trailhead to the summit with roughly two and a half thousand metres of ascent, and it is done over two days with a night at a mountain refuge near the top.',
-    'The route passes through an unusual sequence of worlds. You start in farmland, climb through montane oak cloud forest draped in moss, and emerge above the treeline into páramo — open, boggy, wind-scoured tussock grassland that exists nowhere else in Central America at this scale. The upper slopes carry glacial lakes and moraines from the last ice age, the only glacial landscape in the country.',
+    'The route passes through an unusual sequence of worlds. You start in farmland, climb through montane oak cloud forest draped in moss, and emerge above the treeline into páramo: open, boggy, wind-scoured tussock grassland that exists nowhere else in Central America at this scale. The upper slopes carry glacial lakes and moraines from the last ice age, the only glacial landscape in the country.',
     'From the summit on a clear dawn you can see both the Pacific and the Caribbean. It is clear on perhaps a third of mornings, which is part of why people come back.'
   ],
   see: [
     { n: 'The climb to Base Crestones', t: 'day one, six to ten hours',
-      d: 'Fourteen and a half kilometres and most of the ascent, unrelenting but never technical. Carry water and start before dawn — most people leave the village between two and four in the morning.' },
+      d: 'Fourteen and a half kilometres and most of the ascent, unrelenting but never technical. Carry water and start before dawn: most people leave the village between two and four in the morning.' },
     { n: 'The summit at sunrise', t: 'day two',
       d: 'Another five kilometres and five hundred metres from the refuge, usually started around three in the morning in the dark and the cold. Below freezing is normal up there.' },
     { n: 'Los Crestones',
@@ -1717,16 +1717,16 @@ const CR_GUIDE = {
     { n: 'The páramo itself',
       d: 'Worth stopping to look at properly. A strange high-altitude tropical ecosystem of dwarf bamboo and tussock, with its own endemic species.' }
   ],
-  when: 'The dry season, January to April, is the only sensible window — the park closes for part of the wet season and the trail becomes dangerous. Permits are allocated by lottery and online booking well in advance; this is the single most important planning step.',
+  when: 'The dry season, January to April, is the only sensible window: the park closes for part of the wet season and the trail becomes dangerous. Permits are allocated by lottery and online booking well in advance; this is the single most important planning step.',
   stay: 'Three nights in San Gerardo de Rivas: one before, one at the refuge, one to recover.',
-  move: 'Reserve the refuge bunk and park permit through SINAC months ahead. Porters can be hired in the village to carry gear up, which many people do. Bring proper cold-weather clothing — people underestimate this badly and it gets near freezing.',
+  move: 'Reserve the refuge bunk and park permit through SINAC months ahead. Porters can be hired in the village to carry gear up, which many people do. Bring proper cold-weather clothing: people underestimate this badly and it gets near freezing.',
   eat: 'The refuge has cooking facilities but you carry your own food. The village has sodas.'
 },
 
 'TAL-san-gerardo-de-dota': {
   intro: [
     'San Gerardo de Dota is a narrow valley running down from the Pan-American Highway at around two thousand two hundred metres, filled with oak cloud forest and a trout river. It is cold by Costa Rican standards, quiet, and almost entirely given over to a handful of family-run lodges.',
-    'It is also the most reliable place in Central America to see a resplendent quetzal. The valley is full of wild avocado — aguacatillo — which is what quetzals eat, and during the nesting season from February to May the birds are both numerous and predictable. Many lodges can point you at an active nest from the breakfast table.',
+    'It is also the most reliable place in Central America to see a resplendent quetzal. The valley is full of wild avocado, aguacatillo, which is what quetzals eat, and during the nesting season from February to May the birds are both numerous and predictable. Many lodges can point you at an active nest from the breakfast table.',
     'The Savegre family, who settled the valley in the 1950s to farm, now run much of the conservation here, and the shift from clearing forest to protecting it within one family’s lifetime is the valley’s real story.'
   ],
   see: [
@@ -1735,13 +1735,13 @@ const CR_GUIDE = {
     { n: 'The Savegre river trail',
       d: 'Down the valley through oak forest to a waterfall. Cool, mossy, quiet walking with a long list of highland birds along the way.' },
     { n: 'Hummingbird feeders',
-      d: 'Every lodge has them, and the highland species — fiery-throated, magnificent, volcano hummingbird — are both spectacular and extremely close.' },
+      d: 'Every lodge has them, and the highland species (fiery-throated, magnificent, volcano hummingbird) are both spectacular and extremely close.' },
     { n: 'Trout',
       d: 'The river was stocked decades ago and trout is on every menu in the valley. Fishing can be arranged.' },
     { n: 'Páramo at the top of the valley',
       d: 'Drive back up to the highway and on towards Cerro de la Muerte for high open country and its own endemic birds.' }
   ],
-  when: 'February to May for nesting quetzals. It is cold and often wet year round — bring warm clothes, which almost nobody does.',
+  when: 'February to May for nesting quetzals. It is cold and often wet year round, bring warm clothes, which almost nobody does.',
   stay: 'Two nights. One is enough to see a quetzal and not enough to enjoy the valley.',
   move: 'Nine kilometres down an extremely steep paved road from the Pan-American at kilometre 80. Low gear on the way down and a car with some power for the way up.',
   eat: 'Lodge dining, trout, and good highland coffee. There are no restaurants independent of the lodges.'
@@ -1750,7 +1750,7 @@ const CR_GUIDE = {
 'TAL-san-gerardo-de-rivas': {
   intro: [
     'San Gerardo de Rivas is the village at the Chirripó trailhead, at about 1,350 metres in the valley of the Chirripó Pacífico river. Essentially everybody staying here is either about to climb the mountain or has just come down it, and the village is organised around that.',
-    'It is a pleasant place in its own right — cool, green, with a river running through it and the ridge rising straight up behind.'
+    'It is a pleasant place in its own right: cool, green, with a river running through it and the ridge rising straight up behind.'
   ],
   see: [
     { n: 'The ranger station',
@@ -1770,7 +1770,7 @@ const CR_GUIDE = {
 
 'TAL-cerro-de-la-muerte': {
   intro: [
-    'The Pan-American Highway crosses the Talamanca range at about 3,450 metres, and the pass is called Cerro de la Muerte — the mountain of death. The name is literal: before the road existed, people walked the route between San José and the southern valleys, and some of them died of exposure doing it.',
+    'The Pan-American Highway crosses the Talamanca range at about 3,450 metres, and the pass is called Cerro de la Muerte: the mountain of death. The name is literal: before the road existed, people walked the route between San José and the southern valleys, and some of them died of exposure doing it.',
     'It is still the coldest place in Costa Rica that a car can reach, with freezing fog, driving rain and temperatures that can drop near zero. The vegetation at the top is páramo, and the stunted twisted trees just below the treeline are unlike anything else in the country.',
     'It is also, for the same reasons, one of the darkest and clearest places in Costa Rica on a good night.'
   ],
@@ -1786,7 +1786,7 @@ const CR_GUIDE = {
   ],
   when: 'Clearest early in the morning, in the dry season. Cloud and rain are the default by midday in any month.',
   stay: 'An hour or two in passing, or a night at one of the lodges just below for the dawn.',
-  move: 'On the Pan-American between Cartago and San Isidro. The road is paved and frequently fog-bound — drive it in daylight if you have the choice.',
+  move: 'On the Pan-American between Cartago and San Isidro. The road is paved and frequently fog-bound: drive it in daylight if you have the choice.',
   eat: 'Roadside restaurants at the pass do hot soup and coffee, and they are exactly what the altitude calls for.'
 },
 
@@ -1805,7 +1805,7 @@ const CR_GUIDE = {
     { n: 'Highland hummingbirds',
       d: 'Fiery-throated and volcano hummingbirds are common and confiding.' }
   ],
-  when: 'February to May for quetzals and for the least rain. Cold and wet at all times — dress for it.',
+  when: 'February to May for quetzals and for the least rain. Cold and wet at all times: dress for it.',
   stay: 'A day, usually from San Gerardo de Dota.',
   move: 'The entrance is near kilometre 76 of the Pan-American. Facilities are minimal and a guide is strongly advised.',
   eat: 'Nothing inside. Eat at the roadside restaurants on the highway.'
@@ -1833,33 +1833,33 @@ const CR_GUIDE = {
 /* ===================== CARIBBEAN COAST ===================== */
 'CAR-tortuguero': {
   intro: [
-    'No road reaches Tortuguero. The village sits on a strip of land between the Caribbean and a system of freshwater canals, and you arrive by boat or by small plane — which is the first thing that makes it feel different from anywhere else in the country.',
+    'No road reaches Tortuguero. The village sits on a strip of land between the Caribbean and a system of freshwater canals, and you arrive by boat or by small plane, which is the first thing that makes it feel different from anywhere else in the country.',
     'The canals are the second. They were cut and linked in the 1960s and 70s to move timber and bananas, and they now function as a highway and as the best wildlife viewing in Costa Rica from a sitting position. The forest comes right to the water on both sides.',
-    'The third thing is the turtles. Green turtles have nested on this beach for as long as anyone has recorded, and the research station here — founded by Archie Carr in 1959 — ran the study that effectively created modern sea turtle conservation. In peak season thousands of females come ashore, and the tagging programme is the longest-running of its kind anywhere.'
+    'The third thing is the turtles. Green turtles have nested on this beach for as long as anyone has recorded, and the research station here, founded by Archie Carr in 1959, ran the study that effectively created modern sea turtle conservation. In peak season thousands of females come ashore, and the tagging programme is the longest-running of its kind anywhere.'
   ],
   see: [
     { n: 'A canal trip at dawn', t: 'the main event',
-      d: 'Go early and insist on a paddle or electric boat rather than an outboard — the quiet doubles what you see. Caiman, three monkey species, sloths, river otters, basilisks running across the water and an enormous bird list.' },
+      d: 'Go early and insist on a paddle or electric boat rather than an outboard: the quiet doubles what you see. Caiman, three monkey species, sloths, river otters, basilisks running across the water and an enormous bird list.' },
     { n: 'Green turtle nesting', t: 'July to October',
       d: 'Guided night tours only, in small groups, no torches and no cameras. Numbers on the beach at a time are limited. It is one of the great wildlife spectacles and it is tightly and correctly controlled.' },
     { n: 'The Sea Turtle Conservancy visitor centre',
       d: 'Small, excellent, and the clearest explanation anywhere of how the science and the protection actually work. The money goes back into the research.' },
     { n: 'Cerro Tortuguero',
-      d: 'A hill of about a hundred and twenty metres north of the village — the only high ground for a long way — with a view over the whole canal system and the coast.' },
+      d: 'A hill of about a hundred and twenty metres north of the village, the only high ground for a long way, with a view over the whole canal system and the coast.' },
     { n: 'The village itself',
       d: 'Car-free, strung along a sand path, Afro-Caribbean in character. Walkable end to end in fifteen minutes.' }
   ],
   when: 'Green turtles July to October, leatherbacks March to May. It rains here all year; there is no dry season to wait for. September and October are relatively drier.',
   stay: 'Two nights. One gets you a canal trip and a turtle tour and nothing else.',
   move: 'Bus or shuttle to La Pavona or Moín, then a boat. Or fly from San José. Most people buy a package including transfers, which here is genuinely simpler than doing it piecemeal.',
-  eat: 'Caribbean food in the village — rice and beans in coconut milk, whole fried fish, patties. Cheaper and better than the lodge buffets across the canal.'
+  eat: 'Caribbean food in the village: rice and beans in coconut milk, whole fried fish, patties. Cheaper and better than the lodge buffets across the canal.'
 },
 
 'CAR-puerto-viejo': {
   intro: [
     'Puerto Viejo de Talamanca is the most culturally distinct town in Costa Rica. The Caribbean coast was settled largely by Afro-Caribbean people from Jamaica and the islands who came to build the railway and work the banana plantations in the nineteenth century, and the result here is a town that speaks Spanish, English and Mekatelyu creole, cooks in coconut milk, and plays calypso.',
     'Do not confuse it with Puerto Viejo de Sarapiquí in the northern lowlands. People book the wrong one regularly and discover the error five hours away.',
-    'The surf is the other reason people come. Salsa Brava, just off the town, is the heaviest wave in Costa Rica — a short, hollow, extremely shallow reef break that takes boards apart and is strictly for experts. Everyone else surfs the beach breaks down the coast.'
+    'The surf is the other reason people come. Salsa Brava, just off the town, is the heaviest wave in Costa Rica: a short, hollow, extremely shallow reef break that takes boards apart and is strictly for experts. Everyone else surfs the beach breaks down the coast.'
   ],
   see: [
     { n: 'Salsa Brava', t: 'December to March',
@@ -1869,7 +1869,7 @@ const CR_GUIDE = {
     { n: 'Cahuita National Park', t: 'twenty minutes north',
       d: 'Reef, white sand and a shoreline trail. The best easy wildlife walk on this coast.' },
     { n: 'The Jaguar Rescue Centre',
-      d: 'A rehabilitation centre for injured and orphaned wildlife — sloths, monkeys, snakes and birds. Genuinely a rescue operation rather than a zoo, and the tour funds it.' },
+      d: 'A rehabilitation centre for injured and orphaned wildlife: sloths, monkeys, snakes and birds. Genuinely a rescue operation rather than a zoo, and the tour funds it.' },
     { n: 'Nightlife, which is unlike anywhere else here',
       d: 'Reggae and calypso rather than reggaeton, and a scene that runs late. Puerto Viejo has a reputation for this and it is deserved.' }
   ],
@@ -1881,7 +1881,7 @@ const CR_GUIDE = {
 
 'CAR-cahuita': {
   intro: [
-    'Cahuita is a small Afro-Caribbean village next to a national park that protects the best surviving coral reef in Costa Rica. The reef has had a hard century — sediment from banana plantations, the 1991 earthquake that lifted the whole coast by more than a metre, and warming water — but around six hundred hectares of it survive.',
+    'Cahuita is a small Afro-Caribbean village next to a national park that protects the best surviving coral reef in Costa Rica. The reef has had a hard century: sediment from banana plantations, the 1991 earthquake that lifted the whole coast by more than a metre, and warming water, but around six hundred hectares of it survive.',
     'The park has an arrangement found nowhere else in the system. The Kelly Creek entrance at the village end is still run on a voluntary donation rather than a fixed fee, a holdover from a community protest in the 1990s when local people blockaded the park over the imposition of charges and won.',
     'The village is slower and quieter than Puerto Viejo down the road, and for many people that makes it the better base.'
   ],
@@ -1898,12 +1898,12 @@ const CR_GUIDE = {
   when: 'September–October and February–March for sun and underwater visibility. It rains here in all months.',
   stay: 'Two or three nights, often combined with Puerto Viejo.',
   move: 'On the coastal road, four hours from San José by bus, twenty minutes north of Puerto Viejo. The village is tiny and walkable.',
-  eat: 'Caribbean cooking at its best — coconut rice and beans, rondón, fresh fish. Several small family restaurants that have been going for decades.'
+  eat: 'Caribbean cooking at its best: coconut rice and beans, rondón, fresh fish. Several small family restaurants that have been going for decades.'
 },
 
 'CAR-punta-uva': {
   intro: [
-    'Punta Uva is a forested headland between two coves about seven kilometres south of Puerto Viejo, and it is the prettiest beach on the Caribbean coast — calm turquoise water, pale sand, and rainforest growing right down to the back of it.',
+    'Punta Uva is a forested headland between two coves about seven kilometres south of Puerto Viejo, and it is the prettiest beach on the Caribbean coast: calm turquoise water, pale sand, and rainforest growing right down to the back of it.',
     'There is no town. A couple of restaurants, some cabinas in the trees, and sloths in the almond trees at the top of the beach.'
   ],
   see: [
@@ -1924,7 +1924,7 @@ const CR_GUIDE = {
 
 'CAR-manzanillo': {
   intro: [
-    'Manzanillo is the end of the road — the coastal road from Puerto Viejo simply stops here — and it sits inside the Gandoca-Manzanillo Wildlife Refuge, which protects an unusual combination of reef, beach, swamp forest and the only significant stand of holillo palm swamp on this coast.',
+    'Manzanillo is the end of the road, the coastal road from Puerto Viejo simply stops here, and it sits inside the Gandoca-Manzanillo Wildlife Refuge, which protects an unusual combination of reef, beach, swamp forest and the only significant stand of holillo palm swamp on this coast.',
     'The village is a handful of houses and a very good beach restaurant. The refuge beyond it is the real draw.'
   ],
   see: [
@@ -1945,7 +1945,7 @@ const CR_GUIDE = {
 
 'CAR-playa-cocles': {
   intro: [
-    'Cocles is the main surf beach south of Puerto Viejo — a two-kilometre stretch of golden sand with a consistent beach break, and the only beach on this coast with a lifeguard service.',
+    'Cocles is the main surf beach south of Puerto Viejo: a two-kilometre stretch of golden sand with a consistent beach break, and the only beach on this coast with a lifeguard service.',
     'That last detail matters. The rip currents here are strong and there have been drownings, and the lifeguard towers were put up in response. Swim between the flags.'
   ],
   see: [
@@ -1964,7 +1964,7 @@ const CR_GUIDE = {
 
 'CAR-puerto-limon': {
   intro: [
-    'Limón is the country’s main Caribbean port and the centre of Afro-Caribbean Costa Rica. It grew from the railway that Minor Keith built to San José in the 1870s — a project that killed thousands of workers and was paid for partly by giving Keith the land that became United Fruit — and from the banana trade that followed.',
+    'Limón is the country’s main Caribbean port and the centre of Afro-Caribbean Costa Rica. It grew from the railway that Minor Keith built to San José in the 1870s: a project that killed thousands of workers and was paid for partly by giving Keith the land that became United Fruit, and from the banana trade that followed.',
     'It has a reputation among Costa Ricans for being rough, which is overstated but not baseless, and most tourists skip it. That is a shame in one specific respect: the October carnival, Día de la Raza, is the largest and most genuinely Caribbean celebration in the country, with parades, comparsas and calypso for a week.',
     'The rest of the year it is a working port with a decaying but handsome old centre.'
   ],
@@ -1988,9 +1988,9 @@ const CR_GUIDE = {
 
 'CAR-bribri': {
   intro: [
-    'Bribri is a small town in the hills behind the coast, and it is the gateway to the Talamanca indigenous territories — the homeland of the Bribri and Cabécar peoples, who together form the largest indigenous population in Costa Rica and who were never fully conquered either by the Spanish or by the banana companies.',
+    'Bribri is a small town in the hills behind the coast, and it is the gateway to the Talamanca indigenous territories: the homeland of the Bribri and Cabécar peoples, who together form the largest indigenous population in Costa Rica and who were never fully conquered either by the Spanish or by the banana companies.',
     'The territories are not a tourist attraction and should not be approached as one. What exists instead is a set of community-run projects, controlled by the communities themselves, where visitors are taken in by Bribri guides on Bribri terms.',
-    'The Bribri are matrilineal — clan membership and land pass through the mother — and only women may prepare the ceremonial cacao drink. Cacao is central to their cosmology rather than being a crop that happens to grow there.'
+    'The Bribri are matrilineal, clan membership and land pass through the mother, and only women may prepare the ceremonial cacao drink. Cacao is central to their cosmology rather than being a crop that happens to grow there.'
   ],
   see: [
     { n: 'A community cacao tour', t: 'booked through the community',
@@ -2005,12 +2005,12 @@ const CR_GUIDE = {
   when: 'The drier windows, September–October and February–March, make the river trips and walks easier.',
   stay: 'A day trip from Puerto Viejo, or one to two nights at Yorkín, which is the more worthwhile version.',
   move: 'Book through a community association rather than a general tour operator, and do not enter the territories unaccompanied. Bribri town is an hour from Puerto Viejo.',
-  eat: 'Meals with the host families — river fish, plantain, rice and beans, and cacao.'
+  eat: 'Meals with the host families: river fish, plantain, rice and beans, and cacao.'
 },
 
 'CAR-barra-del-colorado': {
   intro: [
-    'Barra del Colorado is the wildlife refuge north of Tortuguero, running up to the Nicaraguan border at the mouth of the San Juan river. It is larger than Tortuguero, wilder, and has a fraction of the visitors — in part because there is almost no infrastructure and in part because getting there is harder.',
+    'Barra del Colorado is the wildlife refuge north of Tortuguero, running up to the Nicaraguan border at the mouth of the San Juan river. It is larger than Tortuguero, wilder, and has a fraction of the visitors, in part because there is almost no infrastructure and in part because getting there is harder.',
     'It built its reputation on fishing. The tarpon and snook runs here were internationally famous from the 1960s, and the lodges that remain are mostly fishing lodges.'
   ],
   see: [
@@ -2031,7 +2031,7 @@ const CR_GUIDE = {
 
 'CAR-veragua': {
   intro: [
-    'Veragua Rainforest is a private research station and visitor centre in the hills behind Limón, built around a serious scientific operation — researchers here have described species new to science from the surrounding forest.',
+    'Veragua Rainforest is a private research station and visitor centre in the hills behind Limón, built around a serious scientific operation: researchers here have described species new to science from the surrounding forest.',
     'For a visitor it functions as a way to make rainforest legible before walking into it. The frog, snake, butterfly and insect exhibits are live, well presented and explained by people who actually work on them, and the forest trails beyond are real.'
   ],
   see: [
@@ -2046,7 +2046,7 @@ const CR_GUIDE = {
   ],
   when: 'Year round. This is one of the wettest parts of the country.',
   stay: 'A day, or overnight for the night walk.',
-  move: 'About an hour from Limón on a road that turns to dirt. Transfers can be arranged, and cruise passengers are brought here in numbers on docking days — avoid those if you can.',
+  move: 'About an hour from Limón on a road that turns to dirt. Transfers can be arranged, and cruise passengers are brought here in numbers on docking days: avoid those if you can.',
   eat: 'A restaurant on site.'
 },
 
@@ -2092,21 +2092,21 @@ const CR_GUIDE = {
     { n: 'Barrio Amón',
       d: 'The coffee-barons’ quarter north of the centre, with surviving wooden and art-deco mansions, some now hotels. The one genuinely handsome neighbourhood.' }
   ],
-  when: 'The valley sits at about eleven hundred metres and the climate is mild year round — this is the eternal spring people mean. Afternoon rain from May to November.',
+  when: 'The valley sits at about eleven hundred metres and the climate is mild year round: this is the eternal spring people mean. Afternoon rain from May to November.',
   stay: 'A night either side of a flight, or two days if the museums interest you.',
-  move: 'Walk the centre; it is compact. Taxis and Uber for anything further. Avoid driving in the city itself — the grid is one-way and badly signposted.',
+  move: 'Walk the centre; it is compact. Taxis and Uber for anything further. Avoid driving in the city itself: the grid is one-way and badly signposted.',
   eat: 'The widest range in the country. Barrio Escalante for dinner, Mercado Central for lunch, and some genuinely excellent coffee bars.'
 },
 
 'CVL-poas-volcano': {
   intro: [
-    'Poás has one of the most accessible active craters in the world. The car park is a fifteen-minute walk from a viewing platform on the rim, and below you is a crater a kilometre and a half across with a hot acid lake at the bottom — among the most acidic bodies of water anywhere, and the source of the steam plume.',
+    'Poás has one of the most accessible active craters in the world. The car park is a fifteen-minute walk from a viewing platform on the rim, and below you is a crater a kilometre and a half across with a hot acid lake at the bottom: among the most acidic bodies of water anywhere, and the source of the steam plume.',
     'It is also genuinely dangerous and the park management treats it that way. A major eruption in 2017 closed the park for well over a year, destroyed the visitor infrastructure and sent ash across the valley. It reopened with strict controls: timed tickets, hard hats, a capped number of people and a strictly limited time on the rim.',
     'The other constraint is cloud. The crater is usually clear early and socked in by mid-morning, and it is entirely possible to drive up and see nothing but white.'
   ],
   see: [
     { n: 'The main crater', t: 'go in the first slot',
-      d: 'The viewing platform is a short paved walk from the car park. You get a limited window on the rim by design. Arrive for the earliest entry — cloud usually closes in between nine and ten.' },
+      d: 'The viewing platform is a short paved walk from the car park. You get a limited window on the rim by design. Arrive for the earliest entry: cloud usually closes in between nine and ten.' },
     { n: 'Laguna Botos',
       d: 'A cold, still, green crater lake in an extinct cone, reached on a short trail through stunted cloud forest. Usually much quieter than the main crater.' },
     { n: 'The dwarf cloud forest',
@@ -2114,9 +2114,9 @@ const CR_GUIDE = {
     { n: 'The strawberry stalls on the road up',
       d: 'The slopes are farmed for strawberries and dairy. The roadside stands and the local cheese are part of the trip.' }
   ],
-  when: 'January to April for the best odds of a clear crater. Any month, go at opening. The park closes at short notice on volcanic activity — check before driving up.',
+  when: 'January to April for the best odds of a clear crater. Any month, go at opening. The park closes at short notice on volcanic activity: check before driving up.',
   stay: 'Half a day from San José or Alajuela.',
-  move: 'Tickets must be bought online in advance and sell out. About an hour and a half from San José on a good paved road. It is cold at the top — around ten degrees — and people arrive in beach clothes.',
+  move: 'Tickets must be bought online in advance and sell out. About an hour and a half from San José on a good paved road. It is cold at the top, around ten degrees, and people arrive in beach clothes.',
   eat: 'A café at the visitor centre. Better options on the road up, including the dairy and strawberry stands.'
 },
 
@@ -2124,19 +2124,19 @@ const CR_GUIDE = {
   intro: [
     'Irazú is the highest volcano in Costa Rica at 3,432 metres, and you can drive to the top. The summit area is bare grey-and-ochre ash and rock, almost without vegetation, and NASA used it in the 1960s as a terrain analogue for lunar landing practice.',
     'Its eruption from 1963 to 1965 is still remembered. It began on the day President Kennedy arrived in Costa Rica and dumped ash on the Central Valley for two years, ruining farmland and roofs across the region.',
-    'On a genuinely clear morning — rare, and usually early — you can see both the Pacific and the Caribbean from the summit.'
+    'On a genuinely clear morning (rare, and usually early) you can see both the Pacific and the Caribbean from the summit.'
   ],
   see: [
     { n: 'The Diego de la Haya crater',
       d: 'The main viewpoint looks down on a crater holding a lake whose colour shifts between green, yellow and rust depending on mineral content and rainfall. Sometimes it dries out entirely.' },
     { n: 'The lunar landscape',
-      d: 'The ash plain around the craters is genuinely strange — no vegetation, grey underfoot, and on a cloudy day disorienting.' },
+      d: 'The ash plain around the craters is genuinely strange: no vegetation, grey underfoot, and on a cloudy day disorienting.' },
     { n: 'Both oceans, if you are lucky',
       d: 'Requires an exceptionally clear morning. Get there for opening and accept that the odds are against you.' },
     { n: 'Combining with Cartago and Orosi',
       d: 'The standard day: Irazú in the morning while it is clear, the basilica in Cartago, then the Orosi valley in the afternoon.' }
   ],
-  when: 'Dry season, and as early as possible. By ten the cloud is usually up. It is cold at the summit — often near five degrees with wind.',
+  when: 'Dry season, and as early as possible. By ten the cloud is usually up. It is cold at the summit: often near five degrees with wind.',
   stay: 'Half a day.',
   move: 'An hour and a half from San José via Cartago, paved all the way to the summit car park. Tickets online in advance.',
   eat: 'A café near the car park. Cartago has better.'
@@ -2150,7 +2150,7 @@ const CR_GUIDE = {
   ],
   see: [
     { n: 'The craters, when accessible',
-      d: 'Three craters, with the central one the active vent. Access depends entirely on current activity — check with SINAC rather than turning up.' },
+      d: 'Three craters, with the central one the active vent. Access depends entirely on current activity: check with SINAC rather than turning up.' },
     { n: 'The view across to Irazú',
       d: 'The two volcanoes face each other across a saddle, and the perspective from Turrialba is the better of the two.' },
     { n: 'The forest on the lower flanks',
@@ -2168,7 +2168,7 @@ const CR_GUIDE = {
   intro: [
     'Braulio Carrillo is fifty thousand hectares of extremely steep rainforest half an hour from the capital, and most Costa Ricans experience it as the stretch of highway between San José and the Caribbean where the mountains close in and the cloud comes down.',
     'The park was created in 1978 precisely because that highway was being built: the road would have opened the whole area to settlement, so the land either side was protected first. It is one of the better-timed conservation decisions in the country’s history.',
-    'The terrain is near-vertical and the altitude range enormous — from around three thousand metres on Barva down to five hundred on the Caribbean side — which gives it an exceptional species list.'
+    'The terrain is near-vertical and the altitude range enormous, from around three thousand metres on Barva down to five hundred on the Caribbean side, which gives it an exceptional species list.'
   ],
   see: [
     { n: 'The Quebrada González sector',
@@ -2178,7 +2178,7 @@ const CR_GUIDE = {
     { n: 'The aerial tram', t: 'adjacent to the park',
       d: 'A private operation on the park boundary, taking visitors through the canopy in gondolas. Expensive and genuinely good for seeing epiphytes and canopy birds.' },
     { n: 'The highway itself',
-      d: 'Worth noting rather than recommending — it is beautiful, frequently fog-bound and has a bad accident record. Drive it in daylight.' }
+      d: 'Worth noting rather than recommending: it is beautiful, frequently fog-bound and has a bad accident record. Drive it in daylight.' }
   ],
   when: 'It rains here a great deal in all months. Mornings are clearer. The park is at its least wet from February to April.',
   stay: 'Half a day at either sector.',
@@ -2188,7 +2188,7 @@ const CR_GUIDE = {
 
 'CVL-tapanti': {
   intro: [
-    'Tapantí is one of the wettest places in Costa Rica — parts of it receive something close to seven metres of rain a year — and the whole park is essentially a water factory, feeding the Orosi river and the reservoir that supplies a large part of the Central Valley’s power and drinking water.',
+    'Tapantí is one of the wettest places in Costa Rica, parts of it receive something close to seven metres of rain a year, and the whole park is essentially a water factory, feeding the Orosi river and the reservoir that supplies a large part of the Central Valley’s power and drinking water.',
     'The practical consequences are loud rivers, waterfalls visible from the road, and extremely good birding. The park now extends south to include the Macizo de la Muerte, which takes it up into high páramo.'
   ],
   see: [
@@ -2210,7 +2210,7 @@ const CR_GUIDE = {
 'CVL-orosi': {
   intro: [
     'The Orosi valley is a green bowl south of Cartago, terraced with coffee, ringed by cloud forest and with a reservoir at the bottom of it. It is one of the prettiest landscapes in the Central Valley and almost entirely overlooked by visitors heading for the coasts.',
-    'The village of Orosi holds the oldest church still in use in Costa Rica — built by Franciscans in 1743, low and thick-walled, and it has survived every earthquake that flattened Cartago down the road. The adjoining museum of religious art is small and good.'
+    'The village of Orosi holds the oldest church still in use in Costa Rica: built by Franciscans in 1743, low and thick-walled, and it has survived every earthquake that flattened Cartago down the road. The adjoining museum of religious art is small and good.'
   ],
   see: [
     { n: 'The church of San José de Orosi',
@@ -2232,8 +2232,8 @@ const CR_GUIDE = {
 
 'CVL-cartago': {
   intro: [
-    'Cartago was the capital of Costa Rica from 1563 until 1823, and it has been flattened by earthquakes repeatedly — most comprehensively in 1910, which is why so little colonial fabric survives. The ruins of the parish church in the centre, left unfinished after that earthquake, are now a garden.',
-    'What the city has instead is the Basílica de Nuestra Señora de los Ángeles, and the story attached to it. In 1635 a girl is said to have found a small black stone statue of the Virgin on a rock here; it kept returning to the spot after being moved, and a church was built over it. La Negrita is the patron saint of Costa Rica, and on 2 August every year somewhere between one and two million people — a substantial fraction of the entire country — walk to Cartago from San José and beyond.'
+    'Cartago was the capital of Costa Rica from 1563 until 1823, and it has been flattened by earthquakes repeatedly: most comprehensively in 1910, which is why so little colonial fabric survives. The ruins of the parish church in the centre, left unfinished after that earthquake, are now a garden.',
+    'What the city has instead is the Basílica de Nuestra Señora de los Ángeles, and the story attached to it. In 1635 a girl is said to have found a small black stone statue of the Virgin on a rock here; it kept returning to the spot after being moved, and a church was built over it. La Negrita is the patron saint of Costa Rica, and on 2 August every year somewhere between one and two million people, a substantial fraction of the entire country, walk to Cartago from San José and beyond.'
   ],
   see: [
     { n: 'The Basílica',
@@ -2241,7 +2241,7 @@ const CR_GUIDE = {
     { n: 'Las Ruinas',
       d: 'The roofless walls of the Santiago Apóstol parish church in the central park, abandoned after 1910 and now a garden. The city’s main public space.' },
     { n: 'The Romería', t: '2 August',
-      d: 'The national pilgrimage. If you are in the country, the walk from San José — about twenty-two kilometres, done overnight by enormous crowds — is an extraordinary thing to witness or join.' },
+      d: 'The national pilgrimage. If you are in the country, the walk from San José (about twenty-two kilometres, done overnight by enormous crowds) is an extraordinary thing to witness or join.' },
     { n: 'The Lankester Botanical Garden',
       d: 'Just outside the city, with one of the best orchid collections in the Americas. Peak flowering is February to April.' }
   ],
@@ -2263,7 +2263,7 @@ const CR_GUIDE = {
     { n: 'The calzada',
       d: 'A broad paved causeway running into the heart of the site, the main approach route of the original settlement.' },
     { n: 'The mounds and the viewpoint',
-      d: 'Circular stone foundations of houses, with a lookout that gives the layout from above — essential for making sense of it.' },
+      d: 'Circular stone foundations of houses, with a lookout that gives the layout from above: essential for making sense of it.' },
     { n: 'The petroglyphs',
       d: 'Carved boulders along the trail, including the jaguar-and-lizard monolith.' }
   ],
@@ -2275,7 +2275,7 @@ const CR_GUIDE = {
 
 'CVL-sarchi': {
   intro: [
-    'Sarchí is where the painted oxcart comes from. The carretas were working vehicles for moving coffee down to the Pacific, and in the nineteenth century the practice of decorating them with elaborate geometric patterns began — initially as a mark of regional and family identity, then as a straightforward competition in craftsmanship.',
+    'Sarchí is where the painted oxcart comes from. The carretas were working vehicles for moving coffee down to the Pacific, and in the nineteenth century the practice of decorating them with elaborate geometric patterns began: initially as a mark of regional and family identity, then as a straightforward competition in craftsmanship.',
     'The tradition is on the UNESCO list of intangible cultural heritage, and the workshops in Sarchí still make them, along with furniture and the rocking chairs the town is also known for.',
     'The town itself holds the largest oxcart in the world, in the central square, which is exactly the sort of claim small towns make and in this case is verified.'
   ],
@@ -2342,7 +2342,7 @@ const CR_GUIDE = {
 'CVL-heredia': {
   intro: [
     'Heredia is called the city of flowers, is the home of the National University, and sits on the slopes of Barva with coffee farms running up behind it. It is the most studenty of the valley cities and has a correspondingly lively cheap eating and drinking scene.',
-    'The colonial fort in the main square — El Fortín — is the city’s symbol, a squat round tower that is architecturally peculiar: its gun slits are wider on the outside than the inside, which would have made it useless for defence.'
+    'The colonial fort in the main square, El Fortín, is the city’s symbol, a squat round tower that is architecturally peculiar: its gun slits are wider on the outside than the inside, which would have made it useless for defence.'
   ],
   see: [
     { n: 'El Fortín and the central park',
@@ -2367,7 +2367,7 @@ const CR_GUIDE = {
   ],
   see: [
     { n: 'Laguna Barva',
-      d: 'The crater lake at the end of the trail — small, dark green and ringed by forest. Still and usually silent.' },
+      d: 'The crater lake at the end of the trail: small, dark green and ringed by forest. Still and usually silent.' },
     { n: 'The cloud forest walk',
       d: 'Oak forest heavy with moss, bromeliads and ferns. Cold, wet underfoot, and one of the best short cloud-forest walks near the capital.' },
     { n: 'Birding',
@@ -2375,7 +2375,7 @@ const CR_GUIDE = {
     { n: 'Laguna Copey',
       d: 'A second, smaller crater lake further on, for anyone wanting a longer walk.' }
   ],
-  when: 'Dry season for the road and the views. It is cold — bring layers and waterproofs in any month.',
+  when: 'Dry season for the road and the views. It is cold, bring layers and waterproofs in any month.',
   stay: 'Half a day.',
   move: 'A rough road climbs from Heredia via San José de la Montaña and Sacramento. High clearance is strongly advised and four-wheel drive in the wet. The ranger station is not always staffed; check opening days.',
   eat: 'Nothing. Bring food; there are places to sit by the lake.'
@@ -2383,7 +2383,7 @@ const CR_GUIDE = {
 
 'CVL-turrialba': {
   intro: [
-    'Turrialba is a hot, low town east of Cartago that lost its reason for existing twice — first when the railway to the Caribbean closed, then when the main highway bypassed it. It has reinvented itself around two things that have nothing to do with each other.',
+    'Turrialba is a hot, low town east of Cartago that lost its reason for existing twice: first when the railway to the Caribbean closed, then when the main highway bypassed it. It has reinvented itself around two things that have nothing to do with each other.',
     'The first is whitewater. The Pacuare and the Reventazón both run through the valley below, and Turrialba is where the rafting industry is based. The second is CATIE, the tropical agricultural research centre, whose collections of coffee, cacao and tropical crops are among the most important in the world and quietly underpin a great deal of agriculture across the tropics.'
   ],
   see: [
@@ -2405,7 +2405,7 @@ const CR_GUIDE = {
 'CVL-pacuare-river': {
   intro: [
     'The Pacuare drops off the Talamanca range and runs down through a gorge to the Caribbean lowlands, and for about thirty kilometres there is no road, no settlement and no way out except downstream. That is what makes it one of the most highly rated whitewater runs in the world.',
-    'It is class III–IV on the standard section — demanding enough to be exciting, accessible enough for a fit first-timer with a good guide. The rapids have names that everyone on the river uses: Upper and Lower Huacas, Cimarrones, Dos Montañas.',
+    'It is class III–IV on the standard section, demanding enough to be exciting, accessible enough for a fit first-timer with a good guide. The rapids have names that everyone on the river uses: Upper and Lower Huacas, Cimarrones, Dos Montañas.',
     'The river was twice proposed for a hydroelectric dam that would have flooded the gorge, and twice the proposal was defeated, partly through a local referendum. The rafting industry was central to both campaigns.'
   ],
   see: [
@@ -2427,7 +2427,7 @@ const CR_GUIDE = {
 'CVL-la-paz-waterfall': {
   intro: [
     'La Paz Waterfall Gardens is a private operation on the Poás slopes combining five waterfalls on the La Paz river with a large animal rescue centre. It is thoroughly manicured, expensive by Costa Rican standards, and on any purist reading it is not wild at all.',
-    'It is also, for a great many visitors, the best close look at Costa Rican wildlife they will get. The animals are rescues that cannot be released — jaguars, pumas, ocelots, toucans, sloths and a very large hummingbird garden — and the waterfall walkway down the ravine is genuinely spectacular.',
+    'It is also, for a great many visitors, the best close look at Costa Rican wildlife they will get. The animals are rescues that cannot be released (jaguars, pumas, ocelots, toucans, sloths and a very large hummingbird garden) and the waterfall walkway down the ravine is genuinely spectacular.',
     'The site was badly damaged by the 2009 Cinchona earthquake, which killed staff and visitors, and was rebuilt.'
   ],
   see: [
@@ -2440,7 +2440,7 @@ const CR_GUIDE = {
     { n: 'The butterfly observatory and serpentarium',
       d: 'Among the largest in the country, and the snake collection is a useful education before walking in forest elsewhere.' }
   ],
-  when: 'Year round. Go early — tour buses arrive mid-morning. It is cool and often raining at this altitude.',
+  when: 'Year round. Go early: tour buses arrive mid-morning. It is cool and often raining at this altitude.',
   stay: 'Half a day. Easily combined with Poás in the same morning.',
   move: 'About ninety minutes from San José on the road over the Poás shoulder towards Sarapiquí.',
   eat: 'A large buffet restaurant on site, included in some tickets.'
@@ -2448,12 +2448,12 @@ const CR_GUIDE = {
 
 'CVL-zarcero': {
   intro: [
-    'Zarcero is a cold hill town at about seventeen hundred metres whose central park is filled with cypress topiary — arches over the path, elephants, a bullfight, a helicopter, abstract shapes — clipped by one man, Evangelisto Blanco, since 1964.',
+    'Zarcero is a cold hill town at about seventeen hundred metres whose central park is filled with cypress topiary (arches over the path, elephants, a bullfight, a helicopter, abstract shapes) clipped by one man, Evangelisto Blanco, since 1964.',
     'Behind the topiary is a pink-and-blue church with a painted wooden interior. The combination is odd, charming and completely unlike anywhere else in the country.'
   ],
   see: [
     { n: 'The topiary garden',
-      d: 'Free, in the central square, and best in the morning light. Walk under the arches — that is what they are for.' },
+      d: 'Free, in the central square, and best in the morning light. Walk under the arches: that is what they are for.' },
     { n: 'The church of San Rafael',
       d: 'Pastel outside, elaborately painted wood inside.' },
     { n: 'Local cheese and dairy',

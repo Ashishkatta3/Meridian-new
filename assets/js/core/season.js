@@ -338,6 +338,118 @@ const SEASON = {
     ]
   },
 
+  TR: {
+    peak:     { m: [4, 5, 9, 10], line: 'The two windows worth building a trip around. The coast is warm without being hot, the plateau is green and full of wildflowers in spring and clear in autumn, and the ancient sites are walkable at midday.' },
+    shoulder: { m: [6, 11], line: 'June is already hot on the coast and still pleasant inland; November is wet and quiet with empty ruins and good prices.' },
+    low:      { m: [7, 8, 12, 1, 2, 3], line: 'High summer, when the southeast is unusable in the afternoon and the coast is at its most expensive, and deep winter, when the eastern passes close and many coastal hotels shut.' },
+    weather: [
+      { m: [6, 7, 8, 9], name: 'Southeastern heat', line: 'Şanlıurfa, Diyarbakır and the Euphrates towns pass 40C through July and August and 45C happens. The day runs early and late and the afternoon is lost, which is also how everyone who lives there does it.',
+        where: ['SNL', 'VAN'] },
+      { m: [11, 12, 1, 2, 3, 4], name: 'Snow on the plateau', line: 'The eastern plateau sits near two thousand metres and holds lying snow from November into May. The Nemrut crater rim, the upper Kaçkar valleys and several of the Georgian churches are simply unreachable for months.',
+        where: ['VAN', 'KAC', 'CAP', 'ANK', 'KON', 'TRZ'] },
+      { m: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], name: 'The Black Sea rains', line: 'Rize and the eastern Black Sea coast get rain in every month of the year, more than two metres of it annually, which is why the hills behind are the greenest part of the country and why tea grows there.',
+        where: ['TRZ', 'BLK', 'KAC'] },
+      { m: [7, 8], name: 'The meltem', line: 'The summer northerly down the Aegean, which blows most afternoons from July and is the reason the sailing season is when it is and the reason the beaches there are cooler than the Mediterranean ones.',
+        where: ['IZM', 'BOD'] },
+      { m: [3, 4, 5, 10, 11], name: 'Saharan dust', line: 'Dust off North Africa reaches the southern coasts several times a year in spring and autumn, turning the sky milky and taking the edge off the heat.',
+        where: ['ANT', 'ALY', 'SNL'] }
+    ],
+    events: [
+      { from: [6, 25], to: [7, 10], name: 'Kırkpınar',
+        line: 'The oil wrestling at Edirne, held since the fourteenth century, over three days at the end of June or the start of July. Beds in the town go months ahead.',
+        where: ['THR'] },
+      { from: [12, 7], to: [12, 17], name: 'The Mevlâna festival',
+        line: 'Ten days to the 17th of December, the anniversary of Rumi’s death, when Konya fills and the sema is performed nightly.',
+        where: ['KON'] },
+      { from: [6, 15], to: [9, 15], name: 'Aspendos opera',
+        line: 'Opera and ballet in the Roman theatre through the summer, which is the best use anybody has found for a two-thousand-year-old stage.',
+        where: ['ANT'] },
+      { from: [4, 1], to: [10, 31], name: 'The balloon season',
+        line: 'Cappadocia flies all year but the reliable months are April to June and September to October. Flights go at first light and are grounded for wind, which cancels roughly one morning in five, so a single morning is not a plan.',
+        where: ['CAP'] },
+      { from: [3, 1], to: [4, 10], name: 'Ramadan',
+        line: 'The dates move about eleven days earlier each year. Mosques are fuller, the evening meal empties the streets at sunset and fills them an hour later, and many restaurants outside the tourist districts do not open during the day.' }
+    ]
+  },
+
+  ID: {
+    peak:     { m: [7, 8], line: 'The height of the dry season across Java, Bali and Nusa Tenggara, and the European and Australian holidays at once. The weather is the best of the year and so are the prices, in the wrong direction.' },
+    shoulder: { m: [4, 5, 6, 9, 10], line: 'The best value in the country. The rain has stopped, the landscape is still green from it, and the July crowds have either not arrived or have gone. Raja Ampat is at its best from October.' },
+    low:      { m: [11, 12, 1, 2, 3], line: 'The wet season across most of the archipelago. Cheap, green and quiet, with afternoon rain most days, cancelled small boats and volcano summits in cloud. Christmas and new year are the expensive exception.' },
+    weather: [
+      { m: [11, 12, 1, 2, 3], name: 'The northwest monsoon', line: 'The main wet season for Java, Bali, Nusa Tenggara and the southern islands. Expect a clear morning, cloud building through midday and a heavy hour or two in the afternoon rather than all-day rain.',
+        where: ['JKT', 'BAN', 'WJV', 'CJV', 'YOG', 'EJV', 'BLI', 'LBK', 'FLO', 'NTT'] },
+      { m: [9, 10, 11, 12, 1, 2, 3, 4], name: 'Sumatra’s longer wet season', line: 'The national rule does not hold here. Aceh and North Sumatra are wet from September, and the west coast of Sumatra and Kalimantan get rain across far more of the year than Java does.',
+        where: ['ACE', 'NSU', 'WSU', 'RIA', 'KAL'] },
+      { m: [5, 6, 7, 8], name: 'The reverse monsoon in Maluku', line: 'The single most misunderstood thing about travelling in Indonesia: while Java and Bali are dry, Maluku is in its wet season. Banda and Ambon are at their best from September to April.',
+        where: ['MAL'] },
+      { m: [7, 8, 9, 10], name: 'The haze', line: 'Peat and plantation fires in Sumatra and Kalimantan from July into October. In a dry year the smoke closes airports in Pekanbaru, Pontianak and Palembang and pushes the air quality into the hundreds.',
+        where: ['RIA', 'SSU', 'KAL', 'LPG', 'NSU'] },
+      { m: [7, 8, 9], name: 'Wind in Raja Ampat', line: 'Swell and wind come up in Papua from July to September and most liveaboards move elsewhere. The season there runs October to April, which is the opposite of Komodo’s.',
+        where: ['PAP'] },
+      { m: [6, 7, 8], name: 'Cold on the high cones', line: 'Nobody packs a fleece for the tropics. The Bromo viewpoint at two thousand four hundred metres is around five degrees before dawn, Ijen is colder, and the Rinjani crater rim in the small hours is close to freezing with wind on it.',
+        where: ['EJV', 'CJV', 'LBK'] }
+    ],
+    events: [
+      { from: [3, 1], to: [3, 31], name: 'Nyepi',
+        line: 'The Balinese new year, one day in March, and not like any other public holiday anywhere: nobody goes outside, Denpasar airport closes for twenty-four hours, lights stay off and hotel guests stay on the property. Check your dates against it before booking a flight.',
+        where: ['BLI'] },
+      { from: [5, 1], to: [5, 31], name: 'Waisak at Borobudur',
+        line: 'The Buddha’s birthday, on the May full moon, with monks walking from Mendut to Borobudur and lanterns released at night. Ticketed, and it sells out.',
+        where: ['YOG'] },
+      { from: [3, 10], to: [4, 20], name: 'Ramadan and Eid',
+        line: 'Indonesia has the largest Muslim population of any country. Many restaurants outside the tourist areas close until sunset, and the Eid holiday at the end is the biggest movement of people in the country, with no seat on any train, bus or ferry.' },
+      { from: [2, 1], to: [3, 15], name: 'Pasola',
+        line: 'The Sumba spear-throwing festival on horseback, held in February and March when the nyale sea worms arrive, and timed by priests rather than by a calendar.',
+        where: ['NTT'] },
+      { from: [7, 1], to: [8, 31], name: 'Toraja funeral season',
+        line: 'The season for the big ceremonies, which run for days and involve the slaughter of buffalo. They are open to visitors who come with a local contact and a gift rather than a camera.',
+        where: ['SSW'] },
+      { from: [5, 1], to: [9, 30], name: 'The surf season',
+        line: 'The southwest swell runs from May to September, which is when the west coast of Bali, the Mentawais and south Lombok all work.',
+        where: ['BLI', 'LBK', 'WSU'] }
+    ]
+  },
+
+  CN: {
+    peak:     { m: [4, 5, 9, 10], line: 'Spring and autumn, and autumn is the better of the two: dry, clear, comfortable, with the colour coming down through October. The first week of October is the exception and is the worst week of the year to travel.' },
+    shoulder: { m: [3, 6, 11], line: 'Either side of the good weeks. March is cold and clear in the north, June is hot and wet in the south, November is crisp and quiet almost everywhere.' },
+    low:      { m: [7, 8, 12, 1, 2], line: 'High summer, which is hot, wet and in typhoon season on the coast, and deep winter, when the north is below freezing and the Yangtze cities are damp and cold indoors. Spring Festival sits in the middle of it.' },
+    weather: [
+      { m: [11, 12, 1, 2, 3], name: 'The heating line', line: 'North of the Qinling mountains and the Huai river, buildings have municipal central heating, switched on about the middle of November and off in the middle of March. South of it they do not, which is why Shanghai and Chengdu in January can feel colder indoors than Beijing.' },
+      { m: [12, 1, 2], name: 'Northern winter air', line: 'Still air under a cold high over the north China plain builds particulates for days at a stretch, clearing the day after a front comes through. Far better than a decade ago and still worth checking before committing a day to a view.',
+        where: ['BJS', 'TJN', 'HEB', 'SXI', 'HEN', 'SDG', 'SHX'] },
+      { m: [3, 4, 5], name: 'Gobi sand', line: 'Sand off the Mongolian steppe reaches Beijing and the north most springs, and in a bad year turns the sky orange for a day or two. Coarse dust rather than smog, and it clears as soon as the wind changes.',
+        where: ['BJS', 'TJN', 'HEB', 'NMG', 'NXA', 'GSU'] },
+      { m: [6, 7, 8, 9, 10], name: 'Typhoons', line: 'The southeast coast takes storms from June into October, with the peak from late July to the middle of September. A signal eight in Hong Kong or a red alert on the mainland closes the ferries and most of the flights for a day.',
+        where: ['HAI', 'GDG', 'FUJ', 'ZHJ', 'HKG', 'MAC', 'GXI', 'SHA'] },
+      { m: [6, 7, 8], name: 'The Yangtze summer', line: 'Nanjing, Wuhan and Chongqing at thirty-six degrees with the humidity to match are the hardest work in the country. The gardens of Suzhou and the mountain sites are both better in any other season.',
+        where: ['JSU', 'ANH', 'HUB', 'HUN', 'CQG', 'SHA', 'ZHJ', 'JXI'] },
+      { m: [5, 6, 7, 8, 9], name: 'The plateau window', line: 'The only easy season above three thousand metres: warm days, cold nights, every pass open and the grassland at its greenest. Also the one time rain closes the dirt roads in western Sichuan and Qinghai.',
+        where: ['XZG', 'QHI', 'SCH', 'GSU', 'YUN'] },
+      { m: [6, 7, 8], name: 'Desert heat', line: 'Turpan sits a hundred and fifty metres below sea level and is the hottest place in China, past forty-five degrees in July. The Silk Road sites work far better in May or September.',
+        where: ['XJG', 'GSU', 'NXA'] }
+    ],
+    events: [
+      { from: [10, 1], to: [10, 7], name: 'Golden Week',
+        line: 'The first seven days of October, and the single worst time to be at any famous site in China. Trains are full, prices roughly double and the queue at the Forbidden City is measured in hours. The weather, annoyingly, is the best of the year.' },
+      { from: [1, 21], to: [2, 28], name: 'Spring Festival',
+        line: 'The lunar new year. The date moves between late January and the middle of February and the travel rush around it runs about forty days, with hundreds of millions of journeys in it. Museums and restaurants shut for several days, the cities empty and the countryside fills.' },
+      { from: [5, 1], to: [5, 5], name: 'The May holiday',
+        line: 'Five days at the start of May, busy in the same way as October though for less time. Worth planning around rather than cancelling a trip for.' },
+      { from: [1, 5], to: [2, 28], name: 'The Harbin ice festival',
+        line: 'Full-size buildings carved from blocks cut out of the Songhua and lit from inside, open from the start of January to the end of February. Minus twenty-five is an ordinary evening for it.',
+        where: ['HLJ'] },
+      { from: [3, 20], to: [4, 20], name: 'Blossom',
+        line: 'A fortnight at most in any one place. The plum comes first, then the peach and the cherry, moving north through late March and April.' },
+      { from: [10, 10], to: [11, 15], name: 'Autumn colour',
+        line: 'Through October from the north and the high ground down, into the first half of November in the Yangtze valley. Jiuzhaigou, Bipenggou and the Beijing hills are the three everyone goes for.' },
+      { from: [1, 1], to: [12, 31], name: 'Tibet permits',
+        line: 'Any foreign visitor to Tibet needs a Tibet Travel Permit, arranged in advance through an agency with a fixed itinerary and a guide. Allow two to three weeks, and more paperwork again for Everest and Kailash. Permits are usually suspended around early March.',
+        where: ['XZG'] }
+    ]
+  },
+
   IN: {
     peak:     { m: [11, 12, 1, 2], line: 'The cool, dry months and the right time for almost the whole country. Christmas and New Year in Rajasthan, Goa and Kerala are booked out and priced accordingly.' },
     shoulder: { m: [3, 10], line: 'Warming up or drying out, with the sights far quieter than in the peak.' },

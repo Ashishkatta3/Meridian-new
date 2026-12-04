@@ -47,7 +47,7 @@ const IT_GUIDE = {
     { n: 'Testaccio market', t: 'mornings, closed Sunday',
       d: 'A modern market hall in the old slaughterhouse district, which is where Roman cooking was invented out of the parts nobody else wanted. This is where to eat lunch rather than in the centre, and where the city’s best sandwich counters are.' }
   ],
-  when: 'April to early June and late September to early November. July and August are genuinely punishing — over 35°C with no shade in the archaeological sites — and much of the city closes in mid-August. Winter is underrated: cold but bright, and the queues disappear.',
+  when: 'April to early June and late September to early November. July and August are genuinely punishing, over 35°C with no shade in the archaeological sites, and much of the city closes in mid-August. Winter is underrated: cold but bright, and the queues disappear.',
   stay: 'Four full days to see the headline sites without rushing, five or six to also have time where you are not queueing for anything. Three is possible but you will spend all of it in lines. Rome is also a city people return to rather than complete.',
   move: 'Walk. The historic centre is about three kilometres across and the Metro has only three lines, because they hit archaeology every time they dig. Buses are useful for the Vatican and Trastevere; taxis must be taken from a rank or booked, not hailed.',
   eat: 'Four pasta dishes define the city and all of them are cheap: cacio e pepe, carbonara, amatriciana and gricia. Add carciofi alla giudia (flattened deep-fried artichokes, Jewish Ghetto, roughly October to April) and supplì from any fry shop. Pizza in Rome is thin and crisp, not Neapolitan.'
@@ -72,7 +72,7 @@ const IT_GUIDE = {
     { n: 'The Scavi, under the basilica', t: 'separate booking, months ahead',
       d: 'A guided excavation through a Roman necropolis directly beneath the altar, ending at what is held to be the tomb of Peter. Small groups, no children under fifteen, and booked by email through the Excavations Office a long way in advance.' }
   ],
-  when: 'The Museums are closed most Sundays except the last of the month, when entry is free and the queue is enormous. Wednesday mornings bring the Papal Audience, which fills the square and empties the Museums — useful if you want one, bad if you want the other.',
+  when: 'The Museums are closed most Sundays except the last of the month, when entry is free and the queue is enormous. Wednesday mornings bring the Papal Audience, which fills the square and empties the Museums: useful if you want one, bad if you want the other.',
   stay: 'Half a day for the basilica and square. A full morning, minimum, for the Museums. Four hours of walking on hard floors is a realistic estimate for the Museums alone.',
   move: 'Metro line A to Ottaviano for the Museums, or Cipro. The basilica entrance and the Museums entrance are a fifteen-minute walk apart around the outside of the walls, which surprises people who assumed they were next to each other.',
   eat: 'Not in the immediate streets around the Vatican, which are the worst-value restaurants in Rome by a wide margin. Walk ten minutes north into Prati, a proper residential neighbourhood with proper prices.'
@@ -93,7 +93,7 @@ const IT_GUIDE = {
     { n: 'The Accademia, for the David', t: '45 minutes is enough',
       d: 'He is five metres tall, carved from a block two previous sculptors had abandoned, and the hands and head are deliberately oversized because he was meant to stand on the cathedral roofline. The unfinished Prisoners in the corridor leading up to him are arguably more interesting, figures half-emerged from the marble.' },
     { n: 'The Bargello', t: 'quiet, excellent',
-      d: 'Sculpture rather than painting, in a former prison, and almost empty compared to the Accademia. Donatello’s bronze David is here — the first free-standing nude since antiquity — along with the two competition panels by Brunelleschi and Ghiberti that arguably started the whole Renaissance.' },
+      d: 'Sculpture rather than painting, in a former prison, and almost empty compared to the Accademia. Donatello’s bronze David is here, the first free-standing nude since antiquity, along with the two competition panels by Brunelleschi and Ghiberti that arguably started the whole Renaissance.' },
     { n: 'The Brancacci Chapel', t: 'booking, Oltrarno',
       d: 'Masaccio’s frescoes from the 1420s, where the Expulsion from Eden gives Adam and Eve real weight and real grief for the first time in European painting. Every Florentine painter of the next century came here to copy them.' },
     { n: 'San Miniato al Monte at vespers', t: 'late afternoon',
@@ -101,7 +101,7 @@ const IT_GUIDE = {
     { n: 'The Oltrarno workshops', t: 'morning, weekdays',
       d: 'Over the river around Santo Spirito and Via Maggio: gilders, leather workers, marblers and restorers with their doors open. This is the surviving working half of the craft tradition the Renaissance was built on.' },
     { n: 'The Mercato Centrale', t: 'mornings',
-      d: 'Ground floor is a proper food market; upstairs is a food hall. Come for lampredotto from a cart outside — tripe in broth on a bread roll, the Florentine street food, and better than it sounds.' }
+      d: 'Ground floor is a proper food market; upstairs is a food hall. Come for lampredotto from a cart outside: tripe in broth on a bread roll, the Florentine street food, and better than it sounds.' }
   ],
   when: 'April, May, late September and October. Florence sits in a river basin ringed by hills, which makes July and August hot and still in a way the coast is not. Winter is cold and damp but the galleries are empty.',
   stay: 'Three full days for the major museums and the Duomo complex without exhaustion. Two if you are selective. Florence also works well as a base for Siena, Lucca and the Chianti by train or car.',
@@ -130,13 +130,13 @@ const IT_GUIDE = {
     { n: 'Burano and Torcello', t: 'half a day by boat',
       d: 'Burano for the painted houses and lace; Torcello, two minutes further, for an almost-empty island with a 7th-century cathedral holding a terrifying Byzantine Last Judgement mosaic. Torcello was the lagoon’s first settlement and now has about ten residents.' },
     { n: 'Cicchetti and an ombra', t: 'late morning or early evening',
-      d: 'Venetian bar snacks — baccalà mantecato on bread, fried sardines, half a boiled egg with an anchovy — taken standing with a small glass of wine. Do it around the Rialto market or in Cannaregio, moving between two or three bars. This is how Venetians actually eat.' },
+      d: 'Venetian bar snacks (baccalà mantecato on bread, fried sardines, half a boiled egg with an anchovy) taken standing with a small glass of wine. Do it around the Rialto market or in Cannaregio, moving between two or three bars. This is how Venetians actually eat.' },
     { n: 'The Peggy Guggenheim Collection',
       d: 'An unfinished palazzo on the Grand Canal holding Pollock, Ernst, Picasso and Magritte, which is a useful corrective after four days of the 16th century. The sculpture garden is a good place to sit down.' }
   ],
-  when: 'Late September to November and March to May. Summer is hot, crowded and the canals smell at low tide. Winter brings acqua alta — the raised walkways go out and it is genuinely atmospheric — and Carnival in February, which is the single busiest week of the year.',
+  when: 'Late September to November and March to May. Summer is hot, crowded and the canals smell at low tide. Winter brings acqua alta, the raised walkways go out and it is genuinely atmospheric, and Carnival in February, which is the single busiest week of the year.',
   stay: 'Three nights. Crucially, stay on the islands rather than in Mestre on the mainland; the whole point is the city after the day visitors leave, and you cannot get that from a hotel by the motorway.',
-  move: 'Walk and take the vaporetto. Buy a multi-day travel card if you are staying more than two nights. Gondolas are a fixed-rate tourist ride, not transport — fine if you want it, but the traghetto ferry across the Grand Canal costs two euros and uses the same boats.',
+  move: 'Walk and take the vaporetto. Buy a multi-day travel card if you are staying more than two nights. Gondolas are a fixed-rate tourist ride, not transport: fine if you want it, but the traghetto ferry across the Grand Canal costs two euros and uses the same boats.',
   eat: 'Seafood, and more risotto than pasta. Sarde in saor (sardines with onions, pine nuts and raisins), risotto al nero di seppia, moeche (soft-shell crabs, spring and autumn only). Avoid restaurants with photographs on the menu within sight of San Marco.'
 },
 
@@ -144,8 +144,8 @@ const IT_GUIDE = {
 'CAM-naples': {
   intro: [
     'Naples is the most intense city in Italy and the one visitors are most often warned about, usually by people who have not been. What it actually is: a dense, loud, deeply social city of a million people with 2,800 years of continuous history, the best food in the country, and an unusual willingness to conduct private life in public.',
-    'It was a Greek colony, then a Roman resort, then for six hundred years the capital of its own kingdom — bigger than Rome, bigger than Madrid, one of the largest cities in Europe. That history is why the archaeological museum holds the best Roman collection anywhere, why there is a royal palace and an opera house older than La Scala, and why the historic centre is a UNESCO site.',
-    'The centro storico follows the original Greek street grid, three long straight decumani crossed by narrow alleys, and it is noisy, vertical, draped in laundry and shrines, and completely alive. Normal city sense applies — watch your bag, do not wave a phone about on a scooter-heavy street — and beyond that the warnings are overstated.'
+    'It was a Greek colony, then a Roman resort, then for six hundred years the capital of its own kingdom: bigger than Rome, bigger than Madrid, one of the largest cities in Europe. That history is why the archaeological museum holds the best Roman collection anywhere, why there is a royal palace and an opera house older than La Scala, and why the historic centre is a UNESCO site.',
+    'The centro storico follows the original Greek street grid, three long straight decumani crossed by narrow alleys, and it is noisy, vertical, draped in laundry and shrines, and completely alive. Normal city sense applies (watch your bag, do not wave a phone about on a scooter-heavy street) and beyond that the warnings are overstated.'
   ],
   see: [
     { n: 'The National Archaeological Museum', t: 'half a day',
@@ -171,9 +171,9 @@ const IT_GUIDE = {
 
 'CAM-pompeii': {
   intro: [
-    'On 24 August 79 AD — or possibly in October, the sources disagree — Vesuvius put a column of ash and pumice twenty kilometres into the sky and then collapsed it. Pompeii, six kilometres downwind, was buried under four to six metres of pumice and ash over about eighteen hours. Roughly 1,100 bodies have been found, but much of the population got out.',
+    'On 24 August 79 AD (or possibly in October, the sources disagree) Vesuvius put a column of ash and pumice twenty kilometres into the sky and then collapsed it. Pompeii, six kilometres downwind, was buried under four to six metres of pumice and ash over about eighteen hours. Roughly 1,100 bodies have been found, but much of the population got out.',
     'What makes it extraordinary is not the destruction but the ordinariness it preserved. This was a prosperous provincial town of perhaps 11,000 people, and you are walking its actual streets: the ruts worn by cart wheels, the stepping stones across the road, the bars with the holes where the jars of hot food sat, the election slogans painted on the walls, the graffiti scratched by bored people.',
-    'It is also very large — about 44 hectares, two thirds excavated — and almost entirely without shade. People routinely underestimate both the scale and the heat, and leave after ninety minutes having seen a tenth of it.'
+    'It is also very large (about 44 hectares, two thirds excavated) and almost entirely without shade. People routinely underestimate both the scale and the heat, and leave after ninety minutes having seen a tenth of it.'
   ],
   see: [
     { n: 'The Forum', t: 'start here',
@@ -181,7 +181,7 @@ const IT_GUIDE = {
     { n: 'The Villa of the Mysteries', t: 'outside the main walls',
       d: 'A fifteen-minute walk beyond the northwest gate and worth every step. The megalographic fresco cycle around one room shows a woman being initiated into a Dionysian cult, in a red that has not faded in two thousand years. Far fewer people make it out here.' },
     { n: 'The House of the Faun',
-      d: 'The largest private house in the town, bigger than most royal palaces of its day, named for the dancing bronze in the atrium. The Alexander mosaic came from here — what you see is a copy, the original is in Naples.' },
+      d: 'The largest private house in the town, bigger than most royal palaces of its day, named for the dancing bronze in the atrium. The Alexander mosaic came from here: what you see is a copy, the original is in Naples.' },
     { n: 'The Lupanar',
       d: 'The purpose-built brothel, with stone beds and explicit frescoes above each door that may have functioned as a menu. Small, always crowded, and a reminder that this was a port town.' },
     { n: 'The Stabian Baths',
@@ -192,14 +192,14 @@ const IT_GUIDE = {
       d: 'Plaster poured into the voids left by decayed bodies, a technique invented here in 1863. The Garden of the Fugitives holds thirteen of them where they fell. It is a confronting thing to look at and should be.' }
   ],
   when: 'Spring and autumn, and start at opening. There is almost no shade and the stone radiates heat; July and August afternoons are genuinely dangerous for anyone who has not brought water and a hat. The site is closed some Mondays in winter.',
-  stay: 'Four hours minimum, a full day to do it properly. Combine with Herculaneum on a separate day rather than the same one — they are very different and both deserve attention.',
+  stay: 'Four hours minimum, a full day to do it properly. Combine with Herculaneum on a separate day rather than the same one: they are very different and both deserve attention.',
   move: 'Circumvesuviana train from Naples or Sorrento to Pompei Scavi–Villa dei Misteri, which puts you at the gate. Wear real shoes: the streets are uneven basalt and the stepping stones are ankle-turners.',
   eat: 'Not on site, where the options are poor. The modern town of Pompei just outside has normal restaurants at normal prices, and Naples is half an hour away.'
 },
 
 'CAM-herculaneum': {
   intro: [
-    'Herculaneum was a smaller, richer seaside town closer to the volcano, and it was destroyed differently. Pompeii was buried slowly under falling pumice; Herculaneum was hit by pyroclastic surges — avalanches of gas and debris at around 500°C — that filled the town to twenty metres and then set like rock.',
+    'Herculaneum was a smaller, richer seaside town closer to the volcano, and it was destroyed differently. Pompeii was buried slowly under falling pumice; Herculaneum was hit by pyroclastic surges, avalanches of gas and debris at around 500°C, that filled the town to twenty metres and then set like rock.',
     'The result is counter-intuitive: the hotter catastrophe preserved more. Wood did not burn, it carbonised. Upper storeys survived instead of collapsing. There are wooden doors, roof beams, a bed, a baby’s cradle, linen, rope and carbonised loaves still stamped with the baker’s name.',
     'It is a quarter the size of Pompeii and perhaps twice as vivid, and because the modern town of Ercolano is built directly on top of it the excavation sits in a deep rectangular pit with apartment blocks looking down into it. Most visitors go to Pompeii and skip this, which is a mistake.'
   ],
@@ -226,7 +226,7 @@ const IT_GUIDE = {
 'CAM-mount-vesuvius': {
   intro: [
     'Vesuvius is the only active volcano on the European mainland and the most dangerous in the world by exposure: around three million people live close enough to be in a red zone, and the last eruption was in March 1944, filmed by American airmen whose bombers it destroyed on the ground.',
-    'The cone you walk up is Gran Cono, which grew inside the collapsed caldera of the much larger Monte Somma — the broken ridge you can see on the northern side is the rim of the older mountain. The crater is about 300 metres across and 230 deep, and there are fumaroles still steaming on the inner walls.',
+    'The cone you walk up is Gran Cono, which grew inside the collapsed caldera of the much larger Monte Somma: the broken ridge you can see on the northern side is the rim of the older mountain. The crater is about 300 metres across and 230 deep, and there are fumaroles still steaming on the inner walls.',
     'The practicalities are simple and people still get them wrong. The road ends at a car park at about 1,000 metres; from there it is a walk of roughly 25 to 30 minutes up a loose gravel switchback to the rim. Entry is timed and booked online, and the mountain closes without warning in bad weather because the path is exposed.'
   ],
   see: [
@@ -241,23 +241,23 @@ const IT_GUIDE = {
   ],
   when: 'Spring and autumn. The summit is exposed and can be cold and windy even when Naples is warm; cloud frequently closes it. Check the forecast the morning of, and avoid days with rain, which turns the gravel to slurry.',
   stay: 'Half a day including transport from Naples.',
-  move: 'Circumvesuviana to Ercolano or Pompeii, then a shuttle bus up the mountain road. By car you can drive to the upper car park. Proper shoes are essential — the path is deep loose scree and sandals are miserable on it.',
+  move: 'Circumvesuviana to Ercolano or Pompeii, then a shuttle bus up the mountain road. By car you can drive to the upper car park. Proper shoes are essential: the path is deep loose scree and sandals are miserable on it.',
   eat: 'Nothing at the summit but a stall or two. Eat before you come up.'
 },
 
 'CAM-amalfi-coast': {
   intro: [
     'The Amalfi Coast is fifty kilometres of near-vertical limestone on the south side of the Sorrentine peninsula, with thirteen towns wedged into whatever clefts and ledges the geology allowed. There is one road, the SS163, cut into the cliff in the 1850s, and it is both the reason the coast is famous and the main problem with visiting it.',
-    'Amalfi itself was a maritime republic in the 9th to 11th centuries, trading with Byzantium and North Africa on equal terms with Venice and Pisa. The decline was abrupt — a Pisan sacking, then a seaquake in 1343 that took much of the medieval harbour into the sea — and the coast spent five hundred years poor and isolated, farming lemons on hand-built terraces. The terraces are still there, and still worked.',
+    'Amalfi itself was a maritime republic in the 9th to 11th centuries, trading with Byzantium and North Africa on equal terms with Venice and Pisa. The decline was abrupt: a Pisan sacking, then a seaquake in 1343 that took much of the medieval harbour into the sea, and the coast spent five hundred years poor and isolated, farming lemons on hand-built terraces. The terraces are still there, and still worked.',
     'The honest warning: in July and August the road is close to gridlocked, the towns are full, and a twelve-kilometre journey can take two hours. The coast in May or October is a different and much better place.'
   ],
   see: [
     { n: 'Driving or riding the SS163', t: 'the whole point',
-      d: 'Hairpins, tunnels cut through headlands, and sheer drops with low walls. If you are not a confident driver, take the SITA bus and sit on the right going east — it is a better view and someone else is doing the work. Scooter is the local answer.' },
+      d: 'Hairpins, tunnels cut through headlands, and sheer drops with low walls. If you are not a confident driver, take the SITA bus and sit on the right going east: it is a better view and someone else is doing the work. Scooter is the local answer.' },
     { n: 'The Path of the Gods', t: '3 hours, Bomerano to Nocelle',
       d: 'A high trail along the cliff tops from Bomerano down to Nocelle above Positano, 1,700 steps at the end. Walk it in that direction so the descent is at the finish, and go early. The best thing on the coast that does not involve the road.' },
     { n: 'Amalfi’s cathedral and cloister',
-      d: 'Sixty-two steps up to an Arab-Norman striped facade, with the Cloister of Paradise beside it — interlaced pointed arches that look straight out of North Africa, because the trade connection was real.' },
+      d: 'Sixty-two steps up to an Arab-Norman striped facade, with the Cloister of Paradise beside it: interlaced pointed arches that look straight out of North Africa, because the trade connection was real.' },
     { n: 'Ravello’s two villas', t: 'half a day',
       d: 'Villa Rufolo and Villa Cimbrone, 350 metres above the sea. Cimbrone’s Terrace of Infinity is a stone balustrade lined with busts that ends in nothing but sky and water. Ravello is cooler, quieter and greener than the coast below.' },
     { n: 'The Valle delle Ferriere', t: 'above Amalfi, 3 hours',
@@ -275,7 +275,7 @@ const IT_GUIDE = {
 
 'CAM-positano': {
   intro: [
-    'Positano is built down a ravine in tiers, which means the town is essentially a staircase with buildings attached. There is one road in, one road out, and everything else is steps — around 1,700 of them from the top of the town to the beach.',
+    'Positano is built down a ravine in tiers, which means the town is essentially a staircase with buildings attached. There is one road in, one road out, and everything else is steps: around 1,700 of them from the top of the town to the beach.',
     'It was a poor fishing village that emptied in the 19th century, with much of the population emigrating to America. What brought it back was first the artists and writers who arrived in the 1920s and 30s, and then John Steinbeck, whose 1953 essay in Harper’s Bazaar described it as a dream place that is not quite real until you have gone away from it. The tourism has never stopped since.',
     'It is undeniably beautiful and undeniably expensive, and the two facts are related. It is also physically demanding in a way that catches people out: there is no flat ground, and a trip to dinner can mean two hundred steps each way.'
   ],
@@ -283,7 +283,7 @@ const IT_GUIDE = {
     { n: 'Spiaggia Grande and Fornillo', t: 'the two main beaches',
       d: 'Spiaggia Grande is the big grey-pebble beach under the town, mostly private clubs with a free public strip. Fornillo, a ten-minute cliff walk west, is smaller, quieter and cheaper. Neither is sand.' },
     { n: 'Santa Maria Assunta',
-      d: 'The majolica dome is the thing in every photograph of the town. Inside is a Byzantine Black Madonna that, according to the story that named the place, was being carried past by pirates when a voice said "posa, posa" — put it down.' },
+      d: 'The majolica dome is the thing in every photograph of the town. Inside is a Byzantine Black Madonna that, according to the story that named the place, was being carried past by pirates when a voice said "posa, posa": put it down.' },
     { n: 'The Roman villa under the church', t: 'small ticket',
       d: 'Excavated and opened only recently: a 1st-century villa buried by the same eruption as Pompeii, directly beneath the crypt, with a fresco of a pink sea creature. Twenty minutes, and most visitors do not know it is there.' },
     { n: 'The Sentiero degli Dei from Nocelle', t: 'half day',
@@ -294,15 +294,15 @@ const IT_GUIDE = {
       d: 'The loose linen-and-bright-print style was invented here in the 1950s, and dozens of small tailors still make to measure in a day or two. Quality varies enormously; the ones up the hill are usually better value than those on the beach.' }
   ],
   when: 'May, June, September. The town largely shuts from November to Easter. August is extremely full.',
-  stay: 'Two nights is enough for the town itself, longer if you are using it as a base. Pack light and wear shoes you can climb in — taxis cannot reach most hotels and porters charge by the bag.',
+  stay: 'Two nights is enough for the town itself, longer if you are using it as a base. Pack light and wear shoes you can climb in: taxis cannot reach most hotels and porters charge by the bag.',
   move: 'On foot, downhill mostly. The internal orange bus loops the one-way road and saves the worst climbs. Ferries to Amalfi, Capri and Sorrento leave from the main beach and are the best way out.',
-  eat: 'Seafood and lemon. Book dinner — the good places are small and fill up. Prices on the beach are roughly double those three hundred steps up.'
+  eat: 'Seafood and lemon. Book dinner: the good places are small and fill up. Prices on the beach are roughly double those three hundred steps up.'
 },
 
 'CAM-capri': {
   intro: [
     'Capri is a four-square-mile block of limestone that broke away from the Sorrentine peninsula, with cliffs on every side and two towns on top of it. Tiberius ran the Roman Empire from here for the last ten years of his life, which tells you it has been a retreat for the very rich for about two thousand years.',
-    'The day-trip pattern dominates it: ferries arrive through the morning, several thousand people funnel up to Capri town and the Blue Grotto, and by six they have gone. Staying a night changes the island completely — the piazzetta at nine in the evening belongs to the people who live there.',
+    'The day-trip pattern dominates it: ferries arrive through the morning, several thousand people funnel up to Capri town and the Blue Grotto, and by six they have gone. Staying a night changes the island completely: the piazzetta at nine in the evening belongs to the people who live there.',
     'Two towns, and they are different. Capri town is the designer shops, the funicular and the crowds. Anacapri, higher up the hill, is quieter, cheaper and where most of the walking is.'
   ],
   see: [
@@ -331,7 +331,7 @@ const IT_GUIDE = {
 'SIC-mount-etna': {
   intro: [
     'Etna is 3,300 metres and changes height every year, because it is more or less permanently erupting. It is the largest active volcano in Europe, covers 1,200 square kilometres, and has four summit craters plus more than three hundred flank cones. Lava reaches a road most years and a village occasionally.',
-    'What makes it unusual among big volcanoes is that it is not especially dangerous day to day. The eruptions are mostly effusive rather than explosive — lava flows you can watch and often outwalk, rather than the pyroclastic violence of Vesuvius. That is why there are towns, vineyards and pistachio groves high on its flanks, and why people farm ground that has been buried twice in living memory.',
+    'What makes it unusual among big volcanoes is that it is not especially dangerous day to day. The eruptions are mostly effusive rather than explosive: lava flows you can watch and often outwalk, rather than the pyroclastic violence of Vesuvius. That is why there are towns, vineyards and pistachio groves high on its flanks, and why people farm ground that has been buried twice in living memory.',
     'The mountain has distinct zones. Below about 1,000 metres it is intensively farmed and green. Between 1,000 and 2,000 it is oak, birch and pine with lava flows cutting black channels through them. Above 2,000 it is black desert, and above 2,900 you need a guide.'
   ],
   see: [
@@ -368,7 +368,7 @@ const IT_GUIDE = {
     { n: 'Monreale Cathedral', t: 'half day, bus from the centre',
       d: 'Eight kilometres up the hill, and arguably better than the Palatina: 6,000 square metres of gold mosaic telling the whole Bible, finished in about ten years. The cloister next door has 228 paired columns, every capital different.' },
     { n: 'The markets: Ballarò, Capo and Vucciria', t: 'mornings',
-      d: 'Ballarò is the biggest and most working; Capo is the most photogenic; Vucciria is now more nightlife than market. Go to Ballarò around nine and eat standing up — panelle, crocchè, sfincione, and if you are brave, pani ca meusa.' },
+      d: 'Ballarò is the biggest and most working; Capo is the most photogenic; Vucciria is now more nightlife than market. Go to Ballarò around nine and eat standing up: panelle, crocchè, sfincione, and if you are brave, pani ca meusa.' },
     { n: 'The Capuchin Catacombs',
       d: 'Eight thousand mummified bodies in habits and Sunday clothes, standing in corridors, arranged by profession and sex, from the 16th century to 1920. It is macabre and completely matter-of-fact. Not for everyone and not for small children.' },
     { n: 'Teatro Massimo', t: 'tours daily',
@@ -386,13 +386,13 @@ const IT_GUIDE = {
 
 'SIC-syracuse': {
   intro: [
-    'Syracuse was, for a long stretch of the 5th and 4th centuries BC, the most powerful Greek city anywhere — bigger than Athens, which it defeated catastrophically in 413 BC when an Athenian expedition of two hundred ships ended with the survivors worked to death in the quarries. Cicero called it the greatest and most beautiful of Greek cities.',
+    'Syracuse was, for a long stretch of the 5th and 4th centuries BC, the most powerful Greek city anywhere: bigger than Athens, which it defeated catastrophically in 413 BC when an Athenian expedition of two hundred ships ended with the survivors worked to death in the quarries. Cicero called it the greatest and most beautiful of Greek cities.',
     'The visitor city is really two places. Ortigia is the small island where the original settlement was, now a dense baroque-over-medieval-over-Greek warren joined to the mainland by two short bridges. The Neapolis archaeological park is a couple of kilometres inland and holds the Greek theatre and the quarries.',
     'Ortigia is one of the most pleasant places to stay in Sicily: compact, walkable, surrounded by water on all sides, and full of bars that put tables out on limestone squares in the evening.'
   ],
   see: [
     { n: 'The Duomo on Piazza del Duomo',
-      d: 'A 5th-century BC Doric temple to Athena that was converted into a church in the 7th century by filling the gaps between the columns. The columns are still there, inside and out — you can put your hand on them. The square it stands on is the finest baroque space in Sicily.' },
+      d: 'A 5th-century BC Doric temple to Athena that was converted into a church in the 7th century by filling the gaps between the columns. The columns are still there, inside and out: you can put your hand on them. The square it stands on is the finest baroque space in Sicily.' },
     { n: 'The Greek Theatre', t: 'Neapolis park',
       d: 'Carved directly into the hillside, seating around 15,000, and still used for classical drama each May and June. Aeschylus staged plays here himself.' },
     { n: 'The Ear of Dionysius', t: 'same park',
@@ -407,7 +407,7 @@ const IT_GUIDE = {
       d: 'Ladders down into deep clear water from the Forte Vigliena area and along the Lungomare. Locals do this right through the season and there is no sand or ticket involved.' }
   ],
   when: 'April to June, September and October. Summer is hot. The Greek drama season runs mid-May to early July and is worth planning around.',
-  stay: 'Two or three days. An excellent base for the Val di Noto towns — Noto, Modica and Ragusa are all within an hour.',
+  stay: 'Two or three days. An excellent base for the Val di Noto towns: Noto, Modica and Ragusa are all within an hour.',
   move: 'Ortigia is entirely walkable. The archaeological park is a half-hour walk or a short bus ride from the bridges.',
   eat: 'Seafood, and specifically raw: gamberi rossi from Mazara, sea urchins in spring. Also pasta alla siracusana, and almond milk and granita for breakfast with a brioche.'
 },
@@ -416,7 +416,7 @@ const IT_GUIDE = {
   intro: [
     'Taormina sits on a terrace two hundred metres above the sea with Etna filling the view south, which is an improbable amount of scenery for one town. It has been a resort since the 19th century, when Goethe’s account and then a German photographer’s nudes made it a fixture of the northern European imagination, and it has been fashionable, in waves, ever since.',
     'The Greek theatre is the reason to come, and specifically the fact that the back wall of the stage has partly collapsed, so the gap frames Etna and the coastline where the scenery should be. It is the most spectacularly sited ancient theatre in the Mediterranean and it is still used for concerts.',
-    'The town itself is handsome, extremely busy in season, and expensive. It is also small — one main street, Corso Umberto, about half a mile long — and the best parts are the gardens and the paths off it.'
+    'The town itself is handsome, extremely busy in season, and expensive. It is also small (one main street, Corso Umberto, about half a mile long) and the best parts are the gardens and the paths off it.'
   ],
   see: [
     { n: 'The Teatro Antico', t: 'go at opening or for a concert',
@@ -450,7 +450,7 @@ const IT_GUIDE = {
     { n: 'The Temple of Juno', t: 'east end of the ridge',
       d: 'On the highest point, partly ruined, with fire damage from the Carthaginian sack of 406 BC still visible on the stone.' },
     { n: 'The Temple of Olympian Zeus',
-      d: 'Never finished and now a vast field of tumbled blocks. It would have been among the largest Greek temples ever built, held up by 38 telamons — eight-metre stone giants. One lies on his back among the rubble and a reconstructed one stands in the museum.' },
+      d: 'Never finished and now a vast field of tumbled blocks. It would have been among the largest Greek temples ever built, held up by 38 telamons: eight-metre stone giants. One lies on his back among the rubble and a reconstructed one stands in the museum.' },
     { n: 'The Garden of the Kolymbethra', t: 'separate small ticket',
       d: 'A sunken citrus garden in an ancient irrigation basin inside the park, restored by the national trust. Shaded, scented, almost empty, and the only cool place on the site.' },
     { n: 'The Regional Archaeological Museum',
@@ -460,7 +460,7 @@ const IT_GUIDE = {
     { n: 'Scala dei Turchi', t: '20 minutes west',
       d: 'A blinding white marl cliff stepping down to the sea. Access has been restricted on and off for erosion, so check before going, but even from the adjacent beach it is remarkable.' }
   ],
-  when: 'Spring above all — the almond blossom in February and the wildflowers in March and April are part of the experience. Summer is brutally hot with no shade; go at opening or in the evening.',
+  when: 'Spring above all: the almond blossom in February and the wildflowers in March and April are part of the experience. Summer is brutally hot with no shade; go at opening or in the evening.',
   stay: 'A full day for the park and museum. Most people stay one night, often in a farmhouse outside town rather than in Agrigento itself.',
   move: 'Car is easiest. The park has two entrances a long way apart with a shuttle between; walking the ridge one way and taking the shuttle back saves retracing two kilometres uphill.',
   eat: 'Nothing good in the park. The coastal towns nearby do excellent fish, and the area is known for almonds and pistachios.'
@@ -469,9 +469,9 @@ const IT_GUIDE = {
 /* ===================== NORTH ===================== */
 'TAA-dolomites': {
   intro: [
-    'The Dolomites are not granite but a pale carbonate rock — dolomite, named after the Frenchman who identified it — laid down as a tropical reef in the Triassic and then shoved vertically upward. That origin is why they look so unlike the rest of the Alps: not pyramids of dark rock but towers, walls and organ pipes of pale grey that turn pink and then red at sunrise and sunset. The locals call it enrosadira.',
+    'The Dolomites are not granite but a pale carbonate rock (dolomite, named after the Frenchman who identified it) laid down as a tropical reef in the Triassic and then shoved vertically upward. That origin is why they look so unlike the rest of the Alps: not pyramids of dark rock but towers, walls and organ pipes of pale grey that turn pink and then red at sunrise and sunset. The locals call it enrosadira.',
     'The region is culturally three-way. South Tyrol, in the north, voted to stay Austrian in 1919 and was given to Italy anyway; it speaks German first, cooks dumplings and smoked speck, and is bilingual on every sign. Trentino to the south is Italian. And in five valleys in between, about 30,000 people speak Ladin, a Rhaeto-Romance language older than either.',
-    'The infrastructure is the other thing to understand. This is the most lift-served mountain range in the world, with hundreds of cable cars and a network of rifugi — mountain huts that serve full lunches and let rooms — which means you can do serious high-altitude walking without carrying a tent or a great deal of skill.'
+    'The infrastructure is the other thing to understand. This is the most lift-served mountain range in the world, with hundreds of cable cars and a network of rifugi, mountain huts that serve full lunches and let rooms, which means you can do serious high-altitude walking without carrying a tent or a great deal of skill.'
   ],
   see: [
     { n: 'Tre Cime di Lavaredo circuit', t: '10 km, 4 hours, easy',
@@ -481,7 +481,7 @@ const IT_GUIDE = {
     { n: 'Seceda ridge', t: 'cable car from Ortisei',
       d: 'A tilted meadow that ends abruptly in a blade of rock. Twenty minutes’ walk from the lift station gets you the view; a longer loop down to Col Raiser makes a half day of it.' },
     { n: 'Lago di Braies', t: 'timed entry in summer',
-      d: 'Green water, a wooden boathouse and a rock wall behind. So heavily photographed that access is now restricted between 9.30 and 4 in high season — go at seven, or walk the easy hour-long loop around the shore.' },
+      d: 'Green water, a wooden boathouse and a rock wall behind. So heavily photographed that access is now restricted between 9.30 and 4 in high season: go at seven, or walk the easy hour-long loop around the shore.' },
     { n: 'The Great War tunnels on Lagazuoi', t: 'cable car from Falzarego',
       d: 'The front ran through these mountains from 1915 to 1917 and both sides tunnelled through the rock and mined each other. You can descend through the Italian tunnel system with a helmet and a torch. Sobering and extraordinary.' },
     { n: 'A via ferrata', t: 'guided if you have not done one',
@@ -491,7 +491,7 @@ const IT_GUIDE = {
     { n: 'Staying in a rifugio', t: 'book ahead',
       d: 'Dinner, a bunk, and being above the cloud at sunrise. This is the thing people remember. Many are reachable by a short walk from a lift, so it does not require a multi-day trek.' }
   ],
-  when: 'Mid-June to early October for walking — lifts and huts mostly run from late June, and many close in early October. December to March for skiing. Late May and November are the closed seasons when very little runs.',
+  when: 'Mid-June to early October for walking: lifts and huts mostly run from late June, and many close in early October. December to March for skiing. Late May and November are the closed seasons when very little runs.',
   stay: 'Four to seven days. Base in one valley rather than touring: Val Gardena for lifts and access, Alta Badia for food, Cortina for the town, Val di Funes for quiet.',
   move: 'A car gives the most freedom, and the passes are spectacular drives. The regional bus network in South Tyrol is unusually good, and a Mobilcard covers buses and trains. Many hotels give guest cards that include transport.',
   eat: 'This is dumpling and speck country, not pasta. Canederli, schlutzkrapfen, barley soup, apple strudel and Kaiserschmarrn. The valley floors grow apples and make good white wine; the Alto Adige is Italy’s best white wine region.'
@@ -499,7 +499,7 @@ const IT_GUIDE = {
 
 'LOM-lake-como': {
   intro: [
-    'Como is a glacial lake in the shape of an inverted Y, 46 kilometres long, 410 metres deep — the fifth deepest in Europe — and hemmed in by mountains that rise steeply from the water. There is very little flat land, which is why the villages are strung along the shore in ribbons and why the roads are narrow and slow.',
+    'Como is a glacial lake in the shape of an inverted Y, 46 kilometres long, 410 metres deep, the fifth deepest in Europe, and hemmed in by mountains that rise steeply from the water. There is very little flat land, which is why the villages are strung along the shore in ribbons and why the roads are narrow and slow.',
     'The villas are the particular thing here. From the 16th century this was where Milanese nobility built summer houses, and the combination of mild lake climate and steep ground produced terraced gardens full of plants that should not grow this far north. Several are open, and they are the main attraction after the water itself.',
     'The three branches have different characters: Como town at the southwest tip is a real city with a cathedral; Lecco at the southeast is industrial and unvisited; the northern arm is wilder and windier, which is why the windsurfers go there. The middle, where the branches meet around Bellagio, is the postcard.'
   ],
@@ -519,7 +519,7 @@ const IT_GUIDE = {
     { n: 'Crossing by car ferry', t: 'Varenna–Bellagio–Cadenabbia',
       d: 'The lake is a V-shaped trench and driving round it takes hours. The car ferry in the middle saves most of that and is a lovely twenty minutes.' }
   ],
-  when: 'Late April to June — the gardens peak in May — and September. July and August are busy and the roads are slow. Many villas and hotels close from November to March.',
+  when: 'Late April to June, the gardens peak in May, and September. July and August are busy and the roads are slow. Many villas and hotels close from November to March.',
   stay: 'Three nights. Base on the ferry network around the centre of the lake rather than at either southern tip.',
   move: 'Boats, which are frequent, cheap and much more pleasant than the roads. There are fast hydrofoils and slow ferries; the slow ones are better. Driving the shore roads is narrow, busy and parking is scarce.',
   eat: 'Lake fish, especially perch with risotto and missoltini, the dried and pressed shad that is an acquired taste. Pizzoccheri, buckwheat pasta with cabbage and cheese, comes down from the Valtellina.'
@@ -527,9 +527,9 @@ const IT_GUIDE = {
 
 'LIG-cinque-terre': {
   intro: [
-    'Five villages — Monterosso, Vernazza, Corniglia, Manarola and Riomaggiore — wedged into a seventeen-kilometre stretch of cliff coast that had no road to it at all until the 20th century. They were connected by footpaths and by sea, and that isolation is why they look the way they do: tall, narrow, stacked houses painted in different colours, on whatever ledge was available.',
+    'Five villages (Monterosso, Vernazza, Corniglia, Manarola and Riomaggiore) wedged into a seventeen-kilometre stretch of cliff coast that had no road to it at all until the 20th century. They were connected by footpaths and by sea, and that isolation is why they look the way they do: tall, narrow, stacked houses painted in different colours, on whatever ledge was available.',
     'Behind and above them are the terraces. Something like 7,000 kilometres of dry-stone wall were built by hand over centuries to make vine-growing possible on a 45-degree slope, and the whole landscape is a UNESCO site for that reason as much as for the villages. Many terraces are now abandoned, which is a live problem for landslides.',
-    'The villages are very small and the visitor numbers are very large — over two million a year into places with a few hundred residents each. Everything about visiting well follows from that: come outside July and August, start early, and walk rather than queue for the train.'
+    'The villages are very small and the visitor numbers are very large: over two million a year into places with a few hundred residents each. Everything about visiting well follows from that: come outside July and August, start early, and walk rather than queue for the train.'
   ],
   see: [
     { n: 'The Sentiero Azzurro', t: 'the coastal path, ticketed',
@@ -549,14 +549,14 @@ const IT_GUIDE = {
   ],
   when: 'April to early June and mid-September to October. July and August are extremely crowded and hot on the paths. Winter is quiet but many places close and paths can be shut by weather.',
   stay: 'Two nights to walk the coast properly. Rooms in the villages are small, expensive and booked far ahead; Levanto and La Spezia are cheaper bases ten minutes away by train.',
-  move: 'The regional train runs through tunnels between all five villages in a couple of minutes each and is the backbone. Boats run between all but Corniglia in season and give the best views. Cars are effectively useless — the villages are closed to them.',
+  move: 'The regional train runs through tunnels between all five villages in a couple of minutes each and is the backbone. Boats run between all but Corniglia in season and give the best views. Cars are effectively useless: the villages are closed to them.',
   eat: 'Pesto, which was invented in Liguria, with trofie or trenette and green beans and potato in the same bowl. Anchovies from Monterosso, salted or marinated. Focaccia, and farinata, a chickpea pancake.'
 },
 
 'BAS-matera': {
   intro: [
-    'Matera is two ravine sides of caves that people have lived in continuously for around 9,000 years, which makes it one of the oldest permanently inhabited settlements on earth. The Sassi — the two cave districts — are dug into soft limestone, and the characteristic structure is a carved chamber at the back with a built facade at the front, so what looks like a town of houses is mostly a town of holes.',
-    'In 1952 the Italian government forcibly emptied the Sassi. Carlo Levi’s book had described families of ten sharing single caves with their livestock, with malaria and infant mortality to match, and it caused a national scandal — la vergogna nazionale, the shame of Italy. Fifteen thousand people were moved to new housing and the caves were left empty and illegal to enter for thirty years.',
+    'Matera is two ravine sides of caves that people have lived in continuously for around 9,000 years, which makes it one of the oldest permanently inhabited settlements on earth. The Sassi, the two cave districts, are dug into soft limestone, and the characteristic structure is a carved chamber at the back with a built facade at the front, so what looks like a town of houses is mostly a town of holes.',
+    'In 1952 the Italian government forcibly emptied the Sassi. Carlo Levi’s book had described families of ten sharing single caves with their livestock, with malaria and infant mortality to match, and it caused a national scandal: la vergogna nazionale, the shame of Italy. Fifteen thousand people were moved to new housing and the caves were left empty and illegal to enter for thirty years.',
     'The reversal is remarkable. Squatters and then architects moved back in the 1980s, UNESCO listed it in 1993, and in 2019 it was European Capital of Culture. The same caves are now hotels and restaurants. It is worth holding both halves of that story in mind while you walk around, because the prettiness is very recent.'
   ],
   see: [
@@ -573,16 +573,16 @@ const IT_GUIDE = {
     { n: 'MUSMA', t: 'contemporary sculpture in caves',
       d: 'A sculpture museum in a palazzo whose lower floors are caves, which turns out to be an unusually good setting for it.' }
   ],
-  when: 'April to June and September to October. Summer is extremely hot — the stone holds heat — and winter can be cold and wet, though the Christmas living nativity in the Sassi is a real event.',
+  when: 'April to June and September to October. Summer is extremely hot, the stone holds heat, and winter can be cold and wet, though the Christmas living nativity in the Sassi is a real event.',
   stay: 'Two nights, and stay in a cave hotel. It is the whole point and the good ones are not expensive by Italian standards.',
-  move: 'On foot, and expect a great deal of up and down on uneven steps. Luggage is a genuine problem — ask your hotel how close a car can get before you book.',
+  move: 'On foot, and expect a great deal of up and down on uneven steps. Luggage is a genuine problem: ask your hotel how close a car can get before you book.',
   eat: 'Pane di Matera, a huge sourdough with IGP protection that keeps for a week. Also orecchiette, cruschi peppers (dried, then flash-fried until they shatter), and lamb.'
 },
 
 'VEN-verona': {
   intro: [
     'Verona sits inside a tight loop of the Adige with a Roman street grid still legible underneath the medieval one, and it has been strategically important for two thousand years because it controls the route from Italy to the Brenner Pass. That gave it Roman monuments, a ruling dynasty of some brutality in the Scaligeri, and a long Venetian period.',
-    'The arena is the thing. Built around 30 AD, it is the third largest Roman amphitheatre to survive and the only one still in regular use for its original purpose of putting on spectacles for very large crowds — around 15,000 people a night for the opera season, which has run since 1913.',
+    'The arena is the thing. Built around 30 AD, it is the third largest Roman amphitheatre to survive and the only one still in regular use for its original purpose of putting on spectacles for very large crowds: around 15,000 people a night for the opera season, which has run since 1913.',
     'The Juliet business is entirely invented. The balcony was added to a 14th-century house in 1936 to give the tourists something to look at, and the bronze statue below it is a 1960s copy. It is harmless and extremely crowded, and the rest of the city is much better.'
   ],
   see: [
@@ -593,7 +593,7 @@ const IT_GUIDE = {
     { n: 'San Zeno Maggiore',
       d: 'The finest Romanesque church in northern Italy, with 48 bronze door panels from the 11th and 12th centuries and a Mantegna altarpiece inside. A fifteen-minute walk from the centre and usually quiet.' },
     { n: 'The Scaliger tombs', t: 'Santa Maria Antica',
-      d: 'Gothic funeral monuments on an extravagant scale, suspended in the air behind wrought iron in a small square. The family had names like Mastino, Cangrande and Cansignorio — Mastiff, Big Dog and Lord Dog — which gives the flavour.' },
+      d: 'Gothic funeral monuments on an extravagant scale, suspended in the air behind wrought iron in a small square. The family had names like Mastino, Cangrande and Cansignorio (Mastiff, Big Dog and Lord Dog) which gives the flavour.' },
     { n: 'Torre dei Lamberti', t: 'lift available',
       d: 'Eighty-four metres over Piazza delle Erbe, with the whole Roman grid and the river loop laid out beneath you.' },
     { n: 'Giardino Giusti', t: 'across the river',
@@ -610,8 +610,8 @@ const IT_GUIDE = {
 'TOS-siena': {
   intro: [
     'Siena lost. That is the key to the city: it was Florence’s equal and rival through the 13th century, then the Black Death killed perhaps two thirds of the population in 1348, and the recovery never came. Florence finally took it in 1555. The consequence is that Siena stopped building, and what stands is a Gothic city that was never Renaissance-ed over.',
-    'It is built on three ridges, which is why nothing is flat and why the Campo — the shell-shaped square where the ridges meet — works as it does. The square slopes towards the Palazzo Pubblico at the bottom, is paved in brick divided into nine segments for the Council of Nine who governed the city, and functions as a public living room where people simply sit on the ground.',
-    'The Palio, run twice each summer, is not a tourist event that locals tolerate. It is a contest between the seventeen contrade — neighbourhoods with their own flags, churches, museums and baptismal fonts — that structures social life year-round. The race lasts about ninety seconds.'
+    'It is built on three ridges, which is why nothing is flat and why the Campo, the shell-shaped square where the ridges meet, works as it does. The square slopes towards the Palazzo Pubblico at the bottom, is paved in brick divided into nine segments for the Council of Nine who governed the city, and functions as a public living room where people simply sit on the ground.',
+    'The Palio, run twice each summer, is not a tourist event that locals tolerate. It is a contest between the seventeen contrade (neighbourhoods with their own flags, churches, museums and baptismal fonts) that structures social life year-round. The race lasts about ninety seconds.'
   ],
   see: [
     { n: 'The Campo and the Palazzo Pubblico',
@@ -629,7 +629,7 @@ const IT_GUIDE = {
     { n: 'The contrada museums', t: 'by arrangement',
       d: 'Each neighbourhood keeps its Palio banners and history. They are not formally open but several will arrange visits, and it is the way to understand what the race means.' }
   ],
-  when: 'April to June and September to October. The Palio runs on 2 July and 16 August — the city is packed for days around each and accommodation triples in price. Trial races in the preceding days are easier to see.',
+  when: 'April to June and September to October. The Palio runs on 2 July and 16 August: the city is packed for days around each and accommodation triples in price. Trial races in the preceding days are easier to see.',
   stay: 'Two days for the city. Also the best base for the Val d’Orcia, San Gimignano and Montalcino.',
   move: 'On foot, uphill. The historic centre is closed to traffic; park in the garages below and take the escalators up.',
   eat: 'Pici, a thick hand-rolled pasta, with garlic or wild boar. Also panforte and ricciarelli, both medieval. Chianti Classico starts just north; Brunello is an hour south.'
@@ -637,17 +637,17 @@ const IT_GUIDE = {
 
 'TOS-pisa': {
   intro: [
-    'Pisa was a maritime republic with a fleet that fought Saracens across the Mediterranean, and the Field of Miracles was paid for by the proceeds. The four buildings on it — cathedral, baptistery, campanile and cemetery — were built between 1063 and the 14th century on a single expanse of grass, deliberately separated rather than crowded together as they would be in a normal medieval town.',
+    'Pisa was a maritime republic with a fleet that fought Saracens across the Mediterranean, and the Field of Miracles was paid for by the proceeds. The four buildings on it (cathedral, baptistery, campanile and cemetery) were built between 1063 and the 14th century on a single expanse of grass, deliberately separated rather than crowded together as they would be in a normal medieval town.',
     'The tower began leaning before the third storey was finished, in 1178, because the subsoil is soft marine clay. Construction stopped for nearly a century, which as it happens let the ground consolidate and is the reason the tower is standing at all. The upper storeys were built at an angle to correct the lean, which is why it is slightly banana-shaped.',
     'Most people come for two hours and see only the Field of Miracles, which is a shame: Pisa is a real university city of 90,000 with a good riverfront and almost no visitors three streets away.'
   ],
   see: [
     { n: 'The Leaning Tower', t: 'timed ticket, 251 steps',
-      d: 'Climbing it is genuinely strange — the staircase spirals so the lean shifts from one side of you to the other, and the steps are worn into troughs. Numbers are limited and bags are not allowed. Book ahead.' },
+      d: 'Climbing it is genuinely strange: the staircase spirals so the lean shifts from one side of you to the other, and the steps are worn into troughs. Numbers are limited and bags are not allowed. Book ahead.' },
     { n: 'The Baptistery',
       d: 'The largest in Italy, with the Nicola Pisano pulpit of 1260 that is usually treated as the start of Italian Gothic sculpture. The attendants demonstrate the acoustics every half hour by singing a note and letting it resolve into a chord.' },
     { n: 'The Cathedral',
-      d: 'Free with any other ticket but you still need to take a timed slot. A Giovanni Pisano pulpit, a gilded ceiling, and the lamp that supposedly gave Galileo the idea for the pendulum, which it did not — the lamp postdates him.' },
+      d: 'Free with any other ticket but you still need to take a timed slot. A Giovanni Pisano pulpit, a gilded ceiling, and the lamp that supposedly gave Galileo the idea for the pendulum, which it did not: the lamp postdates him.' },
     { n: 'The Camposanto',
       d: 'A cloistered cemetery built around soil said to have been shipped from Golgotha. Allied incendiary fire in 1944 melted the lead roof onto the frescoes; the restored Triumph of Death is extraordinary, and the fire also revealed the sinopia underdrawings, now in their own museum.' },
     { n: 'Piazza dei Cavalieri', t: '5 minutes away',
@@ -656,7 +656,7 @@ const IT_GUIDE = {
       d: 'A tiny Gothic church of white marble on the Arno embankment, built to hold a thorn from the crown. The lungarni are where students drink in the evening.' }
   ],
   when: 'Any time; spring and autumn are most comfortable. The Field of Miracles is busiest from ten to four.',
-  stay: 'Half a day covers the monuments. A full day if you want the rest of the city, which is worth it. Easy as a day trip from Florence — an hour by train — or combined with Lucca.',
+  stay: 'Half a day covers the monuments. A full day if you want the rest of the city, which is worth it. Easy as a day trip from Florence, an hour by train, or combined with Lucca.',
   move: 'The airport is two kilometres from the centre with an automated shuttle to the station. Walk from the station to the Field of Miracles in about twenty-five minutes, or take the bus.',
   eat: 'Away from the Field of Miracles, where the food is poor. The Borgo Stretto area and the far side of the river have student prices and better cooking.'
 },
@@ -710,13 +710,13 @@ const IT_GUIDE = {
   when: 'April to June and September to October. July and August bring heat and coach parties in equal measure.',
   stay: 'Half a day for the town, and most people see it as a stop rather than a base. Staying overnight in a converted trullo is a better experience than the daytime visit.',
   move: 'Car. The regional FSE train line from Bari is slow and infrequent. Everything in the Valle d’Itria is twenty minutes from everything else by road.',
-  eat: 'Orecchiette with cime di rapa, burrata from Andria, fava bean purée with chicory, and bombette — rolled pork parcels grilled at the butcher. Primitivo and Negroamaro are the wines.'
+  eat: 'Orecchiette with cime di rapa, burrata from Andria, fava bean purée with chicory, and bombette: rolled pork parcels grilled at the butcher. Primitivo and Negroamaro are the wines.'
 },
 
 'LOM-milan': {
   intro: [
     'Milan is the city where Italy goes to work, and visitors who arrive expecting Florence are often disappointed for about a day before they adjust. It is the financial and industrial capital, the fashion and design capital, and it has been bombed, rebuilt and rebuilt again, which means its beauty is concentrated rather than ambient.',
-    'When it is good it is very good. The cathedral is the largest Gothic building in Italy and took nearly six centuries to finish. The Last Supper is here. La Scala is here. And the design industry is not a museum but a working concern — the Salone del Mobile each April is the largest furniture fair in the world and turns the entire city into an exhibition.',
+    'When it is good it is very good. The cathedral is the largest Gothic building in Italy and took nearly six centuries to finish. The Last Supper is here. La Scala is here. And the design industry is not a museum but a working concern: the Salone del Mobile each April is the largest furniture fair in the world and turns the entire city into an exhibition.',
     'It is also the best-connected city in the country, with high-speed trains everywhere and the lakes less than an hour away, which makes it a far better base than its reputation suggests.'
   ],
   see: [
@@ -737,7 +737,7 @@ const IT_GUIDE = {
     { n: 'Santa Maria presso San Satiro', t: 'five minutes from the Duomo',
       d: 'Bramante had no room for a choir so he painted one in false perspective less than a metre deep. Walk to the side and watch it collapse. Free, tiny, and a perfect demonstration of Renaissance perspective.' }
   ],
-  when: 'April to June and September to October. August empties the city almost entirely — many restaurants close for weeks. Winter is grey and the Po valley air quality is at its worst; check it before planning a long walk.',
+  when: 'April to June and September to October. August empties the city almost entirely: many restaurants close for weeks. Winter is grey and the Po valley air quality is at its worst; check it before planning a long walk.',
   stay: 'Two days for the city. Excellent as a base: Como, Bergamo, Verona and Turin are all under two hours by train.',
   move: 'The metro is fast, clean and covers everything. Trams include 1920s wooden cars still in daily service. The centre is walkable between the Duomo, Brera and Castello.',
   eat: 'Risotto alla milanese with saffron and bone marrow, cotoletta (breaded veal, bone in), ossobuco, and panettone at Christmas, which is from here. Aperitivo is at six and is practically compulsory.'
@@ -746,7 +746,7 @@ const IT_GUIDE = {
 'EMR-bologna': {
   intro: [
     'Bologna has three traditional nicknames and they are all accurate: la dotta, the learned, for a university founded in 1088 and generally reckoned the oldest in the world; la grassa, the fat, for the food; and la rossa, the red, for both the brick and a long post-war history of communist municipal government.',
-    'The porticoes are the defining feature — around 62 kilometres of covered arcade in the city, 38 of them in the historic centre, built originally so that upper storeys could be extended over the street to house a growing student population. They are a UNESCO site, and they mean you can cross the city in the rain without getting wet.',
+    'The porticoes are the defining feature: around 62 kilometres of covered arcade in the city, 38 of them in the historic centre, built originally so that upper storeys could be extended over the street to house a growing student population. They are a UNESCO site, and they mean you can cross the city in the rain without getting wet.',
     'It is a student city of 90,000 undergraduates, which keeps it young, cheap in parts, and busy at night in a way that Florence is not. It is also, by common consent among Italians, where you eat best.'
   ],
   see: [
@@ -766,9 +766,9 @@ const IT_GUIDE = {
       d: 'Bologna had a canal network that powered silk mills and was mostly covered over in the 20th century. A small window in a wall on Via Piella opens onto one of the surviving stretches and is a minor cult attraction.' }
   ],
   when: 'Spring and autumn. The Po valley is humid and hot in summer and foggy in winter. The university year means the city is liveliest from October to May.',
-  stay: 'Two days, and it is an excellent base — Parma, Modena, Ravenna and Ferrara are all under an hour and a half, and Florence is 37 minutes by fast train.',
+  stay: 'Two days, and it is an excellent base: Parma, Modena, Ravenna and Ferrara are all under an hour and a half, and Florence is 37 minutes by fast train.',
   move: 'Walk, under the porticoes. The centre is compact and largely limited to residents’ traffic.',
-  eat: 'Tagliatelle al ragù — never spaghetti, never called bolognese here. Tortellini in brodo, lasagne verdi, mortadella, and Parmigiano from down the road. The surrounding region also gives you balsamico from Modena and prosciutto and Parmigiano from Parma.'
+  eat: 'Tagliatelle al ragù: never spaghetti, never called bolognese here. Tortellini in brodo, lasagne verdi, mortadella, and Parmigiano from down the road. The surrounding region also gives you balsamico from Modena and prosciutto and Parmigiano from Parma.'
 },
 
 'TAA-tre-cime-di-lavaredo': {
@@ -787,19 +787,19 @@ const IT_GUIDE = {
     { n: 'Lago di Misurina', t: 'below the toll road',
       d: 'A lake reflecting the Sorapis group, with a sanatorium on the shore built because the air here was held to be good for asthma. Five minutes and worth it on the way up or down.' },
     { n: 'Sunrise from the Auronzo side', t: 'before 6am',
-      d: 'The enrosadira hits the southern faces first. Drive up before dawn — the toll booth is unmanned early — and you will have the place to yourself.' }
+      d: 'The enrosadira hits the southern faces first. Drive up before dawn, the toll booth is unmanned early, and you will have the place to yourself.' }
   ],
   when: 'Late June to early October. The toll road closes with snow, usually from November to late May. Even in August the summit area can drop below freezing, and afternoon thunderstorms are common; start early.',
   stay: 'A day for the circuit. A night at Locatelli or Auronzo if you want the light.',
   move: 'Car and toll road, or the seasonal bus from Cortina and Dobbiaco, which avoids the car park problem entirely and is the better option in August.',
-  eat: 'The rifugi serve proper mountain food — barley soup, canederli, goulash and strudel — at reasonable prices considering the altitude.'
+  eat: 'The rifugi serve proper mountain food (barley soup, canederli, goulash and strudel) at reasonable prices considering the altitude.'
 },
 
 'PUG-lecce': {
   intro: [
     'Lecce is built of a local limestone so soft it can be carved with a knife and which hardens on exposure to air. That single geological fact produced the most extravagant baroque in Italy: facades crawling with fruit, beasts, cherubs, saints and foliage, carved deep and in enormous quantity through the 17th century, because the material allowed it and the Counter-Reformation wanted it.',
     'It is often called the Florence of the South, which undersells how different it is. The stone is warm honey-gold rather than grey, the climate is North African in summer, and the city sits in the flat olive country of the Salento, closer to Albania than to Rome.',
-    'Underneath the baroque is a Roman town — there is an amphitheatre in the middle of the main square, excavated in the 1930s and still half buried under the buildings around it.'
+    'Underneath the baroque is a Roman town: there is an amphitheatre in the middle of the main square, excavated in the 1930s and still half buried under the buildings around it.'
   ],
   see: [
     { n: 'Basilica di Santa Croce',
@@ -815,7 +815,7 @@ const IT_GUIDE = {
     { n: 'Salento beaches', t: '30-45 minutes either side',
       d: 'Lecce is between two seas. The Ionian side at Porto Cesareo and Punta Prosciutto has white sand and shallow water; the Adriatic side at Otranto and Torre dell’Orso is rockier and clearer.' }
   ],
-  when: 'May, June, September, October. July and August are extremely hot — over 35°C regularly — and the Salento fills with Italian holidaymakers.',
+  when: 'May, June, September, October. July and August are extremely hot, over 35°C regularly, and the Salento fills with Italian holidaymakers.',
   stay: 'Two days for the city, more as a base for the Salento. The south of Puglia needs a car.',
   move: 'Walk the centre. A car is necessary for the coast and the surrounding towns. Trains to Bari take an hour and a half.',
   eat: 'Rustico leccese (puff pastry with béchamel and mozzarella), ciceri e tria with fried pasta, pasticciotto for breakfast, and puccia bread. The Salento makes heavy Negroamaro and Primitivo reds.'
@@ -823,7 +823,7 @@ const IT_GUIDE = {
 
 'TOS-val-d-orcia': {
   intro: [
-    'The Val d’Orcia is a UNESCO World Heritage Site for what amounts to its appearance, which is unusual and tells you something. The citation describes it as an agricultural landscape remade in the 14th and 15th centuries as an ideal — a working countryside deliberately shaped to look the way a well-governed land should look — and as the image that influenced Renaissance painting and, through it, the European idea of landscape itself.',
+    'The Val d’Orcia is a UNESCO World Heritage Site for what amounts to its appearance, which is unusual and tells you something. The citation describes it as an agricultural landscape remade in the 14th and 15th centuries as an ideal, a working countryside deliberately shaped to look the way a well-governed land should look, and as the image that influenced Renaissance painting and, through it, the European idea of landscape itself.',
     'In practice it is rolling clay hills south of Siena, planted with wheat and vines, punctuated by cypress and isolated farmhouses, with four small towns on the ridges: Pienza, Montalcino, San Quirico d’Orcia and Castiglione d’Orcia. The clay erodes into bare grey gullies called crete and biancane, which is why some hillsides look stripped.',
     'It changes completely with the season. Green in April and May, gold and then shaved brown by late June, ploughed dark in autumn, often fogged in winter. The famous photographs are nearly all May or late June.'
   ],
@@ -845,7 +845,7 @@ const IT_GUIDE = {
   ],
   when: 'Late April to mid-June is the green-and-flowering peak; late September and October for the harvest and the light. Late summer is shorn and brown, which some people prefer and most do not expect.',
   stay: 'Three nights in an agriturismo. This is a place to stay in rather than drive through, and the roads and light are at their best early and late when day trippers are not here.',
-  move: 'A car is essential. The strade bianche — unsealed white gravel roads — are normal and fine in a hire car if you go slowly.',
+  move: 'A car is essential. The strade bianche, unsealed white gravel roads, are normal and fine in a hire car if you go slowly.',
   eat: 'Pici, pecorino di Pienza at various ages, cinta senese pork, and the wines: Brunello from Montalcino, Vino Nobile from Montepulciano, Orcia from in between.'
 },
 
@@ -858,19 +858,19 @@ const IT_GUIDE = {
   ],
   see: [
     { n: 'Villa Cimbrone and the Terrace of Infinity', t: 'allow an hour',
-      d: 'A long avenue through gardens ends at a stone balustrade lined with marble busts, and beyond it there is simply nothing — the cliff drops away and the horizon is sea. Go at opening or in the last hour; the middle of the day puts a coach party on it.' },
+      d: 'A long avenue through gardens ends at a stone balustrade lined with marble busts, and beyond it there is simply nothing: the cliff drops away and the horizon is sea. Go at opening or in the last hour; the middle of the day puts a coach party on it.' },
     { n: 'Villa Rufolo', t: 'in the centre',
       d: 'Moorish cloisters and a tiered garden hanging over the coast, with the festival stage built into the lower terrace. The Arab-Norman arcading is some of the best surviving domestic architecture of its date in Italy.' },
     { n: 'The Duomo and its bronze doors',
       d: 'Fifty-four cast panels from 1179, two extraordinary inlaid marble pulpits, and a chapel holding a phial of blood said to liquefy every year. Small, cool, usually empty.' },
     { n: 'The Ravello Festival', t: 'late June to September',
-      d: 'Concerts on the cliff-edge stage, often at sunset. Book ahead — there are only a few hundred seats and the famous dawn concert in August sells out months in advance.' },
+      d: 'Concerts on the cliff-edge stage, often at sunset. Book ahead: there are only a few hundred seats and the famous dawn concert in August sells out months in advance.' },
     { n: 'The walk down to Minori or Atrani', t: '45 minutes, steep',
       d: 'Old stepped mule paths drop through lemon terraces to the coast road. Much better than the bus, entirely downhill, and you can get the bus back up.' },
     { n: 'Scala', t: 'across the valley',
       d: 'The oldest settlement on the coast, facing Ravello from the opposite slope, with a handful of residents and no visitors at all. Twenty minutes’ walk and a completely different silence.' }
   ],
-  when: 'May, June, September. The festival runs through the summer. Many places close from November to March, and Ravello at altitude is noticeably cooler than the coast — bring a layer even in August.',
+  when: 'May, June, September. The festival runs through the summer. Many places close from November to March, and Ravello at altitude is noticeably cooler than the coast, bring a layer even in August.',
   stay: 'Two nights. Ravello is the best base on the Amalfi Coast if you value quiet over being on the water, and the bus down takes twenty-five minutes.',
   move: 'SITA bus up from Amalfi, which is a spectacular and alarming climb. The town centre is pedestrian only and everything is within ten minutes on foot.',
   eat: 'Better value than the coast below, because it is harder to reach. Local specialities are lemon-based and the ceramics shops are the good ones on this coast.'
@@ -880,7 +880,7 @@ const IT_GUIDE = {
   intro: [
     'Amalfi is hard to credit now, but between the 9th and 11th centuries this was an independent maritime republic trading with Byzantium, Egypt and North Africa on equal terms with Venice and Pisa. Its maritime code governed Mediterranean shipping for six centuries. The population was around 70,000; today it is about 5,000.',
     'The decline was not gradual. Pisa sacked it twice in the 1130s, and then in 1343 a seaquake and tidal wave took much of the lower town and the harbour into the sea, where parts of it have been found by divers. What remains is a small town wedged in a ravine with an extraordinary cathedral at the top of a staircase.',
-    'It is the transport hub of the coast — buses and ferries meet here — which means it is also the busiest and most thoroughly geared to visitors. The trick is to walk inland up the Valle dei Mulini, where the crowd evaporates within five minutes.'
+    'It is the transport hub of the coast, buses and ferries meet here, which means it is also the busiest and most thoroughly geared to visitors. The trick is to walk inland up the Valle dei Mulini, where the crowd evaporates within five minutes.'
   ],
   see: [
     { n: 'The Duomo di Sant’Andrea', t: '62 steps up',
@@ -905,7 +905,7 @@ const IT_GUIDE = {
 'CAM-ischia': {
   intro: [
     'Ischia is volcanic, and that single fact separates it from Capri entirely. Where Capri is a block of limestone with cliffs, Ischia is a 46-square-kilometre volcanic island with hot springs, fumaroles, black and gold sand, vineyards on the slopes and a 788-metre peak in the middle. It is six times larger than Capri and has about ten times the resident population.',
-    'The thermal water is the reason most Italians come. There are dozens of spa parks, some of them vast terraced gardens of pools at different temperatures, and at Sorgeto you can swim in the sea where hot springs boil up through the shingle — free, open all night, and genuinely strange in winter.',
+    'The thermal water is the reason most Italians come. There are dozens of spa parks, some of them vast terraced gardens of pools at different temperatures, and at Sorgeto you can swim in the sea where hot springs boil up through the shingle: free, open all night, and genuinely strange in winter.',
     'It is also far less fashionable than its neighbours, which is a recommendation. Ischia is where Neapolitan families go, and the food, the prices and the atmosphere follow from that.'
   ],
   see: [
@@ -925,7 +925,7 @@ const IT_GUIDE = {
       d: 'Ischia has made wine since the Greeks and the vineyards are terraced on volcanic soil at serious gradients. Biancolella and Forastera are the whites; several small producers take visitors.' }
   ],
   when: 'May, June, September, October. The thermal parks make April and even winter viable, which is not true of Capri. August is busy with Italian holidaymakers.',
-  stay: 'Three or four nights. Ischia rewards a proper stay far more than a day trip — the island is large and the spa habit takes time.',
+  stay: 'Three or four nights. Ischia rewards a proper stay far more than a day trip: the island is large and the spa habit takes time.',
   move: 'Buses circle the island frequently and cheaply; the CS and CD lines run clockwise and anticlockwise. Hire cars are allowed but parking is difficult. Ferries from Naples take an hour.',
   eat: 'Coniglio all’ischitana, rabbit braised in a terracotta pot, which is the island dish and a reminder that this was farmland before it was a resort. Also excellent seafood and the local whites.'
 },
@@ -933,7 +933,7 @@ const IT_GUIDE = {
 'CAM-sorrento': {
   intro: [
     'Sorrento sits on a tufa cliff facing directly across the bay at Vesuvius, which means the view from the town is the single most dramatic urban outlook in Italy. The old town is on top; the small marinas are reached by lifts, ramps and stairs cut into the rock below.',
-    'It has been a resort longer than almost anywhere in Europe — the Romans built villas here, and the Grand Tour made it a fixture in the 18th century. The consequence is a town that is very good at receiving visitors, with large hotels, English widely spoken, and a slight sense of being a stage set. It is also extremely convenient.',
+    'It has been a resort longer than almost anywhere in Europe: the Romans built villas here, and the Grand Tour made it a fixture in the 18th century. The consequence is a town that is very good at receiving visitors, with large hotels, English widely spoken, and a slight sense of being a stage set. It is also extremely convenient.',
     'That convenience is the real argument for it. Sorrento is the junction: the Circumvesuviana to Pompeii and Naples, ferries to Capri, buses down the Amalfi Coast, and the Path of the Gods within reach. It is a far cheaper and easier base than the coast proper.'
   ],
   see: [
@@ -964,7 +964,7 @@ const IT_GUIDE = {
   ],
   see: [
     { n: 'Marina Corricella', t: 'morning light',
-      d: 'A semicircle of stacked pastel houses around a fishing harbour, with no road access — you arrive down steps. Restaurants put tables on the quay in the evening. This is the image of the island.' },
+      d: 'A semicircle of stacked pastel houses around a fishing harbour, with no road access: you arrive down steps. Restaurants put tables on the quay in the evening. This is the image of the island.' },
     { n: 'Terra Murata and the abbey', t: 'the high point',
       d: 'The fortified old town at 91 metres, with the Abbazia di San Michele Arcangelo and, beside it, a 19th-century prison that held political detainees until 1988 and can now be toured.' },
     { n: 'Chiaiolella and Vivara', t: 'the south end',
@@ -977,13 +977,13 @@ const IT_GUIDE = {
   when: 'May, June, September. In August it fills with Neapolitans. Winter is quiet to the point of being shut, but the island stays inhabited in a way Capri does not.',
   stay: 'One or two nights, in a room above Corricella. Day trips work but you miss the evening, which is the best part.',
   move: 'Ferries and hydrofoils from Naples take twenty-five to forty minutes. On the island: one bus line, three-wheeled taxis, and walking. Cars are restricted in summer and pointless anyway.',
-  eat: 'Fish, straight off the boats in Corricella. Also the lemon salad — the local lemons have a thick sweet pith eaten as a salad in its own right — and the lingua di bue pastry.'
+  eat: 'Fish, straight off the boats in Corricella. Also the lemon salad, the local lemons have a thick sweet pith eaten as a salad in its own right, and the lingua di bue pastry.'
 },
 
 'CAM-paestum': {
   intro: [
     'Three Greek temples stand nearly complete in a field south of Salerno, and they are older and better preserved than most of what survives in Greece itself. Poseidonia was founded around 600 BC by colonists from Sybaris, became Roman Paestum in 273 BC, and was abandoned in the early Middle Ages as the land turned to malarial swamp.',
-    'That abandonment is why it survives. Nobody quarried the stone for a thousand years because nobody lived there, and the site was essentially rediscovered in the 18th century when a road was cut through it. The temples made an enormous impression on European neoclassicism — Goethe came, and so did every architect who followed him.',
+    'That abandonment is why it survives. Nobody quarried the stone for a thousand years because nobody lived there, and the site was essentially rediscovered in the 18th century when a road was cut through it. The temples made an enormous impression on European neoclassicism: Goethe came, and so did every architect who followed him.',
     'It is also far less visited than it should be, being an hour and a half south of Naples with no coach circuit built around it. On a weekday in spring you can have the Temple of Hera largely to yourself.'
   ],
   see: [
@@ -1027,14 +1027,14 @@ const IT_GUIDE = {
       d: 'A small 18th-century court theatre whose rear wall opens onto the park, so the gardens could be used as living scenery.' }
   ],
   when: 'Spring and autumn. The park has little shade and the walk is long. The palace is closed on Tuesdays.',
-  stay: 'A full day. Easy from Naples — forty minutes by train — and the station is a few hundred metres from the gate.',
+  stay: 'A full day. Easy from Naples, forty minutes by train, and the station is a few hundred metres from the gate.',
   move: 'Train from Napoli Centrale to Caserta. Inside the park, walk, cycle or take the shuttle.',
   eat: 'Caserta sits in mozzarella country, and the town has good simple places away from the palace gates where the food is priced for residents.'
 },
 
 'CAM-campi-flegrei': {
   intro: [
-    'The Phlegraean Fields are a collapsed supervolcano west of Naples, thirteen kilometres across, with about half a million people living inside the caldera. It is one of the most closely monitored volcanic systems on earth, and the ground here visibly rises and falls — a phenomenon called bradyseism that lifted the town of Pozzuoli nearly two metres in the 1970s and 80s and forced an evacuation.',
+    'The Phlegraean Fields are a collapsed supervolcano west of Naples, thirteen kilometres across, with about half a million people living inside the caldera. It is one of the most closely monitored volcanic systems on earth, and the ground here visibly rises and falls: a phenomenon called bradyseism that lifted the town of Pozzuoli nearly two metres in the 1970s and 80s and forced an evacuation.',
     'The Romans understood this was a strange place and treated it as the entrance to the underworld. Virgil put the Sibyl’s cave at Cumae and the gate of Hades at Lake Avernus, both of which you can visit. They also built a resort here: Baiae was the most fashionable and most scandalous address in the empire, and much of it is now underwater because the ground sank.',
     'It is almost entirely unvisited compared to Pompeii, half an hour away in the other direction, and it is arguably stranger.'
   ],
@@ -1044,7 +1044,7 @@ const IT_GUIDE = {
     { n: 'The underwater city of Baiae', t: 'glass-bottomed boat or dive',
       d: 'Streets, villas, mosaic floors and statue bases lying in a few metres of water in the bay, sunk by bradyseism. Boats run over it from Baia; diving it with a guide is better.' },
     { n: 'The Flavian Amphitheatre', t: 'Pozzuoli',
-      d: 'The third largest in Italy, and crucially you can walk the full underground service level — the tunnels, cages and lift shafts that raised animals into the arena — which is sealed off at the Colosseum.' },
+      d: 'The third largest in Italy, and crucially you can walk the full underground service level (the tunnels, cages and lift shafts that raised animals into the arena) which is sealed off at the Colosseum.' },
     { n: 'The Cave of the Sibyl', t: 'Cumae',
       d: 'A 130-metre trapezoidal gallery cut through the tufa, lit by side openings, leading to the chamber where Virgil placed the oracle. Cumae was the first Greek colony on the Italian mainland.' },
     { n: 'The Temple of Serapis', t: 'Pozzuoli, free to view',
@@ -1052,7 +1052,7 @@ const IT_GUIDE = {
     { n: 'Lake Avernus',
       d: 'A circular crater lake the ancients believed was the entrance to the underworld, because volcanic gases killed birds flying over it. Quiet now, with a Roman bath complex on the shore and vineyards around it.' }
   ],
-  when: 'Any time; spring and autumn are most comfortable. Sites here keep patchy hours and some close early — check on the day.',
+  when: 'Any time; spring and autumn are most comfortable. Sites here keep patchy hours and some close early: check on the day.',
   stay: 'A full day, easily. Most people do it as a day trip from Naples.',
   move: 'The Cumana railway from Naples serves Pozzuoli and Baia. A car helps for Cumae. The sites are spread over several kilometres.',
   eat: 'Pozzuoli has a serious fish market and the restaurants around it are where Neapolitans drive out to eat on a Sunday.'
@@ -1060,7 +1060,7 @@ const IT_GUIDE = {
 
 'CAM-cilento': {
   intro: [
-    'South of Salerno the coast changes completely. The Cilento is a national park of 1,800 square kilometres — the second largest in Italy — with mountains running down to a coastline of clear water, and it has almost none of the development or the crowds of the Amalfi Coast an hour north.',
+    'South of Salerno the coast changes completely. The Cilento is a national park of 1,800 square kilometres, the second largest in Italy, with mountains running down to a coastline of clear water, and it has almost none of the development or the crowds of the Amalfi Coast an hour north.',
     'It is also where the Mediterranean diet was identified. The American physiologist Ancel Keys lived at Pioppi for forty years studying why the local population had so little heart disease, and the phrase comes from his work here. The food is accordingly simple: beans, vegetables, anchovies, olive oil, very little meat.',
     'The park holds Greek Paestum at its northern edge, the Certosa di Padula at its eastern, and between them a lot of empty mountain, beech forest and villages that have lost most of their population to emigration.'
   ],
@@ -1070,7 +1070,7 @@ const IT_GUIDE = {
     { n: 'Certosa di San Lorenzo', t: 'Padula',
       d: 'One of the largest charterhouses in Europe, with a cloister of 12,000 square metres and a spiral staircase in elliptical marble. Vast, half-empty and startling.' },
     { n: 'Velia', t: 'the Greek Elea',
-      d: 'Home of Parmenides and Zeno and their school of philosophy, with the Porta Rosa — the oldest surviving Greek arch — and a quiet hillside of ruins above the sea.' },
+      d: 'Home of Parmenides and Zeno and their school of philosophy, with the Porta Rosa, the oldest surviving Greek arch, and a quiet hillside of ruins above the sea.' },
     { n: 'Castellabate', t: 'hill town',
       d: 'A medieval village on a ridge above the coast with a wide view, made famous in Italy by the film Benvenuti al Sud. Below it, Santa Maria has one of the best beaches in the park.' },
     { n: 'The Grotte di Castelcivita', t: 'inland',
@@ -1080,7 +1080,7 @@ const IT_GUIDE = {
   ],
   when: 'June and September for the sea, spring and autumn for the mountains. July and August bring Italian families to the coast but the interior stays empty.',
   stay: 'Three or four nights, with a car. This is a place to drift around rather than tick off.',
-  move: 'A car is effectively essential — the park is large and public transport is thin. The coastal train serves a few towns.',
+  move: 'A car is effectively essential: the park is large and public transport is thin. The coastal train serves a few towns.',
   eat: 'The Mediterranean diet in its original form: ceci and fagioli di Controne, alici di menaica (anchovies caught by a traditional net), cacioricotta, figs. White Fiano and Aglianico from the hills.'
 },
 
@@ -1088,14 +1088,14 @@ const IT_GUIDE = {
 'LAZ-tivoli': {
   intro: [
     'Two of the greatest gardens in Europe sit a few kilometres apart in a hill town thirty kilometres east of Rome, separated by fourteen centuries and built from the same impulse: a very powerful man with more money than occupation deciding to make somewhere to withdraw to.',
-    'Hadrian built his villa on the plain below between 118 and 138 AD, and it is not a house but a small city — 120 hectares of pools, libraries, baths, theatres and a colonnaded canal, assembled as a kind of architectural anthology of the places he had seen while governing the empire. Only about a third has been excavated.',
+    'Hadrian built his villa on the plain below between 118 and 138 AD, and it is not a house but a small city: 120 hectares of pools, libraries, baths, theatres and a colonnaded canal, assembled as a kind of architectural anthology of the places he had seen while governing the empire. Only about a third has been excavated.',
     'Cardinal Ippolito d’Este, passed over for the papacy in 1550, consoled himself by diverting a river into the hillside above the town and building five hundred fountains that run entirely on gravity, with no pumps then and none now.'
   ],
   see: [
     { n: 'Villa d’Este', t: 'in the town, allow 2 hours',
       d: 'The garden descends in terraces, and the hydraulics are the astonishment: the Avenue of a Hundred Fountains, the Oval Fountain you can walk behind, and the Fountain of the Organ, which plays music using nothing but falling water and compressed air. It performs every two hours.' },
     { n: 'Hadrian’s Villa', t: 'on the plain, allow 3 hours',
-      d: 'Enormous and sparsely signposted, which is part of the pleasure. The Maritime Theatre — a circular island villa inside a moat, reached by swing bridges, where the emperor went to be alone — is the most human thing in Roman architecture.' },
+      d: 'Enormous and sparsely signposted, which is part of the pleasure. The Maritime Theatre: a circular island villa inside a moat, reached by swing bridges, where the emperor went to be alone: is the most human thing in Roman architecture.' },
     { n: 'The Canopus', t: 'at the villa',
       d: 'A long reflecting pool lined with caryatids and crocodiles, ending in a half-domed dining grotto, built to recall a canal in Egypt where Hadrian’s lover Antinous drowned.' },
     { n: 'Villa Gregoriana', t: 'below the town',
@@ -1121,11 +1121,11 @@ const IT_GUIDE = {
     { n: 'The Baths of Neptune',
       d: 'Black and white floor mosaics of Neptune driving sea-horses, seen from a terrace above, with the palaestra and the service corridors beside them.' },
     { n: 'The theatre and the Square of the Corporations',
-      d: 'Behind the theatre, a colonnaded square where some seventy shipping firms had offices, each with a mosaic in front showing its trade and home port — Alexandria, Carthage, Narbonne. An ancient trade fair, preserved as a floor.' },
+      d: 'Behind the theatre, a colonnaded square where some seventy shipping firms had offices, each with a mosaic in front showing its trade and home port: Alexandria, Carthage, Narbonne. An ancient trade fair, preserved as a floor.' },
     { n: 'The Thermopolium', t: 'Via di Diana',
       d: 'A Roman bar, with its marble counter, a painted menu board, shelves and a small courtyard. The most immediately legible building on the site.' },
     { n: 'The insulae',
-      d: 'Multi-storey apartment blocks with staircases, balconies and shared courtyards — the housing most Romans actually lived in, which Pompeii barely shows.' },
+      d: 'Multi-storey apartment blocks with staircases, balconies and shared courtyards: the housing most Romans actually lived in, which Pompeii barely shows.' },
     { n: 'The Forum Baths and the public latrine',
       d: 'Twenty marble seats around three walls with a water channel running in front for the sponge. No partitions. Roman sanitation was communal in a way that takes a moment to absorb.' }
   ],
@@ -1137,7 +1137,7 @@ const IT_GUIDE = {
 
 'LAZ-civita-di-bagnoregio': {
   intro: [
-    'Civita stands on an isolated pinnacle of volcanic tufa above a valley of eroding clay badlands, reached by a single concrete footbridge three hundred metres long. It was founded by the Etruscans 2,500 years ago, and it is falling down — the cliffs beneath it shed material continuously, and buildings have gone over the edge within living memory.',
+    'Civita stands on an isolated pinnacle of volcanic tufa above a valley of eroding clay badlands, reached by a single concrete footbridge three hundred metres long. It was founded by the Etruscans 2,500 years ago, and it is falling down: the cliffs beneath it shed material continuously, and buildings have gone over the edge within living memory.',
     'The Italian name for it is la città che muore, the dying city. That is not marketing. The population is in single figures in winter. The valley around it is a geological process rather than a landscape: soft clay undercutting hard volcanic rock, which collapses in blocks.',
     'It takes an hour to walk around and most of that is spent looking outwards. There is a small entrance fee, which was introduced to fund stabilisation work and has made the town solvent for the first time in centuries.'
   ],
@@ -1165,7 +1165,7 @@ const IT_GUIDE = {
   intro: [
     'Sperlonga is a whitewashed town on a headland halfway between Rome and Naples, with long sand beaches on either side and almost no foreign visitors. Italians have known about it for decades; it has twice been named one of the country’s prettiest villages and it has a Blue Flag for the water.',
     'The old town is a tangle of lime-washed alleys, arches and staircases on the rock, deliberately confusing because it was built that way against Saracen raids. Cars stop at the bottom.',
-    'Underneath the headland is the surprise. Tiberius had a seaside villa here with a natural cave as its dining room, and in 1957 road builders found it filled with the shattered remains of four colossal marble groups showing scenes from the Odyssey — thousands of fragments, since reassembled, now in a museum on the spot.'
+    'Underneath the headland is the surprise. Tiberius had a seaside villa here with a natural cave as its dining room, and in 1957 road builders found it filled with the shattered remains of four colossal marble groups showing scenes from the Odyssey: thousands of fragments, since reassembled, now in a museum on the spot.'
   ],
   see: [
     { n: 'The Villa of Tiberius and the grotto', t: 'at the south end',
@@ -1182,24 +1182,24 @@ const IT_GUIDE = {
   when: 'June and September. July and August are full of Roman families and the beach clubs are at capacity. The sea is warm enough to swim from June to October.',
   stay: 'Two or three nights as a beach stop. It also works as an overnight break on the drive between Rome and Naples.',
   move: 'Train to Fondi-Sperlonga then a bus, or drive. Parking in the upper town is very limited; use the lots below and walk up.',
-  eat: 'Seafood, and the local tiella di Gaeta — a sealed double-crust pie filled with octopus or escarole, from the next town along.'
+  eat: 'Seafood, and the local tiella di Gaeta: a sealed double-crust pie filled with octopus or escarole, from the next town along.'
 },
 
 'LAZ-tarquinia': {
   intro: [
     'The Etruscans left very little standing architecture, because they built in wood and mud brick, and almost no literature, because the Romans did not preserve it. What they left is tombs, and the best of those are here: several thousand cut into the rock of the Monterozzi plateau, of which around two hundred are painted.',
-    'The paintings are the only substantial body of pre-Roman figurative wall painting in the Mediterranean outside Greece, and they are startlingly cheerful. Dancers, musicians, acrobats, diving figures, banquets with women reclining alongside men — which scandalised Greek observers and tells you something about how Etruscan society differed.',
+    'The paintings are the only substantial body of pre-Roman figurative wall painting in the Mediterranean outside Greece, and they are startlingly cheerful. Dancers, musicians, acrobats, diving figures, banquets with women reclining alongside men, which scandalised Greek observers and tells you something about how Etruscan society differed.',
     'They survive because they were sealed. Each tomb is a small chamber down a steep flight of steps, now behind climate-controlled glass with lights on a timer, so you descend, press a button, and look into a room painted 2,500 years ago.'
   ],
   see: [
     { n: 'The Tomb of the Leopards', t: 'about 470 BC',
       d: 'A banquet scene with musicians and two leopards on the pediment, the colours still strong. The most reproduced Etruscan painting there is.' },
     { n: 'The Tomb of the Hunting and Fishing',
-      d: 'A sea full of birds, dolphins and a small figure diving from a rock — a landscape painted for its own sake, which is very rare this early.' },
+      d: 'A sea full of birds, dolphins and a small figure diving from a rock: a landscape painted for its own sake, which is very rare this early.' },
     { n: 'The Tomb of the Augurs',
       d: 'Wrestlers, a masked figure setting a dog on a hooded man, and mourners. One of the earliest and oddest.' },
     { n: 'The National Museum', t: 'Palazzo Vitelleschi, in town',
-      d: 'Sarcophagi, Greek vases traded into Etruria, and above all the winged horses — a terracotta pediment group from the 4th century BC that is the finest Etruscan sculpture to survive.' },
+      d: 'Sarcophagi, Greek vases traded into Etruria, and above all the winged horses: a terracotta pediment group from the 4th century BC that is the finest Etruscan sculpture to survive.' },
     { n: 'Cerveteri', t: '40 km south',
       d: 'The other great necropolis, and the complement to this one: instead of paintings, streets of circular tumulus tombs built like houses, so you walk through a city of the dead laid out on a grid.' },
     { n: 'The medieval town',
@@ -1214,7 +1214,7 @@ const IT_GUIDE = {
 'LAZ-ponza': {
   intro: [
     'Ponza is a crescent of volcanic rock forty kilometres off the Lazio coast, about seven kilometres long and in places a few hundred metres wide. It is the largest of the Pontine islands, it is riddled with sea caves and tunnels, and in August it is almost entirely full of Romans.',
-    'The town is a semicircle of ochre, pink and yellow houses around the harbour, built in the 18th century when the Bourbons colonised the island with settlers from Ischia. Before that it was a Roman resort and then, for a long stretch, a prison colony — Mussolini was held on neighbouring Ventotene’s sister island, and the Romans exiled inconvenient relatives here.',
+    'The town is a semicircle of ochre, pink and yellow houses around the harbour, built in the 18th century when the Bourbons colonised the island with settlers from Ischia. Before that it was a Roman resort and then, for a long stretch, a prison colony: Mussolini was held on neighbouring Ventotene’s sister island, and the Romans exiled inconvenient relatives here.',
     'There is very little to do beyond being on and in the water, which is the point. The swimming is the best in central Italy.'
   ],
   see: [
@@ -1230,14 +1230,14 @@ const IT_GUIDE = {
       d: 'The island is perforated with 1st-century BC galleries cut to link beaches and move water. Several are still in daily use as roads.' }
   ],
   when: 'June and September. July and August are extremely busy and prices roughly double; the island effectively closes from November to Easter.',
-  stay: 'Three nights minimum — the ferry crossing is long enough that a day trip wastes most of it.',
+  stay: 'Three nights minimum: the ferry crossing is long enough that a day trip wastes most of it.',
   move: 'Ferries and hydrofoils from Formia, Anzio and Terracina, between one and three hours. On the island: one bus line, scooters, and small boats. Cars are restricted in summer and useless anyway.',
   eat: 'Fish, lentils from Ventotene, and the local white wine grown on terraces. Zuppa di lenticchie and spaghetti alla ponzese.'
 },
 
 'LAZ-viterbo': {
   intro: [
-    'Viterbo was briefly more important than Rome. Popes moved here in the 13th century to escape Roman factional violence, and the papal palace built for them hosted several conclaves — including the one of 1268–71, which lasted nearly three years until the exasperated townspeople locked the cardinals in, cut their rations and took the roof off the building. The word conclave, from cum clave, with a key, comes from that episode.',
+    'Viterbo was briefly more important than Rome. Popes moved here in the 13th century to escape Roman factional violence, and the papal palace built for them hosted several conclaves, including the one of 1268–71, which lasted nearly three years until the exasperated townspeople locked the cardinals in, cut their rations and took the roof off the building. The word conclave, from cum clave, with a key, comes from that episode.',
     'The medieval quarter of San Pellegrino is the best preserved in Lazio: dark peperino stone, external staircases, covered arches across the lanes, and almost no modern intrusion. It is a working neighbourhood rather than a preserved one.',
     'The other reason to come is underfoot. Viterbo sits on a geothermal field, and there are free open-air sulphur pools in the fields outside the walls, steaming at around 55°C at source and used continuously since Roman times.'
   ],
@@ -1256,14 +1256,14 @@ const IT_GUIDE = {
       d: 'A thirty-metre illuminated tower is carried through the dark streets on the shoulders of a hundred men. It is a UNESCO-listed event and unlike anything else.' }
   ],
   when: 'Spring and autumn. The thermal pools are at their best in cold weather, which makes winter a genuine option here.',
-  stay: 'One or two nights, and a good base for northern Lazio — Civita, Tarquinia, Bomarzo and Orvieto are all within an hour.',
+  stay: 'One or two nights, and a good base for northern Lazio: Civita, Tarquinia, Bomarzo and Orvieto are all within an hour.',
   move: 'Train from Rome takes about two hours; the car is quicker and necessary for the villas and springs.',
   eat: 'Tuscia cooking: lombrichelli pasta, acquacotta, chestnuts and hazelnuts from the Cimini hills, and freshwater fish from Lake Bolsena.'
 },
 
 'LAZ-lake-bracciano': {
   intro: [
-    'Bracciano is a near-perfect circle of deep water in a volcanic crater forty kilometres northwest of Rome, and it supplies much of the city’s drinking water. Because of that, motorboats are banned. The lake is therefore silent in a way that Garda and Como are not — sailing, windsurfing and swimming only.',
+    'Bracciano is a near-perfect circle of deep water in a volcanic crater forty kilometres northwest of Rome, and it supplies much of the city’s drinking water. Because of that, motorboats are banned. The lake is therefore silent in a way that Garda and Como are not, sailing, windsurfing and swimming only.',
     'Three small towns sit on the rim: Bracciano with its castle, Anguillara on a promontory, and Trevignano under a ruined fortress. None of them is a resort. This is where Romans come on a Sunday rather than where anyone flies to.',
     'The Castello Orsini-Odescalchi above the town is one of the best-preserved Renaissance fortresses in Italy, still privately owned, and occasionally rented for weddings conspicuous enough to make the papers.'
   ],
@@ -1282,7 +1282,7 @@ const IT_GUIDE = {
   when: 'May, June and September for swimming. Sundays are busy with Romans; weekdays are empty.',
   stay: 'A day trip from Rome, or a night if you want an evening on the water.',
   move: 'Train from Roma Ostiense to Bracciano in about an hour. A car helps for the smaller towns and for Martignano.',
-  eat: 'Freshwater fish — coregone, perch, eel — which is unusual in Lazio and done properly in the lakeside places at Trevignano.'
+  eat: 'Freshwater fish (coregone, perch, eel) which is unusual in Lazio and done properly in the lakeside places at Trevignano.'
 },
 
 'LAZ-castelli-romani': {
@@ -1314,7 +1314,7 @@ const IT_GUIDE = {
 'LAZ-gaeta': {
   intro: [
     'Gaeta occupies a promontory halfway between Rome and Naples, with a medieval quarter stacked below a hilltop castle and a long curve of sand to the north. It was an independent duchy in the early Middle Ages, then a fortress that held out in several sieges, and for a long time a naval base, which is why the headland is still partly military.',
-    'The mountain behind the old town is split by three enormous fissures running from the summit down to the sea. The medieval explanation was that the rock tore open at the moment of the Crucifixion, and a sanctuary — the Montagna Spaccata — is built across one of them, with a chapel wedged in the gap above the water.',
+    'The mountain behind the old town is split by three enormous fissures running from the summit down to the sea. The medieval explanation was that the rock tore open at the moment of the Crucifixion, and a sanctuary, the Montagna Spaccata, is built across one of them, with a chapel wedged in the gap above the water.',
     'It is a working town rather than a resort, which keeps the prices sane, and the Serapo beach is among the best sand on this coast.'
   ],
   see: [
@@ -1332,7 +1332,7 @@ const IT_GUIDE = {
   when: 'June and September. The town works year-round because it is not purely seasonal.',
   stay: 'Two nights, or a stop on the Rome–Naples drive.',
   move: 'Train to Formia then a short bus, or drive. The old town is walkable; the beaches are a bus ride apart.',
-  eat: 'Tiella di Gaeta, a sealed double-crust pie with octopus, escarole or anchovies — the local street food and genuinely good. Also Gaeta olives, which are the small purple ones.'
+  eat: 'Tiella di Gaeta, a sealed double-crust pie with octopus, escarole or anchovies: the local street food and genuinely good. Also Gaeta olives, which are the small purple ones.'
 },
 
 /* ===================== TUSCANY (rest) ===================== */
@@ -1346,27 +1346,27 @@ const IT_GUIDE = {
     { n: 'Cycling the walls', t: 'an hour, bikes everywhere',
       d: 'Flat, shaded, and the single best thing in Lucca. Rental shops cluster at Porta Santa Maria and charge a few euros an hour.' },
     { n: 'Piazza dell’Anfiteatro',
-      d: 'A closed oval piazza whose shape is the Roman amphitheatre it was built on top of — the arena became a square and the seating became houses. Enter through one of four low archways.' },
+      d: 'A closed oval piazza whose shape is the Roman amphitheatre it was built on top of: the arena became a square and the seating became houses. Enter through one of four low archways.' },
     { n: 'San Michele in Foro',
       d: 'A facade of four tiers of carved colonnettes, no two columns alike, far taller than the church behind it because the money ran out before the nave was raised to match.' },
     { n: 'The Duomo and the Volto Santo',
-      d: 'San Martino holds a wooden crucifix said to have been carved by Nicodemus and finished by angels, and Jacopo della Quercia’s tomb of Ilaria del Carretto — a sleeping woman with a dog at her feet, and one of the loveliest things in Tuscany.' },
+      d: 'San Martino holds a wooden crucifix said to have been carved by Nicodemus and finished by angels, and Jacopo della Quercia’s tomb of Ilaria del Carretto: a sleeping woman with a dog at her feet, and one of the loveliest things in Tuscany.' },
     { n: 'Torre Guinigi', t: '230 steps',
       d: 'A medieval tower with seven holm oaks growing out of the top, planted in a roof garden in the 14th century. The view back down over the town is the one worth having.' },
     { n: 'Villa Reale and the villa circuit', t: 'outside the walls',
-      d: 'Lucchese merchants built summer villas in the hills north of town, several with elaborate gardens open to visitors — Torrigiani and Reale at Marlia are the best.' },
+      d: 'Lucchese merchants built summer villas in the hills north of town, several with elaborate gardens open to visitors: Torrigiani and Reale at Marlia are the best.' },
     { n: 'Puccini’s birthplace and the festival', t: 'Torre del Lago in summer',
       d: 'The house in town is a small museum. Twenty minutes away at Torre del Lago, operas are staged in an open-air theatre beside the lake he wrote them on.' }
   ],
   when: 'April to June and September to October. Lucca is comfortable year-round and genuinely pleasant in winter, when the town belongs to its residents again.',
-  stay: 'Two nights. It is also the most restful base in Tuscany — Pisa is twenty-five minutes by train, Florence eighty.',
+  stay: 'Two nights. It is also the most restful base in Tuscany: Pisa is twenty-five minutes by train, Florence eighty.',
   move: 'Walk or cycle; the centre is flat and effectively closed to cars. The station is just outside the walls.',
   eat: 'Tordelli lucchesi (meat-filled pasta with ragù), farro soup, buccellato (a sweet aniseed and raisin bread), and the olive oil from the surrounding hills, which is among the best in Italy.'
 },
 
 'TOS-san-gimignano': {
   intro: [
-    'Fourteen tower-houses survive on a ridge in the Val d’Elsa, out of seventy-two that once stood. They were built between the 12th and 14th centuries by rival families as a straightforward competition in height and defensibility — a family’s standing was legible from a mile away — and the town council eventually had to legislate a maximum.',
+    'Fourteen tower-houses survive on a ridge in the Val d’Elsa, out of seventy-two that once stood. They were built between the 12th and 14th centuries by rival families as a straightforward competition in height and defensibility, a family’s standing was legible from a mile away, and the town council eventually had to legislate a maximum.',
     'San Gimignano got rich on saffron and on the pilgrim traffic along the Via Francigena, then the plague of 1348 killed more than half the population and the town submitted to Florence. Like Siena, it stopped building, which is why it still looks like this.',
     'It is extremely busy between ten and five. The towers are visible from thirty kilometres away and every coach in Tuscany stops here. Stay the night and the difference is total: by seven in the evening the lanes are empty and the town is genuinely medieval again.'
   ],
@@ -1376,7 +1376,7 @@ const IT_GUIDE = {
     { n: 'The Collegiata frescoes', t: 'small ticket',
       d: 'The entire interior is painted: Old Testament down one wall, New Testament down the other, and a Last Judgement over the door with a remarkably energetic hell. Fourteenth-century and mostly intact.' },
     { n: 'Sant’Agostino', t: 'free, quiet end of town',
-      d: 'Benozzo Gozzoli’s cycle on the life of St Augustine around the choir — seventeen scenes, bright, narrative and almost always empty, which the Collegiata never is.' },
+      d: 'Benozzo Gozzoli’s cycle on the life of St Augustine around the choir: seventeen scenes, bright, narrative and almost always empty, which the Collegiata never is.' },
     { n: 'Piazza della Cisterna',
       d: 'A triangular brick-paved square sloping around a 13th-century well, ringed by towers. The best place to sit, and the gelato on it has won world championships, which it does not let you forget.' },
     { n: 'Vernaccia di San Gimignano', t: 'the wine museum, free',
@@ -1392,7 +1392,7 @@ const IT_GUIDE = {
 
 'TOS-chianti': {
   intro: [
-    'Chianti is the hill country between Florence and Siena, and Chianti Classico — the original zone, marked by a black rooster on the bottle — is a defined area of about 70,000 hectares between the two cities. It was delimited in 1716 by the Grand Duke of Tuscany, making it one of the oldest protected wine regions in the world.',
+    'Chianti is the hill country between Florence and Siena, and Chianti Classico (the original zone, marked by a black rooster on the bottle) is a defined area of about 70,000 hectares between the two cities. It was delimited in 1716 by the Grand Duke of Tuscany, making it one of the oldest protected wine regions in the world.',
     'The landscape is the one people picture when they say Tuscany: sangiovese vines on terraces, olive groves, stone farmhouses, holm oak woods on the higher ground, and cypress-lined drives. Unlike the Val d’Orcia further south it is wooded and enclosed rather than open, so the views come in glimpses.',
     'The road to drive is the SR222, the Chiantigiana, which runs the length of the zone from Florence to Siena through Greve, Panzano, Castellina and Radda. It takes an hour without stopping and most of a day if you stop properly.'
   ],
@@ -1446,13 +1446,13 @@ const IT_GUIDE = {
 
 'TOS-elba': {
   intro: [
-    'Elba is the third largest Italian island and the largest in the Tuscan archipelago: 224 square kilometres, with a mountain of over a thousand metres in the west and about 150 kilometres of coast. It has iron in it, which the Etruscans and Romans mined, and which was still being extracted until the 1980s — some of the beaches are dark with it.',
+    'Elba is the third largest Italian island and the largest in the Tuscan archipelago: 224 square kilometres, with a mountain of over a thousand metres in the west and about 150 kilometres of coast. It has iron in it, which the Etruscans and Romans mined, and which was still being extracted until the 1980s: some of the beaches are dark with it.',
     'Napoleon was given sovereignty over the island in 1814 after his first abdication and ruled it for 300 days, during which he reorganised the administration, built roads, reformed the mines and then left. Both his residences are museums.',
     'It is largely an Italian and German holiday island rather than an international one, which keeps it unpretentious. There are around seventy beaches, from long sandy bays to single-cove scrambles, and the water is clear enough that it is a serious diving destination.'
   ],
   see: [
     { n: 'Villa dei Mulini and Villa San Martino', t: 'Portoferraio',
-      d: 'Napoleon’s town house above the harbour and his country retreat inland. Small, intimate, and oddly moving — the library, the campaign bed, the gardens he laid out in ten months.' },
+      d: 'Napoleon’s town house above the harbour and his country retreat inland. Small, intimate, and oddly moving: the library, the campaign bed, the gardens he laid out in ten months.' },
     { n: 'Monte Capanne', t: 'cable car from Marciana',
       d: '1,019 metres, reached in open standing baskets that carry two people each. On a clear day you see Corsica, the whole archipelago and sometimes the Alps.' },
     { n: 'The beaches', t: 'take your pick',
@@ -1468,13 +1468,13 @@ const IT_GUIDE = {
   ],
   when: 'May, June and September. July and August are full of Italian and German families and the ferries book out for cars. The island largely closes from November to March.',
   stay: 'Four to seven nights. Elba is big enough that day trips do not work and rushing it is pointless.',
-  move: 'Ferry from Piombino to Portoferraio, one hour. A car or scooter on the island is close to essential — buses exist but are infrequent and the island is mountainous.',
+  move: 'Ferry from Piombino to Portoferraio, one hour. A car or scooter on the island is close to essential: buses exist but are infrequent and the island is mountainous.',
   eat: 'Fish, obviously, but also gurguglione (a stewed vegetable dish), schiaccia briaca (a dense dried-fruit cake soaked in Aleatico), and the island’s sweet Aleatico passito.'
 },
 
 'TOS-pienza': {
   intro: [
-    'Pienza exists because a pope was born here. Aeneas Silvius Piccolomini, elected Pius II in 1458, decided to rebuild his home village of Corsignano as a model Renaissance town and gave the job to Bernardo Rossellino. The work took three years, the pope died two years later, and nothing much was built afterwards — which is why it survives as a single coherent idea.',
+    'Pienza exists because a pope was born here. Aeneas Silvius Piccolomini, elected Pius II in 1458, decided to rebuild his home village of Corsignano as a model Renaissance town and gave the job to Bernardo Rossellino. The work took three years, the pope died two years later, and nothing much was built afterwards, which is why it survives as a single coherent idea.',
     'The idea was humanist town planning: a trapezoidal square that widens towards the cathedral to exaggerate its apparent size, buildings of matched height, and a palace with a triple loggia opening onto the Val d’Orcia so that the landscape itself becomes part of the architecture. It is the first planned Renaissance town centre in Europe.',
     'The whole thing takes an hour to see. It is also, for reasons that have nothing to do with the pope, the centre of pecorino production in Tuscany, and the smell of sheep cheese in the shops is overwhelming.'
   ],
@@ -1526,13 +1526,13 @@ const IT_GUIDE = {
 
 'TOS-volterra': {
   intro: [
-    'Volterra sits on a windy plateau 530 metres up, surrounded by eroding clay badlands called balze that have been eating the hill for centuries — a stretch of the Etruscan necropolis and a medieval abbey have already gone over the edge. The town has been continuously inhabited for about 3,000 years and is visibly older than most of Tuscany.',
+    'Volterra sits on a windy plateau 530 metres up, surrounded by eroding clay badlands called balze that have been eating the hill for centuries: a stretch of the Etruscan necropolis and a medieval abbey have already gone over the edge. The town has been continuously inhabited for about 3,000 years and is visibly older than most of Tuscany.',
     'It was Velathri, one of the twelve cities of the Etruscan league, and the surviving walls of that period run for seven kilometres, far outside the much smaller medieval circuit. The Porta all’Arco still has three worn basalt heads above it from the 4th century BC.',
     'Alabaster is the other constant. The soft translucent stone is quarried nearby and has been carved here since the Etruscans; there are still workshops on the main streets where it is turned and cut by hand.'
   ],
   see: [
     { n: 'The Guarnacci Etruscan Museum',
-      d: 'One of the oldest public museums in Europe and a vast holding of alabaster funerary urns, each with a reclining figure on the lid. The Ombra della Sera — an impossibly elongated bronze votive figure that looks like a Giacometti made 2,400 years earlier — is the piece everyone comes for.' },
+      d: 'One of the oldest public museums in Europe and a vast holding of alabaster funerary urns, each with a reclining figure on the lid. The Ombra della Sera: an impossibly elongated bronze votive figure that looks like a Giacometti made 2,400 years earlier: is the piece everyone comes for.' },
     { n: 'The Roman theatre', t: 'best seen from above, free',
       d: 'A well-preserved 1st-century BC theatre with its stage buildings and later baths. The viewpoint on Via Lungo le Mura looks straight down into it and costs nothing.' },
     { n: 'Porta all’Arco',
@@ -1540,7 +1540,7 @@ const IT_GUIDE = {
     { n: 'The alabaster workshops',
       d: 'Several on Via Porta all’Arco and around, with the lathes running. The Ecomuseo dell’Alabastro explains the quarrying and the trade.' },
     { n: 'The Pinacoteca', t: 'for one painting',
-      d: 'Rosso Fiorentino’s Deposition of 1521 — acid greens and pinks, weightless figures on ladders, one of the strangest and best Mannerist paintings anywhere.' },
+      d: 'Rosso Fiorentino’s Deposition of 1521: acid greens and pinks, weightless figures on ladders, one of the strangest and best Mannerist paintings anywhere.' },
     { n: 'The Balze', t: '20 minutes’ walk northwest',
       d: 'The erosion cliffs, with the ruins of the Badia Camaldolese perched on the edge waiting to fall. Bleak and genuinely impressive.' }
   ],
@@ -1573,7 +1573,7 @@ const IT_GUIDE = {
   when: 'Any time. The antiques fair is the first Sunday of the month and the Saturday before. Summer is hot but the city is not overrun.',
   stay: 'One or two days. An hour from Florence by train, and a good base for Cortona and the Casentino.',
   move: 'Walk; the centre climbs from the station to the cathedral. Trains to Florence and Perugia.',
-  eat: 'Tuscan with an eastern accent: acquacotta, grifi (veal cheek), ribollita, and Chianini beef from the Valdichiana — the breed the bistecca is properly made from.'
+  eat: 'Tuscan with an eastern accent: acquacotta, grifi (veal cheek), ribollita, and Chianini beef from the Valdichiana: the breed the bistecca is properly made from.'
 },
 
 'TOS-cortona': {
@@ -1584,7 +1584,7 @@ const IT_GUIDE = {
   ],
   see: [
     { n: 'MAEC', t: 'the Etruscan museum',
-      d: 'The lampadario, a 58-kilogram bronze chandelier of around 400 BC, plus the Tabula Cortonensis — a bronze legal document in Etruscan that is one of the longest texts in the language we have.' },
+      d: 'The lampadario, a 58-kilogram bronze chandelier of around 400 BC, plus the Tabula Cortonensis: a bronze legal document in Etruscan that is one of the longest texts in the language we have.' },
     { n: 'The Diocesan Museum', t: 'for the Annunciation',
       d: 'Fra Angelico’s Annunciation of about 1434, painted while he was living in the convent here. Among the loveliest paintings of the subject, and almost nobody is in the room.' },
     { n: 'Piazza della Repubblica and the steps',
@@ -1598,14 +1598,14 @@ const IT_GUIDE = {
   ],
   when: 'Spring and autumn. Cortona is steep and the summer sun is direct. The town is lively in July for the Tuscan Sun Festival.',
   stay: 'One or two nights, and a good base for Arezzo, Trasimeno and Perugia, which is forty minutes away.',
-  move: 'Train to Camucia at the bottom of the hill, then a bus up — walking up is twenty-five minutes and steep. In town, expect stairs.',
+  move: 'Train to Camucia at the bottom of the hill, then a bus up, walking up is twenty-five minutes and steep. In town, expect stairs.',
   eat: 'Chianina beef, pici, wild boar, and the Valdichiana’s pork. The Cortona DOC makes a notable syrah, which is unusual for Tuscany.'
 },
 
 'TOS-saturnia': {
   intro: [
     'Sulphurous water surfaces at Saturnia at a constant 37.5 degrees, at a rate of around 500 litres a second, and falls down a staircase of white travertine terraces that the water has built itself over millennia. It is free, open at all hours, and has no gate, no attendant and no ticket.',
-    'The Cascate del Mulino is the famous stretch, below an old mill. The pools are shallow, the stone is slippery, and the water smells strongly of rotten eggs because of the hydrogen sulphide — which is also, along with the sulphates and bicarbonate, what people come for.',
+    'The Cascate del Mulino is the famous stretch, below an old mill. The pools are shallow, the stone is slippery, and the water smells strongly of rotten eggs because of the hydrogen sulphide, which is also, along with the sulphates and bicarbonate, what people come for.',
     'There is also a proper spa hotel upstream with the same water in landscaped pools and a ticket price to match. The free falls are the better experience; go very early, very late, or at night, when they are at their best and least crowded.'
   ],
   see: [
@@ -1622,7 +1622,7 @@ const IT_GUIDE = {
     { n: 'Sovana and Sorano', t: 'nearby',
       d: 'A tiny Romanesque village with Etruscan rock tombs in the woods below, and a fortified town on a cliff opposite.' }
   ],
-  when: 'Autumn to spring, genuinely — the hot water is far better in cold weather, and summer brings both crowds and the discomfort of 37-degree water in 35-degree air.',
+  when: 'Autumn to spring, genuinely: the hot water is far better in cold weather, and summer brings both crowds and the discomfort of 37-degree water in 35-degree air.',
   stay: 'A night or two, to do the falls at dawn and after dark. The Maremma around it deserves a few days.',
   move: 'Car, essential. The falls have a free car park; arrive early at weekends. Leave nothing visible in the vehicle.',
   eat: 'Maremma cooking: acquacotta, wild boar, tortello maremmano, and Morellino di Scansano, the local sangiovese.'
@@ -1632,13 +1632,13 @@ const IT_GUIDE = {
   intro: [
     'The Apuan Alps behind Carrara look snow-covered all year, and they are not. The white is marble, exposed by two thousand years of quarrying, and the mountains have been cut into so comprehensively that entire peaks have changed shape. Over a thousand quarries have operated here; around a hundred still do.',
     'The stone is statuario, a nearly pure white calcite with a fine even grain, and it is the best sculptural marble in the world. Michelangelo came here personally to choose blocks and spent months at a time in the quarries; the David, the Pietà and the Moses are all Carrara marble.',
-    'It is an industrial landscape rather than a pretty one, and that is its force. The scale of the cutting, the terraces of waste, the lorries on hairpins with forty-tonne blocks — it is closer to a mining region than a Tuscan hill town, and far more interesting than the town below.'
+    'It is an industrial landscape rather than a pretty one, and that is its force. The scale of the cutting, the terraces of waste, the lorries on hairpins with forty-tonne blocks: it is closer to a mining region than a Tuscan hill town, and far more interesting than the town below.'
   ],
   see: [
     { n: 'The Fantiscritti quarries', t: 'guided, by jeep or bus',
       d: 'Tours go inside a working underground quarry, into chambers the size of cathedrals cut out of the mountain with diamond wire. Cold, loud and extraordinary. Book ahead in summer.' },
     { n: 'Colonnata', t: 'a village in the quarries',
-      d: 'Reached by a road through the cutting, and famous for lardo di Colonnata — pork back fat cured in marble basins with herbs for six months. It is a quarrymen’s food and it is very good.' },
+      d: 'Reached by a road through the cutting, and famous for lardo di Colonnata: pork back fat cured in marble basins with herbs for six months. It is a quarrymen’s food and it is very good.' },
     { n: 'The Cava Museo and the marble road',
       d: 'An open-air display of quarrying tools and techniques across the centuries, beside the old railway viaducts that carried the stone down.' },
     { n: 'The Duomo of Carrara',
@@ -1648,7 +1648,7 @@ const IT_GUIDE = {
     { n: 'The Apuan ridges', t: 'walking',
       d: 'Above the quarries the range is a regional park with sharp limestone ridges, caves and long views to the sea. Monte Forato has a natural arch through it.' }
   ],
-  when: 'Spring to autumn for quarry tours, which do not run in bad weather. The quarries are cold year-round — bring a jacket whatever the season.',
+  when: 'Spring to autumn for quarry tours, which do not run in bad weather. The quarries are cold year-round, bring a jacket whatever the season.',
   stay: 'A day. Easily combined with Lucca or the Versilia coast, both half an hour away.',
   move: 'Car, or tours leaving from Carrara. The quarry roads are not for casual driving.',
   eat: 'Lardo di Colonnata on hot bread, testaroli, and the fish of the nearby coast.'
@@ -1657,14 +1657,14 @@ const IT_GUIDE = {
 'TOS-maremma': {
   intro: [
     'The Maremma is the coastal plain and hill country of southwest Tuscany, and until the 20th century it was malarial swamp that nobody could live in year-round. It was drained over a century and a half of public works finishing in the 1950s, which is why it has no medieval coastal cities and why it still feels empty.',
-    'What it has instead is space: umbrella pine forest, long undeveloped beaches, scrubland, and the butteri — mounted cattle herders working Maremmana longhorns, a tradition that predates and outlasted the American cowboy, and which still exists in small numbers.',
+    'What it has instead is space: umbrella pine forest, long undeveloped beaches, scrubland, and the butteri: mounted cattle herders working Maremmana longhorns, a tradition that predates and outlasted the American cowboy, and which still exists in small numbers.',
     'The Parco della Maremma protects twenty-five kilometres of coast between Principina and Talamone, with controlled access, limited numbers and no development at all. It is the least built-up stretch of coastline in mainland Tuscany by a wide margin.'
   ],
   see: [
     { n: 'Parco della Maremma', t: 'ticketed, numbered trails',
       d: 'Marked routes from the visitor centre at Alberese, some requiring a shuttle bus. Trail A2 climbs through the Uccellina hills past a ruined abbey to the sea; A6 reaches the beach directly. Wild boar, deer and porcupines are common.' },
     { n: 'Cala Violina', t: 'north of Follonica',
-      d: 'White quartz sand that squeaks underfoot — which is where the name comes from. Reached only on foot or by bicycle, about half an hour each way, and numbers are capped in summer.' },
+      d: 'White quartz sand that squeaks underfoot, which is where the name comes from. Reached only on foot or by bicycle, about half an hour each way, and numbers are capped in summer.' },
     { n: 'Castiglione della Pescaia',
       d: 'A medieval walled town on a hill above a working fishing harbour, with long sandy beaches either side. The most pleasant base on this coast.' },
     { n: 'Populonia', t: 'north end',
@@ -1682,7 +1682,7 @@ const IT_GUIDE = {
 
 'TOS-versilia': {
   intro: [
-    'The Versilia is twenty kilometres of flat sandy coast between the mouth of the Magra and Lake Massaciuccoli, with the Apuan Alps rising sharply a few kilometres inland — which gives it the odd combination of beach umbrellas in the foreground and marble mountains behind.',
+    'The Versilia is twenty kilometres of flat sandy coast between the mouth of the Magra and Lake Massaciuccoli, with the Apuan Alps rising sharply a few kilometres inland, which gives it the odd combination of beach umbrellas in the foreground and marble mountains behind.',
     'It has been Italy’s summer seafront since the late 19th century, and it is organised accordingly: the beach is divided into hundreds of numbered bagni, private clubs renting loungers in ranks, each with its own bar and restaurant. Free beach exists but is a minority. This arrangement is normal in Italy and a surprise to everyone else.',
     'Forte dei Marmi is the expensive end, where Milanese and Florentine families have had villas for generations; Viareggio is the larger, older, more democratic resort, with a liberty-style seafront and a Carnival that is among the biggest in Italy.'
   ],
@@ -1710,7 +1710,7 @@ const IT_GUIDE = {
 'UMB-orvieto': {
   intro: [
     'Orvieto stands on a flat-topped butte of volcanic tufa rising vertically about 150 metres out of the valley, which made it effectively impregnable and is why the Etruscans settled it and medieval popes retreated to it. The approach from the train station by funicular gives you the geology in ninety seconds.',
-    'The cathedral is the reason most people come, and specifically its facade: a huge screen of mosaic, sculpture and bronze begun in 1290 and worked on for three centuries. The marble reliefs around the lower doors — Genesis on the left, a Last Judgement on the right carved by Lorenzo Maitani around 1330 — are among the finest Gothic sculpture in Italy.',
+    'The cathedral is the reason most people come, and specifically its facade: a huge screen of mosaic, sculpture and bronze begun in 1290 and worked on for three centuries. The marble reliefs around the lower doors (Genesis on the left, a Last Judgement on the right carved by Lorenzo Maitani around 1330) are among the finest Gothic sculpture in Italy.',
     'Underneath is a second town. The tufa is soft enough to dig and the rock beneath Orvieto is honeycombed with around 1,200 excavated caves: Etruscan wells, medieval cisterns, olive presses, pigeon lofts cut into the cliff face, and wartime shelters.'
   ],
   see: [
@@ -1719,11 +1719,11 @@ const IT_GUIDE = {
     { n: 'The Chapel of San Brizio', t: 'inside the Duomo',
       d: 'Luca Signorelli’s Apocalypse cycle of 1499–1504: the Preaching of the Antichrist, the Resurrection of the Flesh, the Damned. Michelangelo studied it before painting the Last Judgement, and the debt is obvious.' },
     { n: 'Orvieto Underground', t: 'guided, 45 minutes',
-      d: 'A tour through a selection of the caves beneath the town — a medieval olive mill, Etruscan well shafts, and the columbaria cut into the cliff for raising pigeons.' },
+      d: 'A tour through a selection of the caves beneath the town: a medieval olive mill, Etruscan well shafts, and the columbaria cut into the cliff for raising pigeons.' },
     { n: 'Pozzo di San Patrizio', t: '248 steps down and up',
       d: 'A well sunk 54 metres in 1527 with two separate spiral staircases, one descending and one ascending, so that mules carrying water never met those coming down. An extraordinary piece of engineering and a hard climb back.' },
     { n: 'The Etruscan necropolis', t: 'below the cliff',
-      d: 'Crocifisso del Tufo: a grid of identical stone chamber tombs laid out in streets, each with the family name carved over the door — unusually egalitarian for the period.' },
+      d: 'Crocifisso del Tufo: a grid of identical stone chamber tombs laid out in streets, each with the family name carved over the door: unusually egalitarian for the period.' },
     { n: 'The cliff walk', t: 'the Anello della Rupe',
       d: 'A path circles the entire base of the butte, about five kilometres, showing you how improbable the town’s position actually is.' }
   ],
@@ -1735,9 +1735,9 @@ const IT_GUIDE = {
 
 'UMB-perugia': {
   intro: [
-    'Perugia is a hill capital built on an Etruscan plan, and the thing to understand about it is the vertical layering. In the 1540s Pope Paul III crushed a revolt over the salt tax and punished the city by demolishing a whole quarter of noble houses and building a fortress on top of the rubble. The Rocca Paolina was later partly demolished in turn, and what remains is a buried medieval street inside the foundations — now the route of an escalator system that carries you up through it into the centre.',
-    'Above ground it is a dense, handsome, strongly student city — two universities, one of them for foreigners, which gives it a year-round liveliness that hill towns usually lack. Corso Vannucci, the main street, functions as a stage for the evening passeggiata.',
-    'It also makes chocolate. Perugina was founded here in 1907 and the Baci — chocolate-and-hazelnut with a love note inside the wrapper — are Italian cultural furniture. The Eurochocolate festival in October closes the whole centre.'
+    'Perugia is a hill capital built on an Etruscan plan, and the thing to understand about it is the vertical layering. In the 1540s Pope Paul III crushed a revolt over the salt tax and punished the city by demolishing a whole quarter of noble houses and building a fortress on top of the rubble. The Rocca Paolina was later partly demolished in turn, and what remains is a buried medieval street inside the foundations: now the route of an escalator system that carries you up through it into the centre.',
+    'Above ground it is a dense, handsome, strongly student city: two universities, one of them for foreigners, which gives it a year-round liveliness that hill towns usually lack. Corso Vannucci, the main street, functions as a stage for the evening passeggiata.',
+    'It also makes chocolate. Perugina was founded here in 1907 and the Baci, chocolate-and-hazelnut with a love note inside the wrapper, are Italian cultural furniture. The Eurochocolate festival in October closes the whole centre.'
   ],
   see: [
     { n: 'The Rocca Paolina', t: 'free, the escalators',
@@ -1756,7 +1756,7 @@ const IT_GUIDE = {
       d: 'A museum and a viewing gallery over the production line, with tasting. Children find it considerably more interesting than the Galleria Nazionale.' }
   ],
   when: 'Spring and autumn. Umbria Jazz in July and Eurochocolate in October both fill the city. The university year keeps it alive from October to May.',
-  stay: 'Two days, and an excellent base — Assisi is twenty-five minutes, Gubbio an hour, Orvieto ninety minutes.',
+  stay: 'Two days, and an excellent base: Assisi is twenty-five minutes, Gubbio an hour, Orvieto ninety minutes.',
   move: 'The minimetro and the Rocca Paolina escalators get you up the hill; the centre is then walkable and steep.',
   eat: 'Torta al testo (a flatbread split and filled), strangozzi, wild boar, Norcia pork products, and black truffle. Chocolate everywhere.'
 },
@@ -1769,7 +1769,7 @@ const IT_GUIDE = {
   ],
   see: [
     { n: 'The Ponte delle Torri', t: 'free, check access',
-      d: 'A footbridge across the gorge to the wooded slope of Monteluco, with a drop of eighty metres either side. It has been closed for structural work at times since the 2016 earthquakes — check locally.' },
+      d: 'A footbridge across the gorge to the wooded slope of Monteluco, with a drop of eighty metres either side. It has been closed for structural work at times since the 2016 earthquakes: check locally.' },
     { n: 'The Duomo',
       d: 'A Romanesque facade with a rose window and gold mosaic on a sloping square that functions as the festival’s main stage. Inside, Filippo Lippi’s apse frescoes, finished by his workshop after he died here in 1469; his tomb is in the south transept.' },
     { n: 'The Rocca Albornoziana',
@@ -1789,7 +1789,7 @@ const IT_GUIDE = {
 
 'UMB-gubbio': {
   intro: [
-    'Gubbio is grey. It is built of the local limestone, stacked up the side of Monte Ingino in terraces connected by steep lanes, and it is one of the least altered medieval towns in Italy — a walk through it is startlingly close to a 14th-century experience, partly because it is far enough off the main routes that nobody modernised it.',
+    'Gubbio is grey. It is built of the local limestone, stacked up the side of Monte Ingino in terraces connected by steep lanes, and it is one of the least altered medieval towns in Italy: a walk through it is startlingly close to a 14th-century experience, partly because it is far enough off the main routes that nobody modernised it.',
     'Its great monument is the Palazzo dei Consoli, a vast Gothic civic palace raised on an artificial platform with a single enormous hall inside. It holds the Eugubine Tables: seven bronze tablets from the 3rd to 1st centuries BC inscribed with ritual instructions in Umbrian, the longest surviving text in any ancient Italic language other than Latin.',
     'Gubbio is also where St Francis is said to have negotiated with the wolf that was terrorising the town, persuading it to stop killing people in exchange for being fed. The church of San Francesco della Pace claims the wolf’s burial stone.'
   ],
@@ -1816,7 +1816,7 @@ const IT_GUIDE = {
 'UMB-marmore-falls': {
   intro: [
     'The Cascata delle Marmore is 165 metres in three drops and it is entirely artificial, built by the Romans in 271 BC. The Velino river fed a marsh above Terni that bred malaria, and the consul Manius Curius Dentatus had a channel cut through the ridge to drop the water into the Nera valley below.',
-    'That created a different problem — flooding downstream — and the falls were re-engineered repeatedly over the next two thousand years, by popes and architects including Antonio da Sangallo the Younger. Since the 1920s the water has driven a hydroelectric station.',
+    'That created a different problem, flooding downstream, and the falls were re-engineered repeatedly over the next two thousand years, by popes and architects including Antonio da Sangallo the Younger. Since the 1920s the water has driven a hydroelectric station.',
     'Which means the falls are switched on and off to a published timetable. For most of the day the cliff is nearly dry; at the appointed hour a siren sounds and the full flow is released, and the change over about two minutes is the actual spectacle.'
   ],
   see: [
@@ -1825,7 +1825,7 @@ const IT_GUIDE = {
     { n: 'The Lovers’ Balcony', t: 'lower belvedere',
       d: 'A platform directly beneath the main drop where you get thoroughly wet. The closest you can stand to the full flow.' },
     { n: 'Path 1 to the upper belvedere', t: '45 minutes, steep',
-      d: 'Climbs beside the falls from the lower entrance to the top, passing the Speleological Balcony — a tunnel cut through the rock that emerges behind the water.' },
+      d: 'Climbs beside the falls from the lower entrance to the top, passing the Speleological Balcony: a tunnel cut through the rock that emerges behind the water.' },
     { n: 'The upper belvedere', t: 'Marmore village',
       d: 'The view from above and along the whole drop, with the Nera valley beyond. There is a separate entrance here, and a shuttle between the two levels.' },
     { n: 'Rafting on the Nera', t: 'below the falls',
@@ -1841,8 +1841,8 @@ const IT_GUIDE = {
 
 'UMB-lake-trasimeno': {
   intro: [
-    'Trasimeno is the fourth largest lake in Italy and one of the shallowest — around six metres at its deepest — which means it warms up quickly, is full of fish, and has a broad reedy shoreline that attracts a great deal of birdlife. It has no natural outlet, so its level has fluctuated dramatically through history and the Romans dug an emissary channel to control it.',
-    'In 217 BC Hannibal used the morning mist on this shore to ambush a Roman army of around 25,000 under the consul Flaminius, destroying it almost completely in one of the worst defeats in Roman history. Several villages nearby have names that refer to the blood — Sanguineto, Ossaia — and there is a marked route around the battlefield.',
+    'Trasimeno is the fourth largest lake in Italy and one of the shallowest, around six metres at its deepest, which means it warms up quickly, is full of fish, and has a broad reedy shoreline that attracts a great deal of birdlife. It has no natural outlet, so its level has fluctuated dramatically through history and the Romans dug an emissary channel to control it.',
+    'In 217 BC Hannibal used the morning mist on this shore to ambush a Roman army of around 25,000 under the consul Flaminius, destroying it almost completely in one of the worst defeats in Roman history. Several villages nearby have names that refer to the blood (Sanguineto, Ossaia) and there is a marked route around the battlefield.',
     'It is a quiet, flat, slightly melancholy landscape of olive groves and reed beds, very popular with Umbrians and almost unknown to anyone else. Three islands sit in it and one of them is inhabited.'
   ],
   see: [
@@ -1869,14 +1869,14 @@ const IT_GUIDE = {
 'SIC-cefalu': {
   intro: [
     'Cefalù is a small town wedged between a crescent of sand and a 270-metre limestone crag called La Rocca, an hour east of Palermo along the coast. The medieval centre is a tight grid of lanes running down to the sea, with the old houses built directly onto the rocks where the washerwomen’s medieval laundry still has water running through it.',
-    'The cathedral is why it matters. Roger II founded it in 1131, supposedly in thanks for surviving a storm, and the apse holds a Christ Pantocrator in mosaic from the 1140s that is the earliest and, by a good argument, the finest of the Sicilian Pantocrators — more humane and less severe than the one at Monreale.',
+    'The cathedral is why it matters. Roger II founded it in 1131, supposedly in thanks for surviving a storm, and the apse holds a Christ Pantocrator in mosaic from the 1140s that is the earliest and, by a good argument, the finest of the Sicilian Pantocrators: more humane and less severe than the one at Monreale.',
     'It is a proper beach town as well as a monument, which makes it one of the easier places in Sicily to combine culture with doing nothing. In August it is extremely full.'
   ],
   see: [
     { n: 'The Duomo and the Pantocrator',
       d: 'Two Norman towers, a fortress-like facade, and inside, above the altar, a colossal Christ in gold mosaic holding an open Gospel in Greek and Latin. The surrounding mosaics were made by craftsmen brought from Constantinople. Dress code enforced.' },
     { n: 'La Rocca', t: '45 minutes up, ticketed',
-      d: 'A stepped path climbs the crag past the Temple of Diana — a megalithic structure of uncertain date with a cistern inside — to the ruined Norman castle at the top. The view down onto the cathedral and the beach is the best in town. Go early; there is no shade.' },
+      d: 'A stepped path climbs the crag past the Temple of Diana, a megalithic structure of uncertain date with a cistern inside, to the ruined Norman castle at the top. The view down onto the cathedral and the beach is the best in town. Go early; there is no shade.' },
     { n: 'The Lavatoio Medievale', t: 'free',
       d: 'A medieval washhouse reached down a curving stone staircase from the street, with water still running through stone basins and out to the sea. Cool, dark and unexpected.' },
     { n: 'The beach',
@@ -1887,22 +1887,22 @@ const IT_GUIDE = {
       d: 'A regional park behind the town with hill villages at 1,000 metres, beech forest and, at Castelbuono, a serious food tradition built on manna harvested from ash trees.' }
   ],
   when: 'May, June, September. July and August fill the beach and the old town completely. The cathedral is worth any season.',
-  stay: 'Two nights, or a day trip from Palermo — an hour by train with the station five minutes from the centre.',
+  stay: 'Two nights, or a day trip from Palermo: an hour by train with the station five minutes from the centre.',
   move: 'Train from Palermo. The old town is small and walkable; La Rocca is a climb from it.',
   eat: 'Pasta a taianu, a baked pasta with meat and aubergine particular to Cefalù. Also sardines, swordfish and granita with brioche for breakfast.'
 },
 
 'SIC-aeolian-islands': {
   intro: [
-    'Seven volcanic islands off Sicily’s north coast, named for Aeolus, keeper of the winds, who Homer placed here. They are all volcanoes, two are active, and they are a UNESCO site on geological grounds — the words vulcanian and strombolian, describing two distinct types of eruption, come from these islands.',
-    'Each is different enough that choosing matters. Lipari is the largest and the transport hub, with a town and an exceptional archaeological museum. Vulcano has the mud baths and the fumaroles. Salina is green and farmed, with two extinct cones and the best food. Stromboli erupts every twenty minutes. Panarea is small and fashionable. Filicudi and Alicudi are barely inhabited — Alicudi has no cars, no roads and transport by mule.',
+    'Seven volcanic islands off Sicily’s north coast, named for Aeolus, keeper of the winds, who Homer placed here. They are all volcanoes, two are active, and they are a UNESCO site on geological grounds: the words vulcanian and strombolian, describing two distinct types of eruption, come from these islands.',
+    'Each is different enough that choosing matters. Lipari is the largest and the transport hub, with a town and an exceptional archaeological museum. Vulcano has the mud baths and the fumaroles. Salina is green and farmed, with two extinct cones and the best food. Stromboli erupts every twenty minutes. Panarea is small and fashionable. Filicudi and Alicudi are barely inhabited: Alicudi has no cars, no roads and transport by mule.',
     'The archipelago is not somewhere to visit quickly. Hydrofoils connect them in twenty to ninety minutes, but schedules collapse in rough weather and plans need slack.'
   ],
   see: [
     { n: 'The Lipari archaeological museum',
       d: 'One of the best in the Mediterranean, built around a stratified excavation that reads 6,000 years of occupation in a single section. The collection of Greek theatrical masks is extraordinary and almost nobody goes.' },
     { n: 'Vulcano’s Gran Cratere', t: '1 hour up',
-      d: 'A walk to the rim of a crater that last erupted in 1890, through sulphurous steam with yellow crystals around the vents. Access has been restricted during periods of elevated gas — check locally.' },
+      d: 'A walk to the rim of a crater that last erupted in 1890, through sulphurous steam with yellow crystals around the vents. Access has been restricted during periods of elevated gas: check locally.' },
     { n: 'Salina', t: 'the green island',
       d: 'Two extinct cones, vineyards, caper fields and Pollara, the half-collapsed crater where Il Postino was filmed. The best eating in the archipelago and the most pleasant to stay on.' },
     { n: 'Stromboli by night', t: 'from a boat',
@@ -1922,7 +1922,7 @@ const IT_GUIDE = {
 
 'SIC-stromboli': {
   intro: [
-    'Stromboli has been erupting more or less continuously for at least two thousand years and probably much longer, which makes it one of the most persistently active volcanoes on earth. The eruptions are small, rhythmic and mostly harmless — gas pressure builds in the conduit and releases every fifteen to twenty minutes, throwing incandescent lava a few hundred metres up.',
+    'Stromboli has been erupting more or less continuously for at least two thousand years and probably much longer, which makes it one of the most persistently active volcanoes on earth. The eruptions are small, rhythmic and mostly harmless: gas pressure builds in the conduit and releases every fifteen to twenty minutes, throwing incandescent lava a few hundred metres up.',
     'Sailors called it the lighthouse of the Mediterranean because the glow is visible from the sea at night. About five hundred people live on the island, in two villages on the eastern flank, and a few dozen at Ginostra on the west, which has a harbour so small that only one boat can enter at a time.',
     'The Sciara del Fuoco is the scar down the northwest face, a kilometre-wide chute of loose black scree where the material falls straight into the sea. Watching it from a boat after dark is the classic experience and requires no climbing at all.'
   ],
@@ -1940,7 +1940,7 @@ const IT_GUIDE = {
     { n: 'Strombolicchio', t: 'offshore',
       d: 'A basalt plug 1.6 km from the island, the eroded remnant of an older vent, with a lighthouse on top reached by 200 steps cut into the rock.' }
   ],
-  when: 'May, June, September. The island is busy in August. Winter crossings are unreliable and much closes. Activity levels change — check the INGV status and local guidance before booking a climb.',
+  when: 'May, June, September. The island is busy in August. Winter crossings are unreliable and much closes. Activity levels change: check the INGV status and local guidance before booking a climb.',
   stay: 'Two nights. One is possible but the evening boat is the point and a single night makes that tight.',
   move: 'Hydrofoil from Milazzo via Lipari, or direct in summer. On the island, walking and three-wheelers. There are no proper roads.',
   eat: 'Simple island food: pane cunzato, fish, capers, and Malvasia. Choice is limited and prices reflect the freight.'
@@ -1958,7 +1958,7 @@ const IT_GUIDE = {
     { n: 'The Cathedral of San Nicolò',
       d: 'Up a wide flight of steps, rebuilt after the 1996 collapse. The interior is deliberately plain, which makes the exterior staging all the more theatrical.' },
     { n: 'Palazzo Nicolaci and its balconies',
-      d: 'Six balconies supported by carved corbels of griffins, horses, sirens, cherubs and grotesque heads — the best single piece of decorative carving in the town. Interior rooms are open.' },
+      d: 'Six balconies supported by carved corbels of griffins, horses, sirens, cherubs and grotesque heads: the best single piece of decorative carving in the town. Interior rooms are open.' },
     { n: 'The church of San Carlo bell tower', t: 'small fee',
       d: 'Climb for the view along the Corso with every dome and facade lined up. The best photograph in Noto.' },
     { n: 'The Infiorata', t: 'third weekend in May',
@@ -1968,17 +1968,17 @@ const IT_GUIDE = {
     { n: 'Vendicari', t: '15 km, nature reserve',
       d: 'Coastal lagoons with flamingos, a ruined tuna fishery and some of the best undeveloped beaches in Sicily.' }
   ],
-  when: 'April, May, September, October. The Infiorata is in May. Summer is very hot — this is the southern tip of Sicily and it is on the latitude of Tunis.',
+  when: 'April, May, September, October. The Infiorata is in May. Summer is very hot: this is the southern tip of Sicily and it is on the latitude of Tunis.',
   stay: 'One or two nights. Noto empties of day visitors in the evening and that is when the lighting makes it.',
   move: 'Car is best. There is a station but services are slow. The town centre is pedestrianised and compact.',
-  eat: 'Almond everything — Noto almonds are prized — plus Caffè Sicilia on the Corso, which has a national reputation for granita and cannoli. Nero d’Avola is made a few kilometres away.'
+  eat: 'Almond everything, Noto almonds are prized, plus Caffè Sicilia on the Corso, which has a national reputation for granita and cannoli. Nero d’Avola is made a few kilometres away.'
 },
 
 'SIC-ragusa': {
   intro: [
     'Ragusa is two towns on two hills, divided by a ravine and by a disagreement. After the 1693 earthquake the nobility wanted to rebuild on the old site and the merchant class wanted to start fresh on the ridge above; neither gave way, so both happened. Ragusa Ibla is the lower, older, denser town; Ragusa Superiore is the 18th-century grid above.',
     'They were separate municipalities until 1926 and are still distinct in character. Ibla is a tangle of lanes around a baroque cathedral, with the Giardino Ibleo at its far end; Superiore is where people actually work and shop.',
-    'The two are joined by several long staircases — the Scalinata di Santa Maria delle Scale has 242 steps and gives the classic view across at Ibla piled on its hill. Walking down is a pleasure and walking back up is not.'
+    'The two are joined by several long staircases: the Scalinata di Santa Maria delle Scale has 242 steps and gives the classic view across at Ibla piled on its hill. Walking down is a pleasure and walking back up is not.'
   ],
   see: [
     { n: 'Duomo di San Giorgio', t: 'Ibla',
@@ -1997,7 +1997,7 @@ const IT_GUIDE = {
   when: 'April to June and September to October. Summer is very hot. The province is flat-roofed, stone and exposed.',
   stay: 'Two nights, staying in Ibla rather than Superiore. A good base for the whole Val di Noto.',
   move: 'Car. There is a bus between the two towns for anyone not wanting the staircase. Parking in Ibla is restricted.',
-  eat: 'Ragusano cheese, ravioli with ricotta in pork ragù, and scacce — rolled stuffed flatbreads. Some of the best restaurants in Sicily are in Ibla.'
+  eat: 'Ragusano cheese, ravioli with ricotta in pork ragù, and scacce: rolled stuffed flatbreads. Some of the best restaurants in Sicily are in Ibla.'
 },
 
 'SIC-monreale': {
@@ -2012,13 +2012,13 @@ const IT_GUIDE = {
     { n: 'The Pantocrator',
       d: 'In the apse, with the right hand in blessing and an open book in Greek and Latin. The scale and the directness of the face are the thing people remember.' },
     { n: 'The cloister', t: 'separate ticket, worth it',
-      d: '228 paired columns around a square, every capital carved differently — biblical scenes, animals, harvests, and a fountain in one corner inside its own small enclosure. One of the great Romanesque spaces in Europe.' },
+      d: '228 paired columns around a square, every capital carved differently: biblical scenes, animals, harvests, and a fountain in one corner inside its own small enclosure. One of the great Romanesque spaces in Europe.' },
     { n: 'The roof terraces', t: 'a staircase up',
       d: 'A walkway along the roofline looking down into the cloister and out over the Conca d’Oro to Palermo and the sea.' },
     { n: 'The town',
       d: 'Small, steep and mostly ignored by visitors who come for the church and leave. There are good views from the belvedere and ordinary prices a few streets back.' }
   ],
-  when: 'Any time. Go early — the coaches from Palermo arrive mid-morning and the nave is far better empty. The cathedral closes for a long lunch; check hours.',
+  when: 'Any time. Go early: the coaches from Palermo arrive mid-morning and the nave is far better empty. The cathedral closes for a long lunch; check hours.',
   stay: 'Half a day including travel. Almost everyone comes from Palermo.',
   move: 'Bus 389 from Piazza Indipendenza in Palermo, about forty minutes up the hill. Taxis are straightforward and not expensive split between a few people.',
   eat: 'A handful of places in the town. Palermo is twenty minutes away and better.'
@@ -2026,7 +2026,7 @@ const IT_GUIDE = {
 
 'SIC-villa-romana-del-casale': {
   intro: [
-    'A late Roman villa near Piazza Armerina in the middle of Sicily, buried by a landslide in the 12th century and systematically excavated from the 1950s. The mud that destroyed it also sealed it, preserving around 3,500 square metres of floor mosaic — the largest and finest collection of Roman mosaics in situ anywhere in the world.',
+    'A late Roman villa near Piazza Armerina in the middle of Sicily, buried by a landslide in the 12th century and systematically excavated from the 1950s. The mud that destroyed it also sealed it, preserving around 3,500 square metres of floor mosaic: the largest and finest collection of Roman mosaics in situ anywhere in the world.',
     'The quality suggests an owner of senatorial rank or higher, and the style points to North African workshops, probably from around 320–350 AD. Whoever he was, he had forty rooms floored with hunting scenes, mythological subjects, athletes, children racing chariots drawn by birds, and a great corridor sixty metres long showing wild animals being captured in Africa and India and shipped to the arena.',
     'The site is covered by a modern shelter and visited on raised walkways above the floors, which keeps your feet off them and gives you the right viewing angle.'
   ],
@@ -2047,12 +2047,12 @@ const IT_GUIDE = {
   when: 'Spring and autumn. The shelter traps heat in summer and the site is in the middle of Sicily, well away from any sea breeze. Mornings are quietest.',
   stay: 'Two to three hours for the villa. The interior of Sicily is thin on accommodation; most people visit en route between Catania and Agrigento.',
   move: 'Car, effectively. Public transport to Piazza Armerina exists but connections to the villa are poor.',
-  eat: 'Piazza Armerina does inland Sicilian cooking — lamb, cheese, vegetables — rather than the seafood of the coasts.'
+  eat: 'Piazza Armerina does inland Sicilian cooking (lamb, cheese, vegetables) rather than the seafood of the coasts.'
 },
 
 'SIC-scala-dei-turchi': {
   intro: [
-    'A cliff of marl — a soft white limestone-clay — eroded by wind and sea into a series of broad rounded steps descending to the water, blindingly white against very blue sea. The name refers to Ottoman and Barbary raiders who are said to have used the sheltered side as a landing point.',
+    'A cliff of marl, a soft white limestone-clay, eroded by wind and sea into a series of broad rounded steps descending to the water, blindingly white against very blue sea. The name refers to Ottoman and Barbary raiders who are said to have used the sheltered side as a landing point.',
     'The rock is extremely soft, which is both why it looks like that and why it is in trouble. Decades of visitors walking on it have accelerated erosion badly, and the site has been closed, reopened and restricted repeatedly since 2020, including after someone poured red paint over it in 2022.',
     'Check the current access situation before going. Even when the staircase itself is fenced, the view from the adjacent beach at Lido Rossello or from the headland is still worth the detour, particularly in the last hour of light when the white turns gold and then pink.'
   ],
@@ -2068,7 +2068,7 @@ const IT_GUIDE = {
     { n: 'Porto Empedocle', t: 'nearby',
       d: 'Andrea Camilleri’s birthplace and the model for Montalbano’s Vigàta, which Italians visit on that basis alone.' }
   ],
-  when: 'Spring and autumn, and late in the day. Summer brings heat and numbers. Always check whether the staircase itself is open — restrictions change.',
+  when: 'Spring and autumn, and late in the day. Summer brings heat and numbers. Always check whether the staircase itself is open: restrictions change.',
   stay: 'An hour or two, combined with Agrigento.',
   move: 'Car. Parking is a few hundred metres away and you walk in.',
   eat: 'Fish at Realmonte or Porto Empedocle. Agrigento province does good simple seafood.'
@@ -2076,7 +2076,7 @@ const IT_GUIDE = {
 
 'SIC-erice': {
   intro: [
-    'Erice sits at 750 metres on an isolated mountain above Trapani, and it is very often in cloud — the mist rolls in and the whole town disappears, which is part of its character and was anciently taken as a sign of the goddess’s presence. On clear days you can see Tunisia.',
+    'Erice sits at 750 metres on an isolated mountain above Trapani, and it is very often in cloud: the mist rolls in and the whole town disappears, which is part of its character and was anciently taken as a sign of the goddess’s presence. On clear days you can see Tunisia.',
     'There has been a sanctuary up here since the Elymians, dedicated to a fertility goddess who became Astarte to the Phoenicians, Aphrodite to the Greeks and Venus Erycina to the Romans. Sacred prostitution was practised at the temple and the site was famous across the ancient Mediterranean. The Norman castle now stands on it.',
     'The medieval town is a tight triangle of grey stone lanes with courtyards behind iron gates, almost entirely intact, and at night when the day visitors have gone and the mist is in, it is one of the strangest places in Sicily.'
   ],
@@ -2094,15 +2094,15 @@ const IT_GUIDE = {
     { n: 'Wandering the lanes at night',
       d: 'Stone paving, courtyards, almost no one. If the mist comes in, stay out in it.' }
   ],
-  when: 'Spring and autumn. Erice is cold and windy when Trapani is warm — bring a layer in any season. Winter can be genuinely bleak, which some people prefer.',
+  when: 'Spring and autumn. Erice is cold and windy when Trapani is warm, bring a layer in any season. Winter can be genuinely bleak, which some people prefer.',
   stay: 'One night to have it after dark. Otherwise half a day from Trapani.',
   move: 'Cable car from Trapani, or drive up a long series of hairpins. The town is pedestrian and steep.',
-  eat: 'The pastries, above all. Also busiate pasta with pesto trapanese — almonds, tomato and basil — which belongs to this corner of Sicily.'
+  eat: 'The pastries, above all. Also busiate pasta with pesto trapanese (almonds, tomato and basil) which belongs to this corner of Sicily.'
 },
 
 'SIC-catania': {
   intro: [
-    'Catania is built out of Etna. The 1669 eruption sent lava through the city and into the sea, and the 1693 earthquake flattened what was left, so the rebuilt town used the nearest available material — black basalt — often paired with white limestone. The result is a baroque city in black and white, which is unlike anywhere else in Italy.',
+    'Catania is built out of Etna. The 1669 eruption sent lava through the city and into the sea, and the 1693 earthquake flattened what was left, so the rebuilt town used the nearest available material, black basalt, often paired with white limestone. The result is a baroque city in black and white, which is unlike anywhere else in Italy.',
     'It is Sicily’s second city, a university town, and considerably rougher and more energetic than Palermo’s rival claim suggests. The volcano is a constant visual presence at the end of the streets, and ash falls on the city several times a year.',
     'The fish market, La Pescheria, is the best piece of street theatre in Sicily: a sunken square behind the cathedral where vendors shout, swordfish are butchered on marble and the floor runs with water from early morning until it closes around lunchtime.'
   ],
@@ -2125,13 +2125,13 @@ const IT_GUIDE = {
   when: 'April to June and September to October. July and August are extremely hot. The feast of Sant’Agata in early February is one of the largest religious processions in the world.',
   stay: 'Two days, plus Etna. A better transport base than Palermo for the east of the island.',
   move: 'Walk the centre. Airport is close to the city. Trains and buses along the coast and to Syracuse and Taormina.',
-  eat: 'Pasta alla Norma — aubergine, tomato, ricotta salata, named after Bellini’s opera and invented here. Also horse meat, which Catania eats enthusiastically, and the best granita on the island.'
+  eat: 'Pasta alla Norma: aubergine, tomato, ricotta salata, named after Bellini’s opera and invented here. Also horse meat, which Catania eats enthusiastically, and the best granita on the island.'
 },
 
 'SIC-modica': {
   intro: [
     'Modica is built down both sides of a deep gorge, with the older quarter at the bottom and the 18th-century town climbing the slopes above it, connected by hundreds of steps and a few switchback roads. The river that cut the gorge was covered over after a disastrous flood in 1902, and the main street now runs along the top of it.',
-    'It was rebuilt after 1693 like the rest of the Val di Noto, and San Giorgio — reached by a staircase of 250 steps — is Gagliardi’s other masterpiece alongside Ragusa’s.',
+    'It was rebuilt after 1693 like the rest of the Val di Noto, and San Giorgio, reached by a staircase of 250 steps, is Gagliardi’s other masterpiece alongside Ragusa’s.',
     'The chocolate is the other thing. The Spanish brought the Aztec method to Sicily in the 16th century and Modica kept it: cocoa mass worked at low temperature with sugar that never dissolves, so the result is grainy, matt, intensely chocolatey and nothing like the smooth conched chocolate invented in the 19th century. It is a surviving technique rather than a revival.'
   ],
   see: [
@@ -2151,20 +2151,20 @@ const IT_GUIDE = {
   when: 'Spring and autumn. Very hot in summer. The town is steep in every direction.',
   stay: 'One night, or a day from Ragusa or Syracuse.',
   move: 'Car. Parking in the lower town and walking up is the usual approach.',
-  eat: 'The chocolate, obviously. Also ’mpanatigghi — biscuits filled with chocolate and minced beef, a genuine survival of medieval sweet-savoury cooking — and scacce.'
+  eat: 'The chocolate, obviously. Also ’mpanatigghi: biscuits filled with chocolate and minced beef, a genuine survival of medieval sweet-savoury cooking, and scacce.'
 },
 
 'SIC-segesta': {
   intro: [
     'A Doric temple stands alone on a low hill in open country in western Sicily, complete in its outline, with thirty-six columns and a full entablature, and no roof and no town around it. It was built around 420 BC and it was never finished: the columns were never fluted, the bosses used for lifting the blocks are still attached, and there is no cella inside.',
-    'Segesta was an Elymian city — not Greek, though heavily Hellenised — and it spent centuries at war with Greek Selinunte down the coast. The usual explanation for the unfinished temple is that it was begun to impress Athenian allies and abandoned when the alliance failed.',
+    'Segesta was an Elymian city (not Greek, though heavily Hellenised) and it spent centuries at war with Greek Selinunte down the coast. The usual explanation for the unfinished temple is that it was begun to impress Athenian allies and abandoned when the alliance failed.',
     'The theatre is a kilometre uphill on the summit of Monte Barbaro, cut into the rock and facing north over the valley to the Gulf of Castellammare. The combination of the two, with almost nothing else on the site, makes this the most atmospheric Greek site in Sicily.'
   ],
   see: [
     { n: 'The temple',
       d: 'Approached across a small ravine, and best in early morning or late afternoon when the stone is warm-coloured and the shadows are long. You can walk right round it and, usually, between the columns.' },
     { n: 'The theatre', t: 'shuttle bus or a 20-minute climb',
-      d: 'Carved into the hilltop, seating around 4,000, looking out over the valley rather than at a built scene wall — the landscape is the backdrop. Used for classical drama in summer.' },
+      d: 'Carved into the hilltop, seating around 4,000, looking out over the valley rather than at a built scene wall: the landscape is the backdrop. Used for classical drama in summer.' },
     { n: 'The summit remains',
       d: 'A mosque foundation, a Norman castle and a medieval church on the same hill, which tells the whole later history of the site in one walk.' },
     { n: 'Summer performances',
@@ -2172,7 +2172,7 @@ const IT_GUIDE = {
     { n: 'Segesta hot springs', t: '2 km, free',
       d: 'Sulphur water at around 46°C running into the Caldo river, with rough pools beside it. Unsupervised and unmarked; ask locally.' }
   ],
-  when: 'Spring above all — the hill is green and covered in wildflowers. Summer is hot and exposed, though evening performances solve that. Winter is clear and empty.',
+  when: 'Spring above all: the hill is green and covered in wildflowers. Summer is hot and exposed, though evening performances solve that. Winter is clear and empty.',
   stay: 'Two hours. Commonly combined with Erice and Trapani, or with Selinunte further south.',
   move: 'Car, or bus from Trapani and Palermo. A shuttle runs from the entrance up to the theatre.',
   eat: 'Nothing on site beyond a bar. The Castellammare and Trapani coast is nearby for fish.'
@@ -2180,7 +2180,7 @@ const IT_GUIDE = {
 
 'SIC-trapani': {
   intro: [
-    'Trapani is built on a curved spit of land between two seas, which is where the name comes from — the Greeks called it Drepanon, a sickle. It has been a port for 2,500 years, trading salt, tuna and coral, and the old town runs the length of the spit with water on both sides and sunsets straight down the main street.',
+    'Trapani is built on a curved spit of land between two seas, which is where the name comes from: the Greeks called it Drepanon, a sickle. It has been a port for 2,500 years, trading salt, tuna and coral, and the old town runs the length of the spit with water on both sides and sunsets straight down the main street.',
     'South of the city the coast is a landscape of salt pans worked since Phoenician times, divided by low banks into shallow rectangles that turn pink and violet as the water evaporates, with restored windmills along them. It is one of the strangest and most photogenic industrial landscapes in Italy and it is still a working operation.',
     'Trapani itself is unglamorous and cheap, which after Taormina and Palermo is a relief. It is also the ferry port for the Egadi islands and the base for Erice above it.'
   ],
@@ -2192,7 +2192,7 @@ const IT_GUIDE = {
     { n: 'I Misteri', t: 'Good Friday, 24 hours',
       d: 'Twenty sculpture groups carried through the streets in a procession lasting a full day and night, each borne by a guild. One of the longest religious processions in Europe.' },
     { n: 'Mozia', t: 'towards Marsala',
-      d: 'A Phoenician island city in the lagoon, reached by a small boat across shallow water, with a Punic port, a necropolis and the Giovinetto di Mozia — a marble youth in a clinging pleated robe that is one of the great Greek sculptures.' },
+      d: 'A Phoenician island city in the lagoon, reached by a small boat across shallow water, with a Punic port, a necropolis and the Giovinetto di Mozia: a marble youth in a clinging pleated robe that is one of the great Greek sculptures.' },
     { n: 'The Egadi islands', t: 'ferries from the port',
       d: 'Favignana, Levanzo and Marettimo, twenty minutes to an hour out. Levanzo has Palaeolithic cave paintings at Grotta del Genovese.' },
     { n: 'Erice', t: 'cable car from the edge of town',
@@ -2201,14 +2201,14 @@ const IT_GUIDE = {
   when: 'Spring and autumn. Summer is hot and the Egadi ferries are busy. Good Friday is a major event and accommodation fills.',
   stay: 'Two nights as a base for Erice, the Egadi, Segesta and Mozia, all within an hour.',
   move: 'Walk the old town. Car or bus for the salt pans. Ferries and hydrofoils from the port.',
-  eat: 'Couscous alla trapanese, made with fish — a direct North African inheritance, and the regional dish. Also busiate with pesto trapanese, tuna, and sea salt from the pans.'
+  eat: 'Couscous alla trapanese, made with fish: a direct North African inheritance, and the regional dish. Also busiate with pesto trapanese, tuna, and sea salt from the pans.'
 },
 
 'SIC-favignana': {
   intro: [
-    'Favignana is shaped like a butterfly, five kilometres across at its widest, with a limestone ridge in the middle and flat ground either side. The flat parts are pocked with quarries — the island exported tufa building stone for centuries — and the abandoned workings have filled with sea water or been turned into sunken gardens.',
+    'Favignana is shaped like a butterfly, five kilometres across at its widest, with a limestone ridge in the middle and flat ground either side. The flat parts are pocked with quarries, the island exported tufa building stone for centuries, and the abandoned workings have filled with sea water or been turned into sunken gardens.',
     'That is what makes the swimming here unusual. Many of the best spots are not beaches but squared-off quarry pits open to the sea, with sheer cut walls dropping into clear water and steps carved by the quarrymen.',
-    'The other industry was tuna. The Florio family built an enormous tonnara here in the 19th century, and the mattanza — a highly organised ritual slaughter of migrating bluefin in a system of nets — was practised until the early 2000s. The factory is now a museum and it is very good.'
+    'The other industry was tuna. The Florio family built an enormous tonnara here in the 19th century, and the mattanza, a highly organised ritual slaughter of migrating bluefin in a system of nets, was practised until the early 2000s. The factory is now a museum and it is very good.'
   ],
   see: [
     { n: 'The Florio tonnara', t: 'Stabilimento Florio',
@@ -2227,13 +2227,13 @@ const IT_GUIDE = {
   when: 'May, June, September. August is extremely busy with Italian families and the ferries sell out. Much closes in winter.',
   stay: 'Two nights, or a day trip from Trapani if time is short.',
   move: 'Hydrofoil from Trapani, twenty to thirty minutes. On the island, bicycles and scooters; cars are restricted in summer and unnecessary.',
-  eat: 'Tuna in every preserved form — bottarga, lattume, ventresca — plus busiate and capers.'
+  eat: 'Tuna in every preserved form (bottarga, lattume, ventresca) plus busiate and capers.'
 },
 
 'SIC-selinunte': {
   intro: [
     'Selinunte was a Greek colony founded around 650 BC on the southwest coast, grew rich and large, fought Segesta repeatedly, and in 409 BC was destroyed by a Carthaginian army said to have numbered a hundred thousand. The population was massacred or enslaved and the city never recovered. Later earthquakes brought down what was left.',
-    'The result is 270 hectares of archaeological park — the largest in Europe — containing the collapsed remains of eight major temples, an acropolis above the sea, a residential quarter and a sanctuary across the river. Several temples are enormous fields of drum sections lying where they fell, which is a more affecting ruin than a standing one.',
+    'The result is 270 hectares of archaeological park, the largest in Europe, containing the collapsed remains of eight major temples, an acropolis above the sea, a residential quarter and a sanctuary across the river. Several temples are enormous fields of drum sections lying where they fell, which is a more affecting ruin than a standing one.',
     'Temple E was re-erected in the 1950s and stands complete against the sea. Temple G, never finished, would have been one of the largest Greek temples ever built; its columns now lie in a chaos of blocks the size of cars.'
   ],
   see: [
@@ -2259,7 +2259,7 @@ const IT_GUIDE = {
 /* ===================== CALABRIA ===================== */
 'CAL-tropea': {
   intro: [
-    'Tropea sits on a sandstone cliff about fifty metres above a beach of white sand, with the Santa Maria dell’Isola church on its own rock just offshore — originally an island, now joined by silt and reached by a staircase. It is the single most photographed view in Calabria and it is genuinely as good as the pictures.',
+    'Tropea sits on a sandstone cliff about fifty metres above a beach of white sand, with the Santa Maria dell’Isola church on its own rock just offshore: originally an island, now joined by silt and reached by a staircase. It is the single most photographed view in Calabria and it is genuinely as good as the pictures.',
     'The water here is exceptionally clear because the seabed is sand rather than rock or weed, which gives it a pale Caribbean colour that surprises people who have no expectations of the Italian south. On a clear day Stromboli is visible on the horizon and occasionally glowing after dark.',
     'The old town on the cliff top is a compact grid of palazzi with carved doorways, a Norman cathedral and a series of belvederes along the edge. It is busy in August with Italians and almost empty the rest of the year.'
   ],
@@ -2287,8 +2287,8 @@ const IT_GUIDE = {
 
 'CAL-scilla': {
   intro: [
-    'Scilla is the Scylla of the Odyssey — the six-headed monster on one side of the strait, with the whirlpool Charybdis opposite — and the geography makes the myth comprehensible. The Strait of Messina is three kilometres across here, with strong tidal currents running between two seas and standing waves that genuinely used to wreck ships.',
-    'The town has three parts: a castle on the rock dividing the bay, the beach quarter of Marina Grande above it, and Chianalea below — a fishing village of houses built straight into the water, with the sea at their back doors and alleys so narrow that boats are moored at the thresholds.',
+    'Scilla is the Scylla of the Odyssey (the six-headed monster on one side of the strait, with the whirlpool Charybdis opposite) and the geography makes the myth comprehensible. The Strait of Messina is three kilometres across here, with strong tidal currents running between two seas and standing waves that genuinely used to wreck ships.',
+    'The town has three parts: a castle on the rock dividing the bay, the beach quarter of Marina Grande above it, and Chianalea below: a fishing village of houses built straight into the water, with the sea at their back doors and alleys so narrow that boats are moored at the thresholds.',
     'Swordfish is the local industry and the local theatre. The passerelle, boats with a long bowsprit and a tall mast for the harpooner, still work the strait in season, and the technique is essentially unchanged since antiquity.'
   ],
   see: [
@@ -2314,7 +2314,7 @@ const IT_GUIDE = {
 'CAL-capo-vaticano': {
   intro: [
     'Capo Vaticano is a granite headland at the southwest corner of the Monte Poro massif, marking the end of the Coast of the Gods. It is a mass of weathered granite outcrops dropping to small coves, with a lighthouse on the point and a view that takes in the whole Aeolian archipelago.',
-    'The name has nothing to do with the Vatican. It comes from vaticinium, prophecy — there was supposedly an oracle here advising sailors on the dangerous passage past the headland.',
+    'The name has nothing to do with the Vatican. It comes from vaticinium, prophecy: there was supposedly an oracle here advising sailors on the dangerous passage past the headland.',
     'The coves are the attraction: Grotticelle, Praia i Focu, Tonicello and a dozen smaller ones, several reachable only by boat or by a scramble down a cliff path. The water is as clear as anywhere in Italy.'
   ],
   see: [
@@ -2353,7 +2353,7 @@ const IT_GUIDE = {
     { n: 'The Fata Morgana',
       d: 'A mirage over the strait, caused by temperature layering, that makes the Sicilian coast appear elongated or floating. Rare, unpredictable and genuinely strange when it happens.' },
     { n: 'Aspromonte', t: 'the mountains behind',
-      d: 'A national park rising to nearly 2,000 metres directly behind the city, with Greek-speaking villages — Grecanico, a surviving dialect from antiquity — in the high valleys.' },
+      d: 'A national park rising to nearly 2,000 metres directly behind the city, with Greek-speaking villages (Grecanico, a surviving dialect from antiquity) in the high valleys.' },
     { n: 'The bergamot',
       d: 'Almost the entire world supply of bergamot is grown on this narrow coastal strip and nowhere else, because the climate suits it. It goes into perfume and Earl Grey tea.' }
   ],
@@ -2366,7 +2366,7 @@ const IT_GUIDE = {
 'CAL-gerace': {
   intro: [
     'Gerace stands on a block of rock 500 metres above the Ionian coast, with cliffs on three sides, which is why it was settled: the inhabitants of Locri moved inland and uphill to escape Saracen raids in the 9th century. It has a Norman cathedral that is the largest in Calabria, a ruined castle on the summit, and almost nobody in it.',
-    'The cathedral was consecrated in 1045 and is built partly from columns scavenged from the Greek temples at Locri below — the shafts are visibly mismatched, in different marbles and granites, which is a direct physical link between the two cities.',
+    'The cathedral was consecrated in 1045 and is built partly from columns scavenged from the Greek temples at Locri below: the shafts are visibly mismatched, in different marbles and granites, which is a direct physical link between the two cities.',
     'The town has a population of a few thousand and sees very few foreign visitors. Walking it takes an hour and there is a real sense of a place that was once important and is now extremely quiet.'
   ],
   see: [
@@ -2419,8 +2419,8 @@ const IT_GUIDE = {
 'PUG-polignano-a-mare': {
   intro: [
     'Polignano is built on a limestone cliff riddled with sea caves, and the old town hangs directly over the water with houses whose foundations are the cliff itself. The famous beach, Lama Monachile, is not really a beach but a pebble inlet at the bottom of a ravine, crossed by a Roman bridge that carried the Via Traiana.',
-    'The caves beneath the town are the other half of it. Several are open to the sea and one, the Grotta Palazzese, has a restaurant built inside it on a platform above the water — expensive, booked out months ahead, and genuinely unlike anywhere else.',
-    'Domenico Modugno was born here, and the song he wrote in 1958 — Nel blu dipinto di blu, which everyone calls Volare — has given the town a bronze statue of him with his arms out and a steady stream of Italians photographing it.'
+    'The caves beneath the town are the other half of it. Several are open to the sea and one, the Grotta Palazzese, has a restaurant built inside it on a platform above the water: expensive, booked out months ahead, and genuinely unlike anywhere else.',
+    'Domenico Modugno was born here, and the song he wrote in 1958 (Nel blu dipinto di blu, which everyone calls Volare) has given the town a bronze statue of him with his arms out and a steady stream of Italians photographing it.'
   ],
   see: [
     { n: 'Lama Monachile', t: 'the ravine beach',
@@ -2436,15 +2436,15 @@ const IT_GUIDE = {
     { n: 'Monopoli', t: '10 km south',
       d: 'A working port town with a fortified old centre and small coves between the walls, far less visited and arguably more pleasant to stay in.' }
   ],
-  when: 'May, June, September. July and August are extremely busy — the town is small and the beach is tiny. Spring and autumn are much better.',
+  when: 'May, June, September. July and August are extremely busy: the town is small and the beach is tiny. Spring and autumn are much better.',
   stay: 'One or two nights, or as a stop between Bari and the Valle d’Itria.',
   move: 'Train from Bari in thirty minutes, with the station a short walk from the centre. The town is entirely walkable.',
-  eat: 'Raw fish, which Puglia eats enthusiastically — sea urchins, prawns, octopus. Also the local almond gelato, and caffè speciale, an espresso with lemon zest, cream and amaretto.'
+  eat: 'Raw fish, which Puglia eats enthusiastically: sea urchins, prawns, octopus. Also the local almond gelato, and caffè speciale, an espresso with lemon zest, cream and amaretto.'
 },
 
 'PUG-ostuni': {
   intro: [
-    'Ostuni is lime-washed white from top to bottom, standing on a hill eight kilometres inland above a plain of olive trees that runs to the sea. The whiteness was originally practical — lime reflects heat and acts as a disinfectant, which mattered during plague years — and it is now maintained by regulation.',
+    'Ostuni is lime-washed white from top to bottom, standing on a hill eight kilometres inland above a plain of olive trees that runs to the sea. The whiteness was originally practical (lime reflects heat and acts as a disinfectant, which mattered during plague years) and it is now maintained by regulation.',
     'The effect from a distance is the point: a white cone on a green hill, visible from a long way off on the coastal road. Up close the old town is a maze of alleys, external staircases, archways and courtyards that wraps around the hill in concentric rings.',
     'The olive groves below are extraordinary in themselves. Some of the trees are over a thousand years old, with trunks the size of small cars, twisted into shapes that look animal. They are protected and several farms let you walk among them.'
   ],
@@ -2472,9 +2472,9 @@ const IT_GUIDE = {
 
 'PUG-castel-del-monte': {
   intro: [
-    'An octagonal castle with an octagonal tower at each corner, standing alone on a low hill in the Murgia with nothing around it. Frederick II built it in the 1240s and nobody has ever satisfactorily explained what for. It has no moat, no drawbridge, no arrow slits, no stables and no kitchens — so it was not a fortress. It has no great hall arranged for a court, so it was probably not a residence either.',
+    'An octagonal castle with an octagonal tower at each corner, standing alone on a low hill in the Murgia with nothing around it. Frederick II built it in the 1240s and nobody has ever satisfactorily explained what for. It has no moat, no drawbridge, no arrow slits, no stables and no kitchens, so it was not a fortress. It has no great hall arranged for a court, so it was probably not a residence either.',
     'The geometry is relentless. Eight sides, eight towers, eight rooms on each of two floors, an octagonal courtyard. The proportions have been read as encoding solar and astronomical alignments, and the building does produce particular light effects at solstice and equinox, which may or may not be deliberate.',
-    'Frederick was an unusual monarch — multilingual, interested in mathematics, falconry and Arabic science, excommunicated twice — and the castle reflects a mind rather than a military need. The theories range from hunting lodge to astronomical instrument to a representation of the crown of the Holy Roman Empire.'
+    'Frederick was an unusual monarch (multilingual, interested in mathematics, falconry and Arabic science, excommunicated twice) and the castle reflects a mind rather than a military need. The theories range from hunting lodge to astronomical instrument to a representation of the crown of the Holy Roman Empire.'
   ],
   see: [
     { n: 'The courtyard',
@@ -2482,7 +2482,7 @@ const IT_GUIDE = {
     { n: 'The rooms and the lost marble',
       d: 'Trapezoidal chambers with ribbed vaults, originally lined with marble and mosaic, nearly all of it stripped in later centuries. The surviving fragments show how rich it was.' },
     { n: 'The staircases',
-      d: 'Spiral stairs in three of the towers, all turning anticlockwise, which is the opposite of defensive convention — another argument against it being a fortress.' },
+      d: 'Spiral stairs in three of the towers, all turning anticlockwise, which is the opposite of defensive convention: another argument against it being a fortress.' },
     { n: 'The approach on foot',
       d: 'Cars park below and a shuttle runs up, but walking the last stretch gives you the building growing out of the empty hilltop, which is how it should first be seen.' },
     { n: 'The Alta Murgia park',
@@ -2499,7 +2499,7 @@ const IT_GUIDE = {
 'PUG-gargano': {
   intro: [
     'The Gargano is the spur of the Italian boot: a limestone massif jutting forty kilometres into the Adriatic, geologically separate from the Apennines and once an island. It rises to over a thousand metres, holds the last remnant of an ancient forest that once covered much of the peninsula, and drops to a coast of white cliffs, sea stacks and small coves.',
-    'The Foresta Umbra at its centre is beech, oak and hornbeam growing at an altitude and latitude where it should not — a relict of the last glaciation, protected as part of the national park and a UNESCO site. It is dark, damp and completely unlike the coast twenty minutes away.',
+    'The Foresta Umbra at its centre is beech, oak and hornbeam growing at an altitude and latitude where it should not: a relict of the last glaciation, protected as part of the national park and a UNESCO site. It is dark, damp and completely unlike the coast twenty minutes away.',
     'It is also one of the oldest pilgrimage destinations in Europe. Monte Sant’Angelo has a cave sanctuary where the Archangel Michael is said to have appeared in 490, and it was a stop on the route to Jerusalem; the Via Sacra Langobardorum ran to it.'
   ],
   see: [
@@ -2527,7 +2527,7 @@ const IT_GUIDE = {
 'PUG-vieste': {
   intro: [
     'Vieste occupies the easternmost point of the Gargano, a whitewashed town on a rocky promontory with long sandy beaches on both sides and a limestone stack standing in the water at one end. It is the main resort of the spur and it is thoroughly geared to Italian summer holidays.',
-    'The old town climbs the headland in narrow white lanes to a cathedral and an Aragonese castle, which is still military and closed. On the rock below is the Chianca Amara, the bitter stone, where Turkish raiders are said to have beheaded thousands of inhabitants in 1554 — the town keeps it as a memorial.',
+    'The old town climbs the headland in narrow white lanes to a cathedral and an Aragonese castle, which is still military and closed. On the rock below is the Chianca Amara, the bitter stone, where Turkish raiders are said to have beheaded thousands of inhabitants in 1554: the town keeps it as a memorial.',
     'The Pizzomunno is the 25-metre monolith on the main beach, with a legend about a fisherman and a mermaid attached to it. It is the symbol of the town and it is genuinely striking at dawn.'
   ],
   see: [
@@ -2558,7 +2558,7 @@ const IT_GUIDE = {
   ],
   see: [
     { n: 'The cathedral mosaic floor',
-      d: 'Walk slowly from the door to the altar reading the tree upwards. The imagery is startlingly unorthodox — pagan, chivalric and biblical mixed without apology — and it is 860 years old.' },
+      d: 'Walk slowly from the door to the altar reading the tree upwards. The imagery is startlingly unorthodox (pagan, chivalric and biblical mixed without apology) and it is 860 years old.' },
     { n: 'The Chapel of the Martyrs',
       d: 'The bones of the 1480 dead in glass cases around the walls. Short, sober and unforgettable.' },
     { n: 'The Aragonese castle',
@@ -2580,9 +2580,9 @@ const IT_GUIDE = {
 
 'PUG-salento': {
   intro: [
-    'The Salento is the heel proper — the flat limestone peninsula south of a line between Brindisi and Taranto, with the Adriatic on one side and the Ionian on the other and never more than about forty kilometres between them. It is hot, dry, very flat, covered in olive trees and dry-stone walls, and culturally distinct from the rest of Puglia.',
-    'The two coasts are different. The Ionian side has long white sand beaches and shallow turquoise water — Punta Prosciutto, Porto Cesareo, the Maldive del Salento. The Adriatic side is rocky, with cliffs, sea caves and deeper water at Otranto, Castro and Santa Cesarea.',
-    'In a cluster of nine villages around Martano, people still speak Griko, a Greek dialect descended either from Byzantine settlers or, by one argument, from Magna Graecia itself. The pizzica — a fast tambourine-driven dance originally a cure for tarantula bite — is genuinely alive here, not a revival, and the Notte della Taranta in August draws crowds in the tens of thousands.'
+    'The Salento is the heel proper: the flat limestone peninsula south of a line between Brindisi and Taranto, with the Adriatic on one side and the Ionian on the other and never more than about forty kilometres between them. It is hot, dry, very flat, covered in olive trees and dry-stone walls, and culturally distinct from the rest of Puglia.',
+    'The two coasts are different. The Ionian side has long white sand beaches and shallow turquoise water: Punta Prosciutto, Porto Cesareo, the Maldive del Salento. The Adriatic side is rocky, with cliffs, sea caves and deeper water at Otranto, Castro and Santa Cesarea.',
+    'In a cluster of nine villages around Martano, people still speak Griko, a Greek dialect descended either from Byzantine settlers or, by one argument, from Magna Graecia itself. The pizzica, a fast tambourine-driven dance originally a cure for tarantula bite, is genuinely alive here, not a revival, and the Notte della Taranta in August draws crowds in the tens of thousands.'
   ],
   see: [
     { n: 'The Ionian beaches', t: 'Punta Prosciutto and Porto Cesareo',
@@ -2609,7 +2609,7 @@ const IT_GUIDE = {
 'PUG-monopoli': {
   intro: [
     'Monopoli is a working Adriatic port with a fortified old town, about forty kilometres south of Bari. It has been continuously inhabited for three thousand years, was Venetian for a stretch, and still has a serious fishing fleet tied up under the walls.',
-    'The old town is a compact white grid inside 16th-century ramparts, with a baroque cathedral, a castle on the harbour and a series of tiny coves — Porto Antico, Cala Porta Vecchia, Porta Vecchia — where people swim directly off the rocks at the base of the walls.',
+    'The old town is a compact white grid inside 16th-century ramparts, with a baroque cathedral, a castle on the harbour and a series of tiny coves (Porto Antico, Cala Porta Vecchia, Porta Vecchia) where people swim directly off the rocks at the base of the walls.',
     'It is the quieter alternative to Polignano a Mare ten kilometres north: larger, less photogenic in the postcard sense, considerably more lived-in, and much easier to be in during August.'
   ],
   see: [
@@ -2634,7 +2634,7 @@ const IT_GUIDE = {
 
 'PUG-gallipoli': {
   intro: [
-    'Gallipoli — kalè polis, beautiful city, in Greek — is built on a limestone island in the Ionian, joined to the mainland by a 17th-century bridge. The old town fills the island completely: a dense white warren inside sea walls, with a fortress at the bridge end and a fishing harbour on the landward side.',
+    'Gallipoli (kalè polis, beautiful city, in Greek) is built on a limestone island in the Ionian, joined to the mainland by a 17th-century bridge. The old town fills the island completely: a dense white warren inside sea walls, with a fortress at the bridge end and a fishing harbour on the landward side.',
     'Its wealth came from olive oil, and specifically lamp oil, which it exported across northern Europe from underground presses cut into the rock beneath the town. There are around thirty-five of these frantoi ipogei; several are open, and they are genuinely subterranean factories where men and mules worked for months at a time without coming up.',
     'The modern town on the mainland is where the beaches and, in August, a heavy nightlife scene are. The two halves have little to do with each other.'
   ],
@@ -2661,12 +2661,12 @@ const IT_GUIDE = {
 'PUG-grotte-di-castellana': {
   intro: [
     'A karst cave system running three kilometres under the Murgia plateau, discovered in 1938 when a speleologist named Franco Anelli descended a sixty-metre natural shaft that locals had used as a rubbish pit. What he found below was a sequence of chambers and galleries that is now the most visited cave system in Italy.',
-    'The entrance chamber, La Grave, is open to the sky through the shaft, so daylight falls into it — and because of the angle, the light reaches the floor directly only around midday in high summer, which is worth timing if you can.',
+    'The entrance chamber, La Grave, is open to the sky through the shaft, so daylight falls into it, and because of the angle, the light reaches the floor directly only around midday in high summer, which is worth timing if you can.',
     'The last chamber, the Grotta Bianca, is the point. It is lined with calcite so pure and so white that it looks like alabaster, with stalactites that are translucent, and by common agreement it is the most beautiful cave chamber in Italy.'
   ],
   see: [
     { n: 'The full tour', t: '3 km, 2 hours',
-      d: 'Goes the whole length and includes the Grotta Bianca. The short tour, one kilometre and fifty minutes, does not — take the long one. Guided only, in fixed departures.' },
+      d: 'Goes the whole length and includes the Grotta Bianca. The short tour, one kilometre and fifty minutes, does not: take the long one. Guided only, in fixed departures.' },
     { n: 'La Grave',
       d: 'The entrance chamber with the natural shaft above it, sixty metres up. The first sight of it from the stairs is dramatic.' },
     { n: 'The Grotta Bianca',
@@ -2678,7 +2678,7 @@ const IT_GUIDE = {
     { n: 'Alberobello and Polignano', t: 'both 15 km',
       d: 'Easily combined into a day.' }
   ],
-  when: 'Any time; the caves are 16–18 degrees year-round, so this is an excellent hot-day or wet-day option. Bring a light jacket. Tours sell out in August — book ahead.',
+  when: 'Any time; the caves are 16–18 degrees year-round, so this is an excellent hot-day or wet-day option. Bring a light jacket. Tours sell out in August: book ahead.',
   stay: 'Two and a half hours including the walk back. A stop rather than a destination.',
   move: 'Car, or the FSE railway from Bari to Castellana Grotte. The cave entrance is a short way from the station.',
   eat: 'Castellana Grotte is an ordinary Puglian town with ordinary Puglian prices, which after Alberobello is welcome.'
@@ -2713,7 +2713,7 @@ const IT_GUIDE = {
 'PUG-trani': {
   intro: [
     'Trani’s cathedral is built on a small headland with the sea on three sides of it, and the pale local stone against the water is the reason people come. It was begun in 1099 over an earlier church and dedicated to San Nicola Pellegrino, a Greek pilgrim who arrived with a cross and a cry of Kyrie eleison and died here aged nineteen.',
-    'The building is a Puglian Romanesque at its most refined — a tall campanile with an arch cut through its base so the road passes beneath, bronze doors from 1175, and an underlying double crypt. Because the rest of the headland is empty, it stands almost in isolation.',
+    'The building is a Puglian Romanesque at its most refined: a tall campanile with an arch cut through its base so the road passes beneath, bronze doors from 1175, and an underlying double crypt. Because the rest of the headland is empty, it stands almost in isolation.',
     'The town behind it was a significant medieval port with a large Jewish community; four synagogues survive in the former Giudecca, two of them converted to churches and one returned to Jewish use in 2006 after seven centuries.'
   ],
   see: [
@@ -2781,25 +2781,25 @@ const IT_GUIDE = {
     { n: 'The calanchi', t: 'the badlands',
       d: 'Eroded clay ridges across the whole area, in grey and ochre. The landscape is the reason the town had to be abandoned.' },
     { n: 'Matera', t: '45 minutes',
-      d: 'The obvious pairing, and an instructive contrast — one cave town saved, one hill town lost.' }
+      d: 'The obvious pairing, and an instructive contrast: one cave town saved, one hill town lost.' }
   ],
   when: 'Spring and autumn. The site closes in bad weather and the clay becomes impassable. Summer is hot and shadeless.',
   stay: 'Two hours. A detour from Matera rather than a destination.',
   move: 'Car. There is effectively no public transport.',
-  eat: 'Nothing on site. The surrounding area does Lucanian food — peperoni cruschi, lamb, and strong pecorino.'
+  eat: 'Nothing on site. The surrounding area does Lucanian food: peperoni cruschi, lamb, and strong pecorino.'
 },
 
 'BAS-pollino': {
   intro: [
     'The Pollino is the largest national park in Italy, nearly 1,900 square kilometres straddling the border between Basilicata and Calabria, rising to 2,267 metres at Serra Dolcedorme. It is limestone, deeply eroded, with gorges, karst plateaus and very few people.',
-    'Its emblem is the Bosnian pine, pino loricato, which grows only here in Italy — twisted, pale-barked trees clinging to rock at high altitude, some of them more than a thousand years old. One, named Italus, was dated in 2018 to around 1,230 years, making it the oldest scientifically dated tree in Europe.',
+    'Its emblem is the Bosnian pine, pino loricato, which grows only here in Italy: twisted, pale-barked trees clinging to rock at high altitude, some of them more than a thousand years old. One, named Italus, was dated in 2018 to around 1,230 years, making it the oldest scientifically dated tree in Europe.',
     'The park also holds Arbëreshë villages, settled by Albanians fleeing the Ottomans in the 15th century, where an archaic form of Albanian is still spoken and the Byzantine rite is still used.'
   ],
   see: [
     { n: 'The pino loricato', t: 'Serra di Crispo and Serra delle Ciavole',
       d: 'Long walks at altitude to reach the stands. The trees on the exposed ridges, half-dead and still growing, are the image of the park.' },
     { n: 'The Raganello gorge', t: 'canyoning, guided',
-      d: 'A deep limestone canyon with a route through it. Guided only — people have died here in flash floods, and the weather upstream matters more than the weather where you are.' },
+      d: 'A deep limestone canyon with a route through it. Guided only: people have died here in flash floods, and the weather upstream matters more than the weather where you are.' },
     { n: 'The Ponte del Diavolo', t: 'Civita',
       d: 'A high bridge over the mouth of the Raganello gorge, in an Arbëreshë village built on the cliff above it.' },
     { n: 'The Arbëreshë villages', t: 'Civita, San Paolo Albanese',
@@ -2818,7 +2818,7 @@ const IT_GUIDE = {
 /* ===================== MOLISE ===================== */
 'MOL-termoli': {
   intro: [
-    'Termoli is the only real coastal town in Molise, which is a region Italians joke does not exist — the phrase il Molise non esiste is a standing national joke, and the region leans into it. It is the second smallest and the least visited, which is precisely the argument for going.',
+    'Termoli is the only real coastal town in Molise, which is a region Italians joke does not exist: the phrase il Molise non esiste is a standing national joke, and the region leans into it. It is the second smallest and the least visited, which is precisely the argument for going.',
     'The old town sits on a promontory inside 13th-century walls, a compact grid of whitewashed houses with a Swabian castle at the point and a Romanesque cathedral in the middle. Below it, sandy beaches run north and south, and the fishing fleet works out of the harbour.',
     'Along the coast either side stand trabucchi, the timber fishing platforms on stilts that are more associated with the Gargano further south. Termoli is also the ferry port for the Tremiti islands, which is the main reason most outsiders pass through.'
   ],
@@ -2845,7 +2845,7 @@ const IT_GUIDE = {
 'MOL-saepinum': {
   intro: [
     'Saepinum is a complete small Roman town with its walls, four gates, forum, basilica, theatre, baths and main streets, standing in open farmland with sheep grazing between the buildings. There is no ticket office, no barrier and usually nobody there.',
-    'It worked because it sat on a tratturo — one of the ancient drove roads along which sheep were moved between the Abruzzo highlands and the Puglian plains, a transhumance system that operated for over two thousand years. The town taxed and serviced the traffic. An inscription on the Porta Bojano records a dispute about shepherds being harassed, which is an unusually ordinary piece of Roman administrative life to have survived.',
+    'It worked because it sat on a tratturo: one of the ancient drove roads along which sheep were moved between the Abruzzo highlands and the Puglian plains, a transhumance system that operated for over two thousand years. The town taxed and serviced the traffic. An inscription on the Porta Bojano records a dispute about shepherds being harassed, which is an unusually ordinary piece of Roman administrative life to have survived.',
     'A few farmhouses were built into the ruins in the 18th and 19th centuries and are still inhabited, so the theatre has houses curving around its outer wall. The effect is of a Roman town that was never quite abandoned, only thinned out.'
   ],
   see: [
@@ -2897,7 +2897,7 @@ const IT_GUIDE = {
 /* ===================== VENETO (rest) ===================== */
 'VEN-cortina-d-ampezzo': {
   intro: [
-    'Cortina sits in a broad sunny basin at 1,224 metres, ringed on every side by Dolomite walls — Tofane, Cristallo, Sorapis, Faloria — which is why it became a resort and why it keeps being chosen for Olympics. It hosted the Winter Games in 1956 and will host them again, with Milan, in 2026.',
+    'Cortina sits in a broad sunny basin at 1,224 metres, ringed on every side by Dolomite walls (Tofane, Cristallo, Sorapis, Faloria) which is why it became a resort and why it keeps being chosen for Olympics. It hosted the Winter Games in 1956 and will host them again, with Milan, in 2026.',
     'It was Austrian until 1918 and the architecture shows it: the bell tower in the centre is Tyrolean rather than Italian, and the older buildings are carved timber over stone. The town became fashionable in the 1950s and 60s and has stayed that way, which makes it expensive and gives the main street an unusual density of fur and jewellers for a mountain town.',
     'The walking is the reason to come in summer, and the lift system is extensive enough that you can be at 2,700 metres twenty minutes after breakfast. The First World War front ran directly through these mountains and the tunnels, trenches and galleries are everywhere.'
   ],
@@ -2907,7 +2907,7 @@ const IT_GUIDE = {
     { n: 'Tre Cime di Lavaredo', t: '35 km, the toll road',
       d: 'The famous circuit, reachable as a day trip. The bus from Cortina in summer avoids the car park problem.' },
     { n: 'Lago di Sorapis', t: '4 hours round trip',
-      d: 'A milky turquoise glacial lake under the Sorapis walls, reached by an exposed path with cables on some sections. Very popular — go early.' },
+      d: 'A milky turquoise glacial lake under the Sorapis walls, reached by an exposed path with cables on some sections. Very popular: go early.' },
     { n: 'Cinque Torri', t: 'chairlift, easy',
       d: 'Five rock towers used as a wartime observation post, with an open-air museum of restored trenches and a short loop walk. Good for a half day.' },
     { n: 'Tofana di Mezzo', t: 'cable car to 3,244m',
@@ -2917,7 +2917,7 @@ const IT_GUIDE = {
     { n: 'Corso Italia at the passeggiata',
       d: 'The town’s evening ritual. Theatrical, well-dressed and faintly absurd, and a genuine part of what Cortina is.' }
   ],
-  when: 'Late June to September for walking — lifts and huts generally run from late June. December to early April for skiing. May and November are closed seasons when very little operates.',
+  when: 'Late June to September for walking: lifts and huts generally run from late June. December to early April for skiing. May and November are closed seasons when very little operates.',
   stay: 'Four to seven nights. Expensive; the surrounding valleys are considerably cheaper for the same mountains.',
   move: 'Buses from Venice and Calalzo station. A car helps for the passes. Local buses serve the lift stations in season.',
   eat: 'Ampezzan cooking is Alpine: casunziei (beetroot-filled ravioli with poppy seed), canederli, venison, and strudel. The rifugi feed you better than the town for a third of the price.'
@@ -2933,7 +2933,7 @@ const IT_GUIDE = {
     { n: 'The Scrovegni Chapel', t: 'booking essential, 15–20 minutes inside',
       d: 'Entry is timed and preceded by a quarter of an hour in a climate-controlled airlock to stabilise humidity. Thirty-eight scenes, a blue vault of stars, and a Last Judgement over the door. Book weeks ahead.' },
     { n: 'The Basilica of St Anthony',
-      d: 'Eight domes and two minaret-like campanili, holding one of the most visited shrines in the Catholic world. Donatello’s bronze altar reliefs and his equestrian Gattamelata outside — the first large bronze horse cast since antiquity.' },
+      d: 'Eight domes and two minaret-like campanili, holding one of the most visited shrines in the Catholic world. Donatello’s bronze altar reliefs and his equestrian Gattamelata outside: the first large bronze horse cast since antiquity.' },
     { n: 'Palazzo del Bo and the anatomical theatre', t: 'guided only',
       d: 'A steep wooden funnel of six galleries where students stood to watch dissections, built in 1594 and in use until 1872. The tour also takes in Galileo’s lectern.' },
     { n: 'The Orto Botanico', t: 'founded 1545',
@@ -2961,11 +2961,11 @@ const IT_GUIDE = {
     { n: 'The Teatro Olimpico', t: 'book ahead in season',
       d: 'Palladio’s last work, finished by Scamozzi: the oldest surviving indoor theatre in the world, with a permanent stage set of streets in forced perspective receding into what looks like a city but is only a few metres deep.' },
     { n: 'The Basilica Palladiana',
-      d: 'Not a church but the medieval town hall, which Palladio wrapped in a double loggia of arches and columns — the arrangement is now called a Palladian window. The roof terrace is open and gives you the square from above.' },
+      d: 'Not a church but the medieval town hall, which Palladio wrapped in a double loggia of arches and columns: the arrangement is now called a Palladian window. The roof terrace is open and gives you the square from above.' },
     { n: 'Villa La Rotonda', t: '20 minutes’ walk from the centre',
       d: 'A square house with a dome and four identical temple porticoes, one on each face, on a low hill. The most imitated building in the world. Interior opening days are limited; the grounds and exterior are the main event.' },
     { n: 'Villa Valmarana ai Nani', t: 'next to La Rotonda',
-      d: 'Frescoed throughout by Giambattista and Giandomenico Tiepolo in 1757 — Homer and Ariosto in the main house, carnival scenes and chinoiserie in the guest wing. Better than it is famous for.' },
+      d: 'Frescoed throughout by Giambattista and Giandomenico Tiepolo in 1757: Homer and Ariosto in the main house, carnival scenes and chinoiserie in the guest wing. Better than it is famous for.' },
     { n: 'Corso Palladio',
       d: 'The main street, lined with his palaces and those of his imitators. Walking it is an architectural catalogue.' },
     { n: 'Monte Berico',
@@ -2976,14 +2976,14 @@ const IT_GUIDE = {
   when: 'Spring and autumn. The Teatro Olimpico hosts a classical drama season in September and October.',
   stay: 'One or two days. Between Verona and Venice on the main line and easy to slot in.',
   move: 'Walk the centre. La Rotonda is a twenty-minute walk or a short bus ride. A car is needed for the outlying villas.',
-  eat: 'Baccalà alla vicentina — stockfish stewed slowly in milk and onion, which has its own confraternity — plus bigoli, asparagus from Bassano in spring, and Soave or Gambellara.'
+  eat: 'Baccalà alla vicentina (stockfish stewed slowly in milk and onion, which has its own confraternity) plus bigoli, asparagus from Bassano in spring, and Soave or Gambellara.'
 },
 
 'VEN-burano': {
   intro: [
     'Burano is a fishing island in the northern lagoon, about forty minutes from Venice by vaporetto, and every house on it is painted a different saturated colour. The usual explanation is that fishermen wanted to pick out their own house through the lagoon fog; the more mundane one is that it became custom and is now regulation. Residents must apply to the council to repaint, and are told which colours they may use.',
     'The other tradition is lace. Burano point was made here from the 16th century, worked with a needle rather than bobbins, in a division of labour where each woman did one stitch type and passed the piece on. It nearly died out in the 19th century and was revived by a school founded in 1872. A handful of elderly women still work; almost everything in the shops is imported.',
-    'It is small — you can walk the whole island in half an hour — and it is extremely busy from eleven to four. Before and after, it is a quiet fishing village.'
+    'It is small, you can walk the whole island in half an hour, and it is extremely busy from eleven to four. Before and after, it is a quiet fishing village.'
   ],
   see: [
     { n: 'The painted houses',
@@ -3002,7 +3002,7 @@ const IT_GUIDE = {
   when: 'Any time, but early or late in the day. Burano in the middle of an August afternoon is a queue.',
   stay: 'Half a day with Torcello. There are a few rooms on the island, and staying overnight gives you the colours at dawn with nobody in them.',
   move: 'Vaporetto line 12 from Fondamente Nove, about 40 minutes. Line 9 shuttles Burano to Torcello.',
-  eat: 'Risotto de gò, lagoon fish, and bussolà and essi — ring and S-shaped butter biscuits made for sailors.'
+  eat: 'Risotto de gò, lagoon fish, and bussolà and essi, ring and S-shaped butter biscuits made for sailors.'
 },
 
 'VEN-malcesine': {
@@ -3028,12 +3028,12 @@ const IT_GUIDE = {
   when: 'May, June and September. The lake towns are extremely busy in July and August, mostly with German and Austrian visitors. The cable car does not run in high wind.',
   stay: 'Three nights. The northern lake is a sports destination more than a sightseeing one.',
   move: 'Car, bus along the eastern shore, or ferry. Parking in Malcesine is difficult in season.',
-  eat: 'Lake fish — lavarello, trout, sardine di lago — plus Garda olive oil, which is the northernmost in the world, and Bardolino from the hills behind.'
+  eat: 'Lake fish (lavarello, trout, sardine di lago) plus Garda olive oil, which is the northernmost in the world, and Bardolino from the hills behind.'
 },
 
 'VEN-murano': {
   intro: [
-    'In 1291 the Venetian Republic ordered all glass furnaces moved out of the city to Murano, officially because of fire risk in a town built largely of wood, and in practice also to control the craftsmen. Glassmakers were given privileges — their daughters could marry patricians — and were forbidden to leave the Republic on pain of death.',
+    'In 1291 the Venetian Republic ordered all glass furnaces moved out of the city to Murano, officially because of fire risk in a town built largely of wood, and in practice also to control the craftsmen. Glassmakers were given privileges, their daughters could marry patricians, and were forbidden to leave the Republic on pain of death.',
     'They developed cristallo, a nearly colourless glass, and techniques including millefiori, filigrana and aventurine, and for centuries Murano held an effective European monopoly. The industry is much reduced now and a great deal of what is sold in Venice as Murano glass is imported, which the surviving furnaces resent.',
     'The island is ten minutes from Venice and quieter than Burano, with its own canals and a Byzantine church that most visitors miss entirely.'
   ],
@@ -3059,7 +3059,7 @@ const IT_GUIDE = {
 
 'VEN-prosecco-hills': {
   intro: [
-    'Between Conegliano and Valdobbiadene the land rises into a series of very steep parallel ridges, and the vineyards on them are worked almost entirely by hand because no machine can operate on slopes of that angle. The term viticoltura eroica — heroic viticulture — is used without irony; some parcels require ropes.',
+    'Between Conegliano and Valdobbiadene the land rises into a series of very steep parallel ridges, and the vineyards on them are worked almost entirely by hand because no machine can operate on slopes of that angle. The term viticoltura eroica, heroic viticulture, is used without irony; some parcels require ropes.',
     'This is the historic heart of prosecco, made from the glera grape by the Charmat method, with the second fermentation in pressurised tanks rather than in bottle. The area was UNESCO-listed in 2019 for the hogback landscape and the way the plots, woods and villages interlock on it.',
     'The best of it is the Cartizze, a 107-hectare subzone above Valdobbiadene that is among the most expensive agricultural land in Italy. The difference between a cheap supermarket prosecco and a good Rive or Cartizze is considerable and the point of coming is to find that out.'
   ],
@@ -3114,7 +3114,7 @@ const IT_GUIDE = {
 'VEN-chioggia': {
   intro: [
     'Chioggia is at the southern end of the Venetian lagoon, built on islands with canals and bridges, and it is routinely called Little Venice. The comparison is fair in form and misleading in feel: Chioggia is a working fishing port with the largest fleet on the Adriatic, and almost nothing about it is arranged for visitors.',
-    'The plan is simple where Venice is labyrinthine — one long main street, the Corso del Popolo, with parallel canals either side and narrow calli running off at right angles. It was laid out that way deliberately after the War of Chioggia in 1380, when Genoa took the town and Venice took it back after a brutal siege.',
+    'The plan is simple where Venice is labyrinthine: one long main street, the Corso del Popolo, with parallel canals either side and narrow calli running off at right angles. It was laid out that way deliberately after the War of Chioggia in 1380, when Genoa took the town and Venice took it back after a brutal siege.',
     'The fish market is the thing. It runs six mornings a week beside the Canal Vena and it is a serious wholesale and retail operation rather than a display.'
   ],
   see: [
@@ -3140,7 +3140,7 @@ const IT_GUIDE = {
 /* ===================== TRENTINO-ALTO ADIGE (rest) ===================== */
 'TAA-lake-braies': {
   intro: [
-    'Lago di Braies — Pragser Wildsee in German — lies at 1,496 metres at the head of a side valley in the Fanes-Sennes-Braies natural park, with the Croda del Becco rising almost vertically out of its southern end. The water is an intense green-blue from glacial rock flour and the wooden boathouse on the northern shore has been photographed into global fame.',
+    'Lago di Braies, Pragser Wildsee in German, lies at 1,496 metres at the head of a side valley in the Fanes-Sennes-Braies natural park, with the Croda del Becco rising almost vertically out of its southern end. The water is an intense green-blue from glacial rock flour and the wooden boathouse on the northern shore has been photographed into global fame.',
     'That fame is the problem. Visitor numbers grew to the point where the valley road was gridlocked, and since 2020 access has been controlled: in high season, between roughly 9.30am and 4pm, the road is closed to cars without a reservation and you arrive by bus or on foot.',
     'The practical answer is simple. Go before nine or after four and the restriction does not apply, the light is better, and the lake is quiet. The circuit of the shore takes about ninety minutes and is easy.'
   ],
@@ -3166,7 +3166,7 @@ const IT_GUIDE = {
 
 'TAA-alpe-di-siusi': {
   intro: [
-    'The Alpe di Siusi — Seiser Alm — is the largest high-altitude alpine meadow in Europe: 57 square kilometres of rolling pasture between 1,700 and 2,300 metres, with the Sciliar massif and the Sassolungo rising directly out of it. It is grazed in summer, skied in winter, and dotted with timber barns.',
+    'The Alpe di Siusi, Seiser Alm, is the largest high-altitude alpine meadow in Europe: 57 square kilometres of rolling pasture between 1,700 and 2,300 metres, with the Sciliar massif and the Sassolungo rising directly out of it. It is grazed in summer, skied in winter, and dotted with timber barns.',
     'The scale is what makes it unusual. Most alpine meadows are small shelves; this is a plateau you can walk across for hours, with the Dolomite peaks standing around the edge like furniture. The gradients are gentle, which makes it one of the few places in the Dolomites where serious walking is also easy walking.',
     'Cars are banned from the plateau between 9am and 5pm unless you are staying in one of the hotels up there. Everyone else arrives by cable car from Ortisei or Siusi, which is quicker anyway.'
   ],
@@ -3192,7 +3192,7 @@ const IT_GUIDE = {
 
 'TAA-val-gardena': {
   intro: [
-    'Val Gardena is a side valley running east from the Isarco, with three villages — Ortisei, Santa Cristina and Selva — and a lift system that puts it at the centre of the Dolomites. It is one of the five Ladin valleys, where a Rhaeto-Romance language older than both Italian and German is still the first language of most residents.',
+    'Val Gardena is a side valley running east from the Isarco, with three villages (Ortisei, Santa Cristina and Selva) and a lift system that puts it at the centre of the Dolomites. It is one of the five Ladin valleys, where a Rhaeto-Romance language older than both Italian and German is still the first language of most residents.',
     'The valley has carved wood since the 17th century, when farming families took it up as winter work and built a trade that at its peak exported toys and religious figures across Europe. Several hundred carvers still work, and the standard, at the top end, is very high.',
     'In winter it is the hub of the Sellaronda, a 40-kilometre circuit on lifts and pistes around the Sella massif through four valleys and two languages. In summer the same lifts serve some of the best accessible high walking in the Alps.'
   ],
@@ -3206,7 +3206,7 @@ const IT_GUIDE = {
     { n: 'The woodcarving workshops', t: 'Ortisei',
       d: 'Several open to visitors, plus the Museum Gherdëina, which holds historic toys, carvings and local archaeology.' },
     { n: 'Sassolungo', t: 'Passo Sella',
-      d: 'A standing cable car in two-person cabins up into the saddle between the towers — alarming and brief — or the long circuit walk round the base.' },
+      d: 'A standing cable car in two-person cabins up into the saddle between the towers, alarming and brief, or the long circuit walk round the base.' },
     { n: 'Ladin culture',
       d: 'Bilingual and trilingual signage, a distinct cuisine and local museums. The language is taught in schools and spoken in the shops.' }
   ],
@@ -3218,7 +3218,7 @@ const IT_GUIDE = {
 
 'TAA-seceda': {
   intro: [
-    'Seceda is a ridge above Ortisei where a long, gently tilted grass slope ends abruptly in a row of near-vertical rock fins — the Odle, or Geisler, group. The asymmetry is the whole thing: a meadow you can stroll across on one side, a drop of several hundred metres on the other.',
+    'Seceda is a ridge above Ortisei where a long, gently tilted grass slope ends abruptly in a row of near-vertical rock fins: the Odle, or Geisler, group. The asymmetry is the whole thing: a meadow you can stroll across on one side, a drop of several hundred metres on the other.',
     'It is reached by a cable car and then a gondola from Ortisei, which climbs to 2,500 metres in about twenty minutes and deposits you a short walk from the viewpoint. That accessibility is why the photograph is everywhere and why, in August, so are the people.',
     'Reinhold Messner grew up in the next valley under these peaks and has written about them at length; the Puez-Odle park they sit in is part of the Dolomites UNESCO site.'
   ],
@@ -3236,7 +3236,7 @@ const IT_GUIDE = {
     { n: 'Paragliding',
       d: 'Tandem flights launch from the ridge in summer, which is a short and dramatic way down.' }
   ],
-  when: 'Late June to early October. The lifts close in the shoulder seasons. Afternoon thunderstorms are common in July and August — go early.',
+  when: 'Late June to early October. The lifts close in the shoulder seasons. Afternoon thunderstorms are common in July and August: go early.',
   stay: 'Half a day from Ortisei, or longer with the Col Raiser loop.',
   move: 'Cable car plus gondola from Ortisei. Walking up from the valley is a serious 1,200-metre climb.',
   eat: 'The huts on the ridge do proper South Tyrolean food with an improbable view.'
@@ -3245,14 +3245,14 @@ const IT_GUIDE = {
 'TAA-bolzano': {
   intro: [
     'Bolzano is where Italy and Austria overlap. Two thirds of the city speaks Italian and most of the surrounding province speaks German; every sign is bilingual, often trilingual with Ladin, and the architecture shifts from Tyrolean arcades to Fascist-era rationalism within a few hundred metres.',
-    'The province was Austrian until 1919, given to Italy at Saint-Germain, and subjected to an aggressive Italianisation campaign under Fascism — which is why there is a monumental Victory Monument of 1928 at one end of town, now contextualised by a permanent exhibition in its base rather than demolished.',
-    'The main reason most people come is a 5,300-year-old man. Ötzi was found in a glacier on the Austrian border in 1991, died of an arrow wound, and is kept here in a refrigerated cell visible through a small window, with all his equipment — a copper axe, a bow, a birch-bark container, a grass cloak — displayed alongside.'
+    'The province was Austrian until 1919, given to Italy at Saint-Germain, and subjected to an aggressive Italianisation campaign under Fascism, which is why there is a monumental Victory Monument of 1928 at one end of town, now contextualised by a permanent exhibition in its base rather than demolished.',
+    'The main reason most people come is a 5,300-year-old man. Ötzi was found in a glacier on the Austrian border in 1991, died of an arrow wound, and is kept here in a refrigerated cell visible through a small window, with all his equipment (a copper axe, a bow, a birch-bark container, a grass cloak) displayed alongside.'
   ],
   see: [
     { n: 'Ötzi at the South Tyrol Museum of Archaeology',
       d: 'The body itself, plus his clothing and tools, which are in some ways more remarkable: the layered leather, the fire kit, the axe that changed the dating of the Copper Age. Book ahead in summer.' },
     { n: 'Piazza Walther and the arcades',
-      d: 'The main square with the Gothic cathedral, and the Portici — arcaded medieval shopping streets that have been the commercial spine since the 12th century.' },
+      d: 'The main square with the Gothic cathedral, and the Portici: arcaded medieval shopping streets that have been the commercial spine since the 12th century.' },
     { n: 'The fruit market', t: 'Piazza Erbe, daily',
       d: 'A permanent produce market down one street, with South Tyrolean apples, speck and cheese.' },
     { n: 'Messner Mountain Museum Firmian', t: 'Castel Firmiano',
@@ -3272,7 +3272,7 @@ const IT_GUIDE = {
 
 'TAA-lake-carezza': {
   intro: [
-    'Lago di Carezza is small — a few hundred metres long — and sits at 1,534 metres in spruce forest below the Latemar range, which it reflects so precisely that the local name is the rainbow lake. The Ladin legend is that a sorcerer threw a rainbow into the water trying to catch a nymph.',
+    'Lago di Carezza is small, a few hundred metres long, and sits at 1,534 metres in spruce forest below the Latemar range, which it reflects so precisely that the local name is the rainbow lake. The Ladin legend is that a sorcerer threw a rainbow into the water trying to catch a nymph.',
     'It takes fifteen minutes to walk around and there is nothing to do but look at it, which is the honest summary. The reflection works best in the morning when the water is still and before the light gets hard.',
     'The lake has no inflow or outflow streams above ground; it is fed by underground springs from the Latemar, so the level varies and the colour changes with it. In dry years it shrinks considerably.'
   ],
@@ -3297,7 +3297,7 @@ const IT_GUIDE = {
 'TAA-trento': {
   intro: [
     'Trento is a Renaissance city under the Alps, and its moment in history was long and consequential: the Council of Trent met here on and off between 1545 and 1563, formulating the Catholic response to the Reformation. Most of the sessions were held in Santa Maria Maggiore and the cathedral.',
-    'Before that it was a prince-bishopric, ruled by bishops with temporal power, and the Castello del Buonconsiglio where they lived is the best surviving example in the region. Its Torre Aquila holds a fresco cycle of the twelve months painted around 1400 — a secular, detailed, intensely observed record of aristocratic and peasant life through the year.',
+    'Before that it was a prince-bishopric, ruled by bishops with temporal power, and the Castello del Buonconsiglio where they lived is the best surviving example in the region. Its Torre Aquila holds a fresco cycle of the twelve months painted around 1400: a secular, detailed, intensely observed record of aristocratic and peasant life through the year.',
     'The city is Italian-speaking, unlike Bolzano to the north, and considerably quieter. It is also the base for the Brenta Dolomites and the Valle dei Laghi.'
   ],
   see: [
@@ -3312,7 +3312,7 @@ const IT_GUIDE = {
     { n: 'Brenta Dolomites', t: 'west of the city',
       d: 'A separate Dolomite massif, with via ferrata including the famous Bocchette routes, and brown bears reintroduced in the 1990s.' },
     { n: 'Trentodoc', t: 'sparkling wine',
-      d: 'Metodo classico sparkling wine from the mountain vineyards — Ferrari is the largest house — which is a serious rival to Franciacorta and little known abroad.' }
+      d: 'Metodo classico sparkling wine from the mountain vineyards, Ferrari is the largest house, which is a serious rival to Franciacorta and little known abroad.' }
   ],
   when: 'Spring and autumn. The Christmas market is good and much less crowded than Bolzano’s.',
   stay: 'One or two days, and a good base for the Brenta and the Valle dei Laghi.',
@@ -3322,7 +3322,7 @@ const IT_GUIDE = {
 
 'TAA-merano': {
   intro: [
-    'Merano sits in a sheltered basin where three valleys meet, which gives it an unusually mild microclimate — palm trees, cypresses and Mediterranean planting at 325 metres in the Alps. The Habsburgs noticed, and from the 1830s it became one of the great spa towns of the empire. Empress Elisabeth came twice, Kafka and Ezra Pound stayed, and the promenades were built for exactly that clientele.',
+    'Merano sits in a sheltered basin where three valleys meet, which gives it an unusually mild microclimate: palm trees, cypresses and Mediterranean planting at 325 metres in the Alps. The Habsburgs noticed, and from the 1830s it became one of the great spa towns of the empire. Empress Elisabeth came twice, Kafka and Ezra Pound stayed, and the promenades were built for exactly that clientele.',
     'The town is still built around taking the air. The Passeggiata d’Inverno and the Passeggiata d’Estate run along opposite banks of the Passirio, one catching the winter sun and the other the summer shade, and the Tappeiner path contours along the hillside above the town for four kilometres through subtropical planting.',
     'The modern thermal baths, designed by Matteo Thun, have fifteen indoor and twelve outdoor pools in a glass cube in a park, which is a very South Tyrolean combination of alpine and contemporary.'
   ],
@@ -3340,7 +3340,7 @@ const IT_GUIDE = {
     { n: 'The Waalwege',
       d: 'Paths following medieval irrigation channels along the valley sides, almost level, through apple orchards and vineyards. The Algunder and Marlinger Waalweg are the best known.' }
   ],
-  when: 'Spring and autumn are ideal — the gardens peak in April and May, and the Törggelen season in October is excellent. Winter has a good Christmas market and the thermal baths.',
+  when: 'Spring and autumn are ideal: the gardens peak in April and May, and the Törggelen season in October is excellent. Winter has a good Christmas market and the thermal baths.',
   stay: 'Two or three nights. Quieter and softer than Bolzano, half an hour away.',
   move: 'Train from Bolzano. The town is flat and walkable; buses and a cable car reach the surrounding villages.',
   eat: 'South Tyrolean with a spa-town refinement. Apples from the valley, speck, and the whites of the Val Venosta.'
@@ -3350,7 +3350,7 @@ const IT_GUIDE = {
 'LOM-varenna': {
   intro: [
     'Varenna is on the eastern shore of Lake Como at the point where the lake forks, which means it looks across at both Bellagio and Menaggio and is the natural hub of the ferry network. It is a fishing village of tall ochre and pink houses stacked above the water, with a lakeside walkway built on brackets over the lake itself.',
-    'It is much quieter than Bellagio opposite and considerably cheaper, and it has the significant practical advantage of a railway station — the Milan–Tirano line stops here, so you can arrive from Milan in an hour without a car.',
+    'It is much quieter than Bellagio opposite and considerably cheaper, and it has the significant practical advantage of a railway station: the Milan–Tirano line stops here, so you can arrive from Milan in an hour without a car.',
     'Above the village the Castello di Vezio has a falconry display and the best high view of the lake fork. Two villa gardens on the shore, Monastero and Cipressi, run along the water and are open to visitors.'
   ],
   see: [
@@ -3370,7 +3370,7 @@ const IT_GUIDE = {
   when: 'Late April to June and September. The gardens peak in May. July and August are busy but Varenna handles it better than Bellagio.',
   stay: 'Three nights, as the best-connected base on Como.',
   move: 'Train from Milano Centrale in about an hour, then everything by ferry or on foot. No car needed, which on Como is a real advantage.',
-  eat: 'Lake fish — perch risotto, missoltini — and the Valtellina influence from up the lake: pizzoccheri, bresaola, Sforzato.'
+  eat: 'Lake fish (perch risotto, missoltini) and the Valtellina influence from up the lake: pizzoccheri, bresaola, Sforzato.'
 },
 
 'LOM-bergamo': {
@@ -3387,7 +3387,7 @@ const IT_GUIDE = {
     { n: 'Santa Maria Maggiore',
       d: 'Romanesque outside, overwhelming baroque inside, with intarsia choir stalls designed by Lorenzo Lotto. Donizetti, who was born in Bergamo, is buried here.' },
     { n: 'The Venetian walls', t: 'a 5 km circuit',
-      d: 'Walk the full circuit for views in every direction — the Alps to the north, the Po plain to the south. Takes about two hours.' },
+      d: 'Walk the full circuit for views in every direction: the Alps to the north, the Po plain to the south. Takes about two hours.' },
     { n: 'Accademia Carrara',
       d: 'An exceptional small picture gallery: Bellini, Mantegna, Raphael, Botticelli, Lotto and Moroni, who was from here and is the best portraitist most people have never heard of.' },
     { n: 'San Vigilio', t: 'second funicular',
@@ -3419,10 +3419,10 @@ const IT_GUIDE = {
     { n: 'Boat trips',
       d: 'Round the peninsula and across to Desenzano, Garda and Punta San Vigilio.' }
   ],
-  when: 'May, June and September. Sirmione is extremely busy in July and August — it is small and on every Garda itinerary.',
+  when: 'May, June and September. Sirmione is extremely busy in July and August: it is small and on every Garda itinerary.',
   stay: 'Two nights. A convenient stop between Milan and Verona, both under an hour away.',
   move: 'Car to the car parks outside the old town, then on foot. Ferries from Desenzano and the other lake towns.',
-  eat: 'Lake fish, Garda olive oil, and Lugana — a white from the southern shore that is much better than its holiday-wine reputation.'
+  eat: 'Lake fish, Garda olive oil, and Lugana: a white from the southern shore that is much better than its holiday-wine reputation.'
 },
 
 'LOM-mantua': {
@@ -3433,28 +3433,28 @@ const IT_GUIDE = {
   ],
   see: [
     { n: 'The Camera degli Sposi', t: 'inside the Ducal Palace, timed entry',
-      d: 'A small room frescoed by Mantegna between 1465 and 1474 with the Gonzaga family, their dwarf, their dogs and their horses, under a ceiling oculus of putti looking down at you — the first illusionistic ceiling of its kind.' },
+      d: 'A small room frescoed by Mantegna between 1465 and 1474 with the Gonzaga family, their dwarf, their dogs and their horses, under a ceiling oculus of putti looking down at you: the first illusionistic ceiling of its kind.' },
     { n: 'Palazzo Te',
-      d: 'Giulio Romano’s pleasure villa for Federico II, and the Hall of the Giants, where the whole room — walls, ceiling, floor — is painted as the collapse of a mountain onto the Titans. Deliberately disorienting and genuinely odd.' },
+      d: 'Giulio Romano’s pleasure villa for Federico II, and the Hall of the Giants, where the whole room (walls, ceiling, floor) is painted as the collapse of a mountain onto the Titans. Deliberately disorienting and genuinely odd.' },
     { n: 'Sant’Andrea',
       d: 'Alberti’s church, a hugely influential application of a Roman triumphal arch to a facade, with a barrel-vaulted nave that set the pattern for Italian churches for two centuries.' },
     { n: 'Piazza delle Erbe and the Rotonda di San Lorenzo',
       d: 'A market square with an 11th-century circular church sunk below street level, rediscovered in the 20th century after being built over.' },
     { n: 'The lakes',
-      d: 'Boat trips out onto the Mincio through lotus beds — introduced in the 1920s and now covering large areas — with herons and kingfishers.' },
+      d: 'Boat trips out onto the Mincio through lotus beds, introduced in the 1920s and now covering large areas, with herons and kingfishers.' },
     { n: 'Sabbioneta', t: '35 km',
       d: 'An ideal city built from nothing by Vespasiano Gonzaga in the 16th century, with a theatre by Scamozzi. UNESCO-listed jointly with Mantua and almost deserted.' }
   ],
   when: 'Spring and autumn. The Po plain is foggy in winter and humid in summer. The Festivaletteratura in September is one of Italy’s best literary festivals.',
   stay: 'Two days, including Sabbioneta.',
   move: 'Walk; the centre is compact and flat. Trains from Verona and Modena.',
-  eat: 'Tortelli di zucca — pumpkin with amaretti and mostarda, sweet and savoury at once — plus stracotto d’asino, risotto alla pilota, and sbrisolona, a hard crumbly almond cake broken by hand.'
+  eat: 'Tortelli di zucca (pumpkin with amaretti and mostarda, sweet and savoury at once) plus stracotto d’asino, risotto alla pilota, and sbrisolona, a hard crumbly almond cake broken by hand.'
 },
 
 'LOM-franciacorta': {
   intro: [
-    'Franciacorta is a zone of moraine hills between Brescia and Lake Iseo, and it makes Italy’s best metodo classico sparkling wine — second fermentation in the bottle, like Champagne, rather than in tank like prosecco. The first bottles were made in 1961, which makes the whole appellation younger than most of the people drinking it.',
-    'It is also, by the standards of Italian wine regions, tiny and tightly regulated: around 3,000 hectares, mostly chardonnay with some pinot nero and pinot bianco, with minimum ageing far longer than the prosecco rules require. The Satèn style — blanc de blancs at lower pressure, softer on the palate — exists only here.',
+    'Franciacorta is a zone of moraine hills between Brescia and Lake Iseo, and it makes Italy’s best metodo classico sparkling wine: second fermentation in the bottle, like Champagne, rather than in tank like prosecco. The first bottles were made in 1961, which makes the whole appellation younger than most of the people drinking it.',
+    'It is also, by the standards of Italian wine regions, tiny and tightly regulated: around 3,000 hectares, mostly chardonnay with some pinot nero and pinot bianco, with minimum ageing far longer than the prosecco rules require. The Satèn style (blanc de blancs at lower pressure, softer on the palate) exists only here.',
     'The name may come from curtes francae, tax-exempt monastic lands. The landscape is gentle, green and wealthy, with walled estates and a great many cyclists.'
   ],
   see: [
@@ -3465,7 +3465,7 @@ const IT_GUIDE = {
     { n: 'Torbiere del Sebino', t: 'nature reserve',
       d: 'Former peat workings turned into a wetland of lagoons and boardwalks, full of waterbirds and, in summer, water lilies.' },
     { n: 'Lake Iseo and Monte Isola',
-      d: 'The least visited of the big northern lakes, with Monte Isola in the middle — the largest lake island in southern Europe, car-free, with a shore path and a sanctuary on top.' },
+      d: 'The least visited of the big northern lakes, with Monte Isola in the middle: the largest lake island in southern Europe, car-free, with a shore path and a sanctuary on top.' },
     { n: 'Cycling the zone',
       d: 'Flat to gently rolling, with marked routes between the estates. The usual way locals get round.' },
     { n: 'Brescia', t: '20 minutes',
@@ -3479,7 +3479,7 @@ const IT_GUIDE = {
 
 'LOM-bormio': {
   intro: [
-    'Bormio sits at 1,225 metres at the head of the Valtellina, surrounded by the Stelvio national park, and it has been a spa since the Romans — Pliny mentions the springs. Nine thermal sources emerge at between 36 and 43 degrees and have been in continuous use for two thousand years.',
+    'Bormio sits at 1,225 metres at the head of the Valtellina, surrounded by the Stelvio national park, and it has been a spa since the Romans: Pliny mentions the springs. Nine thermal sources emerge at between 36 and 43 degrees and have been in continuous use for two thousand years.',
     'Above the town, the Stelvio Pass road climbs to 2,758 metres in 48 hairpins on the eastern side, making it the highest paved pass in the Eastern Alps and one of the most famous cycling climbs in the world. It was built by the Austrians in the 1820s and the alignment is essentially unchanged.',
     'In winter Bormio is a serious ski resort with a World Cup downhill course, and it will host the alpine events of the 2026 Olympics alongside Cortina.'
   ],
@@ -3498,7 +3498,7 @@ const IT_GUIDE = {
       d: 'A compact medieval centre with frescoed houses and the Kuerc, an open loggia where justice was administered.' }
   ],
   when: 'December to April for skiing, late June to September for the pass and the walking. The pass road is the limiting factor and it closes with the first serious snow.',
-  stay: 'Three or four nights. Remote — about four hours from Milan — so it is worth a proper stay.',
+  stay: 'Three or four nights. Remote, about four hours from Milan, so it is worth a proper stay.',
   move: 'Car. Buses from Tirano, which is the terminus of the Bernina railway from Switzerland, itself a spectacular approach.',
   eat: 'Valtellina cooking: pizzoccheri, sciatt (buckwheat fritters with melted cheese), bresaola, and Sforzato di Valtellina, a dried-grape nebbiolo that is one of Italy’s great and least known reds.'
 },
@@ -3506,8 +3506,8 @@ const IT_GUIDE = {
 /* ===================== PIEDMONT ===================== */
 'PIE-turin': {
   intro: [
-    'Turin was the capital of the Duchy of Savoy, then of the Kingdom of Sardinia, then — for four years from 1861 — of newly unified Italy, before the capital moved to Florence and then Rome. That sequence left it with a royal city’s architecture and a slightly wounded sense of having been passed over.',
-    'It is laid out on a Roman grid and rebuilt in the 17th and 18th centuries with eighteen kilometres of arcaded street, so you can cross the centre in the rain without getting wet. The baroque here is Piedmontese — Guarini and Juvarra — and it is more geometrically inventive and less theatrical than the Roman kind.',
+    'Turin was the capital of the Duchy of Savoy, then of the Kingdom of Sardinia, then, for four years from 1861, of newly unified Italy, before the capital moved to Florence and then Rome. That sequence left it with a royal city’s architecture and a slightly wounded sense of having been passed over.',
+    'It is laid out on a Roman grid and rebuilt in the 17th and 18th centuries with eighteen kilometres of arcaded street, so you can cross the centre in the rain without getting wet. The baroque here is Piedmontese, Guarini and Juvarra, and it is more geometrically inventive and less theatrical than the Roman kind.',
     'In the 20th century it became the company town of Fiat, which drew hundreds of thousands of southern Italians north and changed the city permanently. The Lingotto factory, with its test track on the roof, is now a shopping centre and a concert hall, which tells you where the economy went.'
   ],
   see: [
@@ -3516,7 +3516,7 @@ const IT_GUIDE = {
     { n: 'The Mole Antonelliana and the Cinema Museum',
       d: 'A 167-metre brick tower originally built as a synagogue, now holding a museum of cinema arranged up a spiral ramp around a central hall where you watch films lying on sloped loungers. A glass lift runs up the middle to a viewing platform.' },
     { n: 'The Royal Palace and the Chapel of the Shroud',
-      d: 'Savoy state rooms, the Armoury, and Guarini’s chapel — a black marble dome of interlocking arches rising in a spiral, badly damaged by fire in 1997 and restored over twenty-one years.' },
+      d: 'Savoy state rooms, the Armoury, and Guarini’s chapel: a black marble dome of interlocking arches rising in a spiral, badly damaged by fire in 1997 and restored over twenty-one years.' },
     { n: 'Piazza San Carlo and the historic cafés',
       d: 'Caffè Torino, Baratti & Milano, Al Bicerin. Turin invented the aperitivo and takes its cafés seriously; most are little changed since the 19th century.' },
     { n: 'The Basilica of Superga', t: 'rack tramway up the hill',
@@ -3529,12 +3529,12 @@ const IT_GUIDE = {
   when: 'Spring and autumn. Winter is foggy and cold but the cafés and museums are indoor pleasures. The Salone del Libro in May is Italy’s largest book fair.',
   stay: 'Three days. Underrated, and far less visited than cities with a fraction of its content.',
   move: 'Walk under the arcades; a small metro and good trams. Trains to Milan in under an hour.',
-  eat: 'Bagna càuda, vitello tonnato, agnolotti del plin, and tajarin with butter and truffle. Bicerin is the local drink — coffee, chocolate and cream in layers. Gianduja chocolate was invented here when Napoleon’s blockade made cocoa scarce and hazelnuts were added to eke it out.'
+  eat: 'Bagna càuda, vitello tonnato, agnolotti del plin, and tajarin with butter and truffle. Bicerin is the local drink: coffee, chocolate and cream in layers. Gianduja chocolate was invented here when Napoleon’s blockade made cocoa scarce and hazelnuts were added to eke it out.'
 },
 
 'PIE-langhe': {
   intro: [
-    'The Langhe are a series of steep parallel hills south of Alba, and they produce Barolo and Barbaresco — both from nebbiolo, both among the greatest wines in the world, and both made in very small quantities on slopes that are mapped and argued over in the way Burgundy’s are.',
+    'The Langhe are a series of steep parallel hills south of Alba, and they produce Barolo and Barbaresco: both from nebbiolo, both among the greatest wines in the world, and both made in very small quantities on slopes that are mapped and argued over in the way Burgundy’s are.',
     'Eleven communes may make Barolo and the differences between them are real: La Morra and Barolo itself tend to perfume and approachability, Serralunga and Monforte to structure and longevity. Barbaresco, a few kilometres north and slightly warmer, ripens earlier and is traditionally the more elegant of the two.',
     'In autumn the other crop arrives. The white truffle of Alba is found by trained dogs in the oak and poplar woods between the vineyards, sold at a fair that runs through October and November, and priced in the thousands of euros per kilogram.'
   ],
@@ -3554,7 +3554,7 @@ const IT_GUIDE = {
     { n: 'Bra and Pollenzo', t: 'nearby',
       d: 'Bra is where the Slow Food movement started in 1986; Pollenzo houses its University of Gastronomic Sciences in a neo-Gothic Savoy estate.' }
   ],
-  when: 'September to November for the harvest and the truffles — this is the peak and accommodation is tight. Spring is green and quiet. Winter is foggy, which is where nebbiolo gets its name.',
+  when: 'September to November for the harvest and the truffles: this is the peak and accommodation is tight. Spring is green and quiet. Winter is foggy, which is where nebbiolo gets its name.',
   stay: 'Three or four nights, with a car and a plan about who is driving.',
   move: 'Car. The villages are a few kilometres apart on winding ridge roads and public transport is minimal.',
   eat: 'Tajarin with butter and truffle, carne cruda (hand-cut raw veal), vitello tonnato, agnolotti del plin, brasato al Barolo, and hazelnut cake. The hazelnuts here are the best in the world.'
@@ -3590,9 +3590,9 @@ const IT_GUIDE = {
 
 'PIE-lake-orta': {
   intro: [
-    'Orta is small — about thirteen kilometres long and less than three wide — and it is the one northern lake that the coach circuit has largely missed. It lies just west of Maggiore, separated by the Mottarone ridge, and it is quiet in a way the big lakes stopped being a century ago.',
+    'Orta is small, about thirteen kilometres long and less than three wide, and it is the one northern lake that the coach circuit has largely missed. It lies just west of Maggiore, separated by the Mottarone ridge, and it is quiet in a way the big lakes stopped being a century ago.',
     'Orta San Giulio, the main village, is a cobbled peninsula of pastel houses with a single main square open to the water on one side, facing a wooded island two hundred metres offshore. There are no cars in the village; you park above and walk down.',
-    'The island, San Giulio, has a Romanesque basilica and a Benedictine convent of enclosed nuns. A single paved lane circles it, and the nuns have put up signs along it with instructions for walking in silence — in one direction it is the Way of Silence, in the other the Way of Meditation.'
+    'The island, San Giulio, has a Romanesque basilica and a Benedictine convent of enclosed nuns. A single paved lane circles it, and the nuns have put up signs along it with instructions for walking in silence, in one direction it is the Way of Silence, in the other the Way of Meditation.'
   ],
   see: [
     { n: 'Isola San Giulio', t: 'boats every few minutes',
@@ -3616,7 +3616,7 @@ const IT_GUIDE = {
 
 'PIE-sacra-di-san-michele': {
   intro: [
-    'The Sacra di San Michele stands on the summit of Monte Pirchiriano at 962 metres, on a rock spur in the Susa valley west of Turin, and the building does not sit on the summit so much as continue it — the foundations rise forty metres out of the rock before the church even begins.',
+    'The Sacra di San Michele stands on the summit of Monte Pirchiriano at 962 metres, on a rock spur in the Susa valley west of Turin, and the building does not sit on the summit so much as continue it: the foundations rise forty metres out of the rock before the church even begins.',
     'It was founded around 983–987 and sits on a line of Michaelline sanctuaries that runs from Mont Saint-Michel in Normandy to Monte Sant’Angelo in Puglia and on to Jerusalem. Whether that alignment is deliberate or coincidental is argued about; the monasteries themselves certainly believed in the connection.',
     'Umberto Eco used it as the model for the abbey in The Name of the Rose, which has given it a secondary fame. It is the symbolic monument of Piedmont and it is visible from a great deal of the region.'
   ],
@@ -3643,7 +3643,7 @@ const IT_GUIDE = {
 'PIE-asti': {
   intro: [
     'Asti was one of the wealthiest towns in medieval Italy, a banking centre with more than a hundred and fifty tower-houses, of which a dozen or so survive. It gave its name to Asti Spumante and Moscato d’Asti, which are drunk at Christmas across the world and are made in the hills immediately around it.',
-    'The Palio di Asti is a bareback horse race run in Piazza Alfieri, and the town is firm that it is older than Siena’s — the first documented running is 1275. It takes place on the first Sunday in September, preceded by a procession of about 1,200 people in costume.',
+    'The Palio di Asti is a bareback horse race run in Piazza Alfieri, and the town is firm that it is older than Siena’s: the first documented running is 1275. It takes place on the first Sunday in September, preceded by a procession of about 1,200 people in costume.',
     'The town itself is handsome and almost entirely unvisited by foreigners, which makes it a good place to eat Piedmontese food at Piedmontese prices.'
   ],
   see: [
@@ -3656,7 +3656,7 @@ const IT_GUIDE = {
     { n: 'The Douja d’Or and Festival delle Sagre', t: 'September',
       d: 'A wine competition and a weekend where villages from across the province set up open-air kitchens in the squares and cook their own specialities. One of the best eating events in Italy.' },
     { n: 'Monferrato', t: 'the hills around',
-      d: 'UNESCO-listed vineyard landscape alongside the Langhe, with Barbera, Grignolino and Moscato, and the infernot — small wine cellars cut into soft sandstone beneath the houses.' },
+      d: 'UNESCO-listed vineyard landscape alongside the Langhe, with Barbera, Grignolino and Moscato, and the infernot: small wine cellars cut into soft sandstone beneath the houses.' },
     { n: 'The Romanesque circuit',
       d: 'San Secondo in town, and out in the hills a scattering of plain 11th- and 12th-century parish churches that are among the best in Piedmont.' }
   ],
@@ -3670,14 +3670,14 @@ const IT_GUIDE = {
 'LIG-portofino': {
   intro: [
     'Portofino is a fishing village of about 350 residents in a small deep natural harbour on a wooded promontory, and it has been the most expensive address on the Italian coast since the 1950s. The harbour is a semicircle of narrow ochre and russet houses around water full of very large boats.',
-    'The buildings are painted the way they are because of a genuine tradition — Ligurian trompe l’oeil, where shutters, cornices and window surrounds are painted onto flat plaster. Look closely at the facades on the harbour and a good proportion of the architectural detail is not there.',
+    'The buildings are painted the way they are because of a genuine tradition: Ligurian trompe l’oeil, where shutters, cornices and window surrounds are painted onto flat plaster. Look closely at the facades on the harbour and a good proportion of the architectural detail is not there.',
     'The promontory behind it is a regional park with a marine reserve offshore, and it is the better half of a visit: footpaths through holm oak and Mediterranean scrub, and the abbey of San Fruttuoso in a cove reachable only on foot or by boat.'
   ],
   see: [
     { n: 'San Fruttuoso', t: 'boat, or a 2-hour walk',
       d: 'A 10th-century abbey in a tiny cove with no road, a pebble beach in front of it and the Doria family tombs inside. Offshore, eighteen metres down, is the Christ of the Abyss, a bronze statue visited by divers and visible from a boat on calm days.' },
     { n: 'The Portofino park paths',
-      d: 'A network of marked trails over the headland — to San Fruttuoso, to Camogli, up to Semaforo Nuovo. They are the quiet counterweight to the harbour.' },
+      d: 'A network of marked trails over the headland, to San Fruttuoso, to Camogli, up to Semaforo Nuovo. They are the quiet counterweight to the harbour.' },
     { n: 'Castello Brown',
       d: 'A fort above the harbour bought by a British consul in 1867, with a garden of umbrella pines and the classic view down onto the boats.' },
     { n: 'The lighthouse walk', t: '20 minutes from the harbour',
@@ -3695,9 +3695,9 @@ const IT_GUIDE = {
 
 'LIG-genoa': {
   intro: [
-    'Genoa was a maritime republic that at its height controlled trade routes from the Black Sea to Gibraltar, bankrolled the Spanish crown, and produced Columbus. It is built into a narrow strip between mountains and sea, which has made it dense, vertical and complicated — the old town is the largest medieval centre in Europe and its caruggi are alleys sometimes less than a metre wide.',
+    'Genoa was a maritime republic that at its height controlled trade routes from the Black Sea to Gibraltar, bankrolled the Spanish crown, and produced Columbus. It is built into a narrow strip between mountains and sea, which has made it dense, vertical and complicated: the old town is the largest medieval centre in Europe and its caruggi are alleys sometimes less than a metre wide.',
     'The Strada Nuova, now Via Garibaldi, is a 16th-century street of palaces built by the great banking families, who operated a system called the Rolli: a public register of private palaces obliged to host visiting dignitaries by lot. Forty-two of them are a UNESCO site, and three house an outstanding picture collection.',
-    'It is not a pretty city in the way Portofino is, and it has had a hard century — bombed in the war, deindustrialised after it, and the Morandi bridge collapsed in 2018 killing 43 people. It is also the most interesting city on the Italian coast and the least visited for its size.'
+    'It is not a pretty city in the way Portofino is, and it has had a hard century: bombed in the war, deindustrialised after it, and the Morandi bridge collapsed in 2018 killing 43 people. It is also the most interesting city on the Italian coast and the least visited for its size.'
   ],
   see: [
     { n: 'The Palazzi dei Rolli', t: 'Via Garibaldi',
@@ -3724,7 +3724,7 @@ const IT_GUIDE = {
 'LIG-portovenere': {
   intro: [
     'Portovenere closes the western end of the Gulf of La Spezia, which Byron and Shelley gave the name Gulf of Poets. It is a single line of very tall narrow houses along the waterfront, painted in the Ligurian manner, backed by a steep hill with a Genoese castle on it.',
-    'At the end of the point stands San Pietro, a church of black and white banded stone on a rock platform above the open sea, built in 1198 over the site of a Roman temple to Venus — which is where the name comes from. It is the image of the place and it is a genuinely strange building, half fortress and half chapel.',
+    'At the end of the point stands San Pietro, a church of black and white banded stone on a rock platform above the open sea, built in 1198 over the site of a Roman temple to Venus, which is where the name comes from. It is the image of the place and it is a genuinely strange building, half fortress and half chapel.',
     'Below it is the Byron Grotto, a sea cave where the poet is said to have swum before crossing the gulf to visit Shelley at Lerici. Shelley drowned in that gulf in 1822.'
   ],
   see: [
@@ -3749,7 +3749,7 @@ const IT_GUIDE = {
 
 'LIG-camogli': {
   intro: [
-    'Camogli is a line of extremely tall painted houses — six and seven storeys — along a pebble beach on the western side of the Portofino promontory. The height is because the land is narrow and the population was large: this was a serious maritime town, and in the 19th century its merchant fleet was one of the biggest in the Mediterranean.',
+    'Camogli is a line of extremely tall painted houses, six and seven storeys, along a pebble beach on the western side of the Portofino promontory. The height is because the land is narrow and the population was large: this was a serious maritime town, and in the 19th century its merchant fleet was one of the biggest in the Mediterranean.',
     'The name is usually explained as casa delle mogli, the house of the wives, from the long absences of the men at sea. It is probably folk etymology but it fits the place.',
     'It is far less visited than Portofino around the headland, has a proper working town behind the seafront, and is the starting point for the walk to San Fruttuoso, which is the best thing in the area.'
   ],
@@ -3770,12 +3770,12 @@ const IT_GUIDE = {
   when: 'May, June, September. Camogli stays open and lived-in through the winter, unlike most of the coast.',
   stay: 'Two or three nights. A far better base than Portofino and twenty minutes from it.',
   move: 'Train on the main line from Genoa, twenty-five minutes. Boats to San Fruttuoso and Portofino.',
-  eat: 'Fish, focaccia, and the camogliese — a chocolate-covered rum sweet made here. Pesto, as everywhere in Liguria.'
+  eat: 'Fish, focaccia, and the camogliese: a chocolate-covered rum sweet made here. Pesto, as everywhere in Liguria.'
 },
 
 'LIG-lerici': {
   intro: [
-    'Lerici is on the eastern side of the Gulf of Poets, facing Portovenere across the water, with a Pisan-Genoese castle on a rock above a sheltered bay. It is a quieter and more domestic place than the western shore — a small resort with a sandy beach, used mostly by Italians.',
+    'Lerici is on the eastern side of the Gulf of Poets, facing Portovenere across the water, with a Pisan-Genoese castle on a rock above a sheltered bay. It is a quieter and more domestic place than the western shore: a small resort with a sandy beach, used mostly by Italians.',
     'The literary association is heavy and genuinely tragic. Shelley rented the Casa Magni at San Terenzo along the shore in 1822, and in July of that year he sailed from Livorno and drowned in the gulf when his boat went down. His body washed up near Viareggio and was burned on the beach. The house still stands.',
     'Byron swam across the gulf from Portovenere to visit, which is about eight kilometres and is commemorated by an annual swim.'
   ],
@@ -3803,7 +3803,7 @@ const IT_GUIDE = {
 'VDA-courmayeur': {
   intro: [
     'Courmayeur lies at 1,224 metres directly under the Italian side of Mont Blanc, which at 4,808 metres is the highest mountain in western Europe. The town is at the mouth of the Mont Blanc tunnel, so it is also the point where a great deal of freight crosses into France, but the centre itself is a compact and old-established resort.',
-    'It has been a mountaineering base since the 18th century, and the Società delle Guide di Courmayeur, founded in 1850, is one of the oldest guide associations in the Alps. The town has a different feel from the French side at Chamonix — smaller, more sheltered, more concerned with eating well.',
+    'It has been a mountaineering base since the 18th century, and the Società delle Guide di Courmayeur, founded in 1850, is one of the oldest guide associations in the Alps. The town has a different feel from the French side at Chamonix: smaller, more sheltered, more concerned with eating well.',
     'The Skyway Monte Bianco, opened in 2015, is the headline attraction: rotating cable cars that climb from 1,300 to 3,466 metres at Punta Helbronner, where you step out onto a terrace among glaciers with Mont Blanc, the Grandes Jorasses and the Matterhorn all in view.'
   ],
   see: [
@@ -3828,7 +3828,7 @@ const IT_GUIDE = {
 
 'VDA-cervinia': {
   intro: [
-    'Breuil-Cervinia sits at 2,050 metres in a high basin directly under the Italian side of the Matterhorn, which the Italians call the Cervino. The resort was essentially built from nothing in the 1930s and the architecture reflects that — it is functional rather than charming, which is the usual criticism of it.',
+    'Breuil-Cervinia sits at 2,050 metres in a high basin directly under the Italian side of the Matterhorn, which the Italians call the Cervino. The resort was essentially built from nothing in the 1930s and the architecture reflects that: it is functional rather than charming, which is the usual criticism of it.',
     'What it has is altitude and connection. The ski area runs from 1,524 to 3,883 metres at the Plateau Rosa, which gives it one of the longest seasons in the Alps and summer skiing on the glacier. The lifts cross the ridge into Zermatt in Switzerland, so a day can take in two countries and two currencies.',
     'The Matterhorn looks different from this side: broader and less of a perfect pyramid than the Swiss view, but closer and more immediate from the village.'
   ],
@@ -3854,7 +3854,7 @@ const IT_GUIDE = {
 
 'VDA-gran-paradiso': {
   intro: [
-    'Gran Paradiso was Italy’s first national park, established in 1922 on land that had been a royal hunting reserve of Victor Emmanuel II since 1856. The king protected the ibex in order to shoot them, and the population — which had fallen to a few dozen animals, the last in the Alps — survived because of it. There are now several thousand.',
+    'Gran Paradiso was Italy’s first national park, established in 1922 on land that had been a royal hunting reserve of Victor Emmanuel II since 1856. The king protected the ibex in order to shoot them, and the population (which had fallen to a few dozen animals, the last in the Alps) survived because of it. There are now several thousand.',
     'The park covers 700 square kilometres across Valle d’Aosta and Piedmont, rising to 4,061 metres at the summit of Gran Paradiso itself, which is the only mountain over 4,000 metres entirely inside Italy. The old royal hunting paths, graded for mules, make it unusually easy to get high without technical climbing.',
     'The ibex are genuinely unbothered by people, a legacy of long protection, and in early summer they come down to the valleys. Chamois, marmots and golden eagles are all common.'
   ],
@@ -3882,7 +3882,7 @@ const IT_GUIDE = {
   intro: [
     'Aosta was founded in 25 BC as Augusta Praetoria Salassorum, a colony for 3,000 praetorian veterans planted to control the two Alpine passes, and it was laid out as a textbook Roman grid inside a rectangular wall. Enough of that survives that the town is sometimes called the Rome of the Alps.',
     'The Arch of Augustus still stands at the eastern approach, the Porta Praetoria is a double gate with its courtyard intact, and the theatre’s four-storey facade rises in the middle of the modern town. The street plan you walk is the one the surveyors set out.',
-    'The valley is bilingual — French and Italian are both official, and an Arpitan dialect survives in the villages — and it has a long tradition of autonomy. It is also lined with castles, built by the Challant family and others to control the road to the passes.'
+    'The valley is bilingual (French and Italian are both official, and an Arpitan dialect survives in the villages) and it has a long tradition of autonomy. It is also lined with castles, built by the Challant family and others to control the road to the passes.'
   ],
   see: [
     { n: 'The Roman theatre',
@@ -3901,7 +3901,7 @@ const IT_GUIDE = {
   when: 'Spring to autumn for the town and the castles. The Fiera di Sant’Orso at the end of January is the one unmissable date.',
   stay: 'One or two nights, and a good base for the castles and the park.',
   move: 'Train from Turin, or bus. The centre is flat and compact. A car for the castles and side valleys.',
-  eat: 'Fontina, Jambon de Bosses, lardo d’Arnad, seupa valpellinentse, and the valley’s own high-altitude wines — Blanc de Morgex is grown at up to 1,200 metres on ungrafted vines.'
+  eat: 'Fontina, Jambon de Bosses, lardo d’Arnad, seupa valpellinentse, and the valley’s own high-altitude wines: Blanc de Morgex is grown at up to 1,200 metres on ungrafted vines.'
 },
 
 'VDA-forte-di-bard': {
@@ -3914,7 +3914,7 @@ const IT_GUIDE = {
     { n: 'The panoramic lifts',
       d: 'Glass lifts climb the rock between the three levels of the fortress, which saves a stiff walk and gives the valley on the way up.' },
     { n: 'The Museo delle Alpi',
-      d: 'An unusually well-designed museum about the Alps as a lived environment — geology, climate, migration, mountaineering — rather than a collection of objects.' },
+      d: 'An unusually well-designed museum about the Alps as a lived environment (geology, climate, migration, mountaineering) rather than a collection of objects.' },
     { n: 'The ramparts and the view',
       d: 'From the top the valley narrows visibly in both directions, which explains the whole site in one glance.' },
     { n: 'The borgo of Bard',
@@ -3934,16 +3934,16 @@ const IT_GUIDE = {
 'EMR-ravenna': {
   intro: [
     'Ravenna was the capital of the Western Roman Empire from 402, then of Theodoric’s Ostrogothic kingdom, then of Byzantine Italy for two centuries. Each of those left buildings, and because the city declined afterwards and was never rich enough to rebuild, they survive. Eight are a UNESCO site.',
-    'What is in them is mosaic — the finest early Christian and Byzantine mosaics in the world, better preserved than anything in Istanbul because Ravenna was never sacked in the same way and its churches were never converted. The gold, green and blue of San Vitale and Galla Placidia is not restored colour; it is the original glass.',
+    'What is in them is mosaic: the finest early Christian and Byzantine mosaics in the world, better preserved than anything in Istanbul because Ravenna was never sacked in the same way and its churches were never converted. The gold, green and blue of San Vitale and Galla Placidia is not restored colour; it is the original glass.',
     'Dante died here in 1321, having been exiled from Florence, and is buried in a small neoclassical tomb beside San Francesco. Florence has asked for the bones back repeatedly and Ravenna has refused, and sends oil for the lamp on his tomb every year as a gesture.'
   ],
   see: [
     { n: 'Basilica di San Vitale',
       d: 'An octagonal church of 547 with the famous apse panels of Justinian and Theodora facing each other across the sanctuary, each with their court, in gold and imperial purple. The best single room of mosaic anywhere.' },
     { n: 'Mausoleum of Galla Placidia',
-      d: 'Small, dark, and lined with deep blue mosaic — a vault of gold stars, doves at a fountain, and the Good Shepherd. Timed entry in high season because the room holds so few people.' },
+      d: 'Small, dark, and lined with deep blue mosaic: a vault of gold stars, doves at a fountain, and the Good Shepherd. Timed entry in high season because the room holds so few people.' },
     { n: 'Sant’Apollinare Nuovo',
-      d: 'Two processions of martyrs and virgins running the length of the nave above the arcade, with Theodoric’s palace shown at one end — and the hands of his erased Arian courtiers still visible on the columns where the Catholic restorers missed them.' },
+      d: 'Two processions of martyrs and virgins running the length of the nave above the arcade, with Theodoric’s palace shown at one end, and the hands of his erased Arian courtiers still visible on the columns where the Catholic restorers missed them.' },
     { n: 'Sant’Apollinare in Classe', t: '5 km out',
       d: 'A vast basilica in open fields, with a green apse mosaic of a transfiguration rendered as a sheep-filled paradise. Quieter than the city churches and arguably more moving.' },
     { n: 'The Neonian Baptistery',
@@ -3963,7 +3963,7 @@ const IT_GUIDE = {
   intro: [
     'Parma was the capital of a duchy ruled by the Farnese and then the Bourbons, and from 1816 by Marie Louise, Napoleon’s second wife, who is still spoken of locally with affection. That history gave a town of 200,000 an opera house, a ducal park and an exceptional art collection.',
     'Correggio worked here in the 1520s and painted two domes that changed what ceilings could do: the Assumption in the cathedral, a vertiginous spiral of figures disappearing upwards, and San Giovanni Evangelista. Dismissed at the time by one canon as a stew of frogs’ legs, it became the model for every baroque ceiling that followed.',
-    'And then there is the food, which is the main reason most Italians come. Parmigiano Reggiano and Prosciutto di Parma are both made in the province under strict rules, and both are visitable — the cheese dairies start work around dawn.'
+    'And then there is the food, which is the main reason most Italians come. Parmigiano Reggiano and Prosciutto di Parma are both made in the province under strict rules, and both are visitable: the cheese dairies start work around dawn.'
   ],
   see: [
     { n: 'The cathedral dome',
@@ -3979,19 +3979,19 @@ const IT_GUIDE = {
     { n: 'A prosciutto cellar', t: 'Langhirano',
       d: 'The hills south of the city cure the ham in long buildings with shuttered windows opened to the valley wind. Visits by appointment.' },
     { n: 'Teatro Regio',
-      d: 'One of the most demanding opera houses in Italy — the Parma loggione has booed famous tenors off the stage. Verdi was born twenty miles away and the October festival is devoted to him.' }
+      d: 'One of the most demanding opera houses in Italy: the Parma loggione has booed famous tenors off the stage. Verdi was born twenty miles away and the October festival is devoted to him.' }
   ],
   when: 'Any time. The Verdi Festival is in October. Food producers generally need booking a few days ahead.',
   stay: 'Two days, including a dairy and a ham cellar.',
   move: 'Walk the centre. A car or a tour for the food producers, which are in the surrounding countryside.',
-  eat: 'Parmigiano, prosciutto, culatello from the misty Po lowlands, anolini in brodo, and torta fritta — puffed fried dough eaten with the cured meats. Lambrusco and Malvasia, both often fizzy.'
+  eat: 'Parmigiano, prosciutto, culatello from the misty Po lowlands, anolini in brodo, and torta fritta: puffed fried dough eaten with the cured meats. Lambrusco and Malvasia, both often fizzy.'
 },
 
 'EMR-modena': {
   intro: [
     'Modena is a wealthy provincial city that has produced an improbable concentration of exports: Ferrari, Maserati, Lamborghini and Pagani are all made within a few kilometres; Pavarotti was born here; and the balsamic vinegar made in the attics of the surrounding villas is a genuinely different substance from what is sold under the name elsewhere.',
     'The historic centre is a UNESCO site for the cathedral, its campanile and Piazza Grande together. The cathedral was begun in 1099 by an architect named Lanfranco and carved by Wiligelmo, whose Genesis reliefs across the facade are the first monumental figure sculpture in Italy since antiquity and the beginning of Romanesque carving.',
-    'Real balsamic — Aceto Balsamico Tradizionale di Modena DOP — is cooked grape must aged for a minimum of twelve years in a diminishing series of barrels of different woods, transferred each year. It is sold in 100ml bottles and costs accordingly. The industrial product with the same name on it is not the same thing.'
+    'Real balsamic, Aceto Balsamico Tradizionale di Modena DOP, is cooked grape must aged for a minimum of twelve years in a diminishing series of barrels of different woods, transferred each year. It is sold in 100ml bottles and costs accordingly. The industrial product with the same name on it is not the same thing.'
   ],
   see: [
     { n: 'The cathedral and Wiligelmo’s reliefs',
@@ -4003,7 +4003,7 @@ const IT_GUIDE = {
     { n: 'Museo Enzo Ferrari and the Maranello museum',
       d: 'Two sites: the house where Enzo Ferrari was born, with a yellow-roofed modern hall beside it, and the factory museum at Maranello twenty minutes away.' },
     { n: 'The Biblioteca Estense',
-      d: 'The Este family library, holding the Borso d’Este Bible — among the most lavishly illuminated manuscripts in existence.' },
+      d: 'The Este family library, holding the Borso d’Este Bible: among the most lavishly illuminated manuscripts in existence.' },
     { n: 'Pavarotti’s house', t: 'just outside town',
       d: 'Left as it was, which is an oddly intimate thing to walk through.' }
   ],
@@ -4015,8 +4015,8 @@ const IT_GUIDE = {
 
 'EMR-ferrara': {
   intro: [
-    'Ferrara was ruled by the Este from 1264 to 1598, and they did something unusual with it. In 1492 Ercole I commissioned Biagio Rossetti to double the size of the city with a planned extension to the north — the Addizione Erculea — laid out on wide straight streets with open space and long vistas. It is routinely called the first modern town plan in Europe.',
-    'The result is a city of two halves: a dense medieval south and an airy Renaissance north, with the moated Castello Estense sitting between them. It is flat, walled, and overwhelmingly cycled — Ferrara has one of the highest rates of bicycle use in Italy and the streets are quiet because of it.',
+    'Ferrara was ruled by the Este from 1264 to 1598, and they did something unusual with it. In 1492 Ercole I commissioned Biagio Rossetti to double the size of the city with a planned extension to the north, the Addizione Erculea, laid out on wide straight streets with open space and long vistas. It is routinely called the first modern town plan in Europe.',
+    'The result is a city of two halves: a dense medieval south and an airy Renaissance north, with the moated Castello Estense sitting between them. It is flat, walled, and overwhelmingly cycled: Ferrara has one of the highest rates of bicycle use in Italy and the streets are quiet because of it.',
     'The Jewish community here was one of the most important in Italy, protected by the Este when expelled from Spain and elsewhere. The national museum of Italian Judaism and the Shoah is here, and Giorgio Bassani’s novel The Garden of the Finzi-Continis is set in the city.'
   ],
   see: [
@@ -4035,16 +4035,16 @@ const IT_GUIDE = {
     { n: 'The Po delta', t: '40 km east',
       d: 'A park of lagoons and reed beds with flamingos and the Abbey of Pomposa on its edge.' }
   ],
-  when: 'Spring and autumn. The Po plain is foggy in winter — which suits Ferrara, in fairness — and humid in summer.',
+  when: 'Spring and autumn. The Po plain is foggy in winter (which suits Ferrara, in fairness) and humid in summer.',
   stay: 'Two days. Half an hour from Bologna.',
   move: 'By bicycle, like everyone else. The city is entirely flat and hire is everywhere.',
-  eat: 'Cappellacci di zucca (pumpkin-filled), salama da sugo, and pasticcio ferrarese, a sweet pastry case filled with macaroni in ragù — a genuine Renaissance survival.'
+  eat: 'Cappellacci di zucca (pumpkin-filled), salama da sugo, and pasticcio ferrarese, a sweet pastry case filled with macaroni in ragù: a genuine Renaissance survival.'
 },
 
 'EMR-rimini': {
   intro: [
     'Rimini has two completely separate identities. One is fifteen kilometres of ordered Adriatic beach with hundreds of numbered bathing establishments, which is where a large part of Italy and much of Germany has taken its summer holiday since the 1840s. The other is a Roman and Renaissance town with monuments most visitors never walk the ten minutes inland to see.',
-    'The Roman city was Ariminum, the terminus of the Via Flaminia from Rome and the start of the Via Emilia. The Arch of Augustus of 27 BC is the oldest surviving Roman arch, and the Tiberius bridge of 21 AD still carries traffic — the same bridge, still in use, two thousand years later.',
+    'The Roman city was Ariminum, the terminus of the Via Flaminia from Rome and the start of the Via Emilia. The Arch of Augustus of 27 BC is the oldest surviving Roman arch, and the Tiberius bridge of 21 AD still carries traffic: the same bridge, still in use, two thousand years later.',
     'Federico Fellini was born here in 1920 and the town runs through his films, most directly in Amarcord. A museum opened in 2021 across several buildings in the centre is devoted to him and is far better than a conventional biography museum.'
   ],
   see: [
@@ -4086,7 +4086,7 @@ const IT_GUIDE = {
     { n: 'Risiera di San Sabba',
       d: 'A rice mill used as a police detention camp with a crematorium, now a national monument. Sober, essential and not easy.' },
     { n: 'The Carso', t: 'the plateau above',
-      d: 'Limestone karst running to the Slovenian border, with sinkholes, the Grotta Gigante — a cave chamber large enough to hold St Peter’s — and osmize, farmhouses that open for a few weeks a year to sell their own wine and ham.' },
+      d: 'Limestone karst running to the Slovenian border, with sinkholes, the Grotta Gigante, a cave chamber large enough to hold St Peter’s, and osmize, farmhouses that open for a few weeks a year to sell their own wine and ham.' },
     { n: 'Joyce and Svevo',
       d: 'A Joyce statue on the Ponterosso, a museum devoted to both writers, and a marked walking route through the addresses.' },
     { n: 'The Bora',
@@ -4100,7 +4100,7 @@ const IT_GUIDE = {
 
 'FVG-aquileia': {
   intro: [
-    'Aquileia was founded as a Roman colony in 181 BC and grew into one of the largest cities of the empire — Ausonius ranked it ninth in the world — with a population perhaps over 100,000. Attila destroyed it in 452, and the survivors who fled into the lagoon are traditionally credited with founding Grado and, eventually, Venice.',
+    'Aquileia was founded as a Roman colony in 181 BC and grew into one of the largest cities of the empire, Ausonius ranked it ninth in the world, with a population perhaps over 100,000. Attila destroyed it in 452, and the survivors who fled into the lagoon are traditionally credited with founding Grado and, eventually, Venice.',
     'What remains above ground is a village of around 3,000 people with a basilica in the middle of it. What is underneath is almost the entire Roman city, largely unexcavated, in fields and under farmland.',
     'The basilica floor is the reason to come. Laid around 313, immediately after Constantine legalised Christianity, it covers 760 square metres and is the largest early Christian mosaic floor in the Western world. It was buried under a later floor and only uncovered in the early 20th century, which is why it is in the condition it is.'
   ],
@@ -4126,7 +4126,7 @@ const IT_GUIDE = {
 
 'FVG-cividale-del-friuli': {
   intro: [
-    'Cividale was founded by Julius Caesar as Forum Iulii — the name that eventually became Friuli — and in 568 it became the capital of the first Lombard duchy in Italy. That makes it the senior Lombard site in the country, and it is part of the UNESCO listing covering the Lombard presence.',
+    'Cividale was founded by Julius Caesar as Forum Iulii, the name that eventually became Friuli, and in 568 it became the capital of the first Lombard duchy in Italy. That makes it the senior Lombard site in the country, and it is part of the UNESCO listing covering the Lombard presence.',
     'The Tempietto Longobardo is the extraordinary thing: a small 8th-century chapel above the Natisone gorge containing six life-size female figures in stucco relief, standing in an arch, with the serene strangeness of early medieval work that owes something to Byzantium and something to nothing else at all. Very little survives from this period anywhere in Europe.',
     'Below it the river runs through a gorge spanned by the Ponte del Diavolo, which the devil is said to have built in exchange for the first soul to cross; the townspeople sent a dog.'
   ],
@@ -4138,7 +4138,7 @@ const IT_GUIDE = {
     { n: 'The Christian Museum and the Ratchis altar',
       d: 'Beside the cathedral: an 8th-century carved stone altar and the baptistery of Callistus, both Lombard and both remarkable.' },
     { n: 'The Ipogeo Celtico',
-      d: 'A chamber cut into rock below street level with carved heads on the walls, of uncertain date and purpose — Celtic burial, Roman prison or Lombard tomb, depending on whom you ask.' },
+      d: 'A chamber cut into rock below street level with carved heads on the walls, of uncertain date and purpose: Celtic burial, Roman prison or Lombard tomb, depending on whom you ask.' },
     { n: 'The Natisone gorge',
       d: 'Steps lead down to the riverbed, where the water is a strong turquoise over pale rock. People swim in summer.' },
     { n: 'The Colli Orientali wines', t: 'the hills east',
@@ -4153,7 +4153,7 @@ const IT_GUIDE = {
 'FVG-grado': {
   intro: [
     'Grado is a lagoon island at the northern tip of the Adriatic, joined to the mainland by a causeway through reed beds. It was founded as the port of Aquileia and became its refuge when Attila came, which is why a small island has two early Christian basilicas with mosaic floors.',
-    'In the 19th century the Austrians developed it as a seaside resort — it was the imperial beach — and the south-facing sand, which gets sun all day, is still the main draw for Austrian and German visitors who have been coming for generations.',
+    'In the 19th century the Austrians developed it as a seaside resort, it was the imperial beach, and the south-facing sand, which gets sun all day, is still the main draw for Austrian and German visitors who have been coming for generations.',
     'The lagoon behind it is the more interesting half: 32 square kilometres of shallow water, channels and small islands, some with casoni, the traditional thatched reed huts of the fishermen, still standing and in some cases still used.'
   ],
   see: [
@@ -4173,14 +4173,14 @@ const IT_GUIDE = {
   when: 'June to September for the beach. Spring and autumn for the lagoon and the birds.',
   stay: 'Two or three nights, usually as a family beach stop. Combines well with Aquileia.',
   move: 'Car across the causeway, or bus from Monfalcone. The old town is walkable.',
-  eat: 'Boreto alla graisana — fish stewed with vinegar, pepper and no tomato, served with white polenta — which is the island dish. Also lagoon shellfish and Friulian whites.'
+  eat: 'Boreto alla graisana (fish stewed with vinegar, pepper and no tomato, served with white polenta) which is the island dish. Also lagoon shellfish and Friulian whites.'
 },
 
 'FVG-palmanova': {
   intro: [
     'Palmanova was founded by the Venetian Republic on 7 October 1593, the anniversary of Lepanto, as a fortress against the Ottomans and the Austrians. It was designed from nothing as a nine-pointed star: three concentric rings of streets, six radial avenues, and a hexagonal piazza at the exact centre.',
-    'It is the most complete realisation of the Renaissance ideal city actually built. The geometry was intended to be both perfectly defensible — every face of every bastion covered by fire from two others — and a physical expression of rational order. Napoleon added a third ring of defences, and the Austrians a fourth.',
-    'The flaw was that nobody wanted to live in it. Venice had to pardon convicts and offer them free housing to populate the place. It is now a quiet town of about 5,000 and a UNESCO site, and from the ground it is hard to perceive the shape at all — which is itself the point of visiting.'
+    'It is the most complete realisation of the Renaissance ideal city actually built. The geometry was intended to be both perfectly defensible, every face of every bastion covered by fire from two others, and a physical expression of rational order. Napoleon added a third ring of defences, and the Austrians a fourth.',
+    'The flaw was that nobody wanted to live in it. Venice had to pardon convicts and offer them free housing to populate the place. It is now a quiet town of about 5,000 and a UNESCO site, and from the ground it is hard to perceive the shape at all, which is itself the point of visiting.'
   ],
   see: [
     { n: 'Piazza Grande',
@@ -4205,7 +4205,7 @@ const IT_GUIDE = {
 /* ===================== SARDINIA ===================== */
 'SAR-costa-smeralda': {
   intro: [
-    'In 1961 a consortium led by the Aga Khan bought a stretch of empty granite coastline in northeast Sardinia from shepherds who had little use for it, and over the following decades built Porto Cervo, Porto Rotondo and a series of resorts to a strict architectural code — curved walls, no straight lines, no building visible above the macchia, colours taken from the rock.',
+    'In 1961 a consortium led by the Aga Khan bought a stretch of empty granite coastline in northeast Sardinia from shepherds who had little use for it, and over the following decades built Porto Cervo, Porto Rotondo and a series of resorts to a strict architectural code: curved walls, no straight lines, no building visible above the macchia, colours taken from the rock.',
     'The result is a coast that is genuinely beautiful and almost entirely artificial as a settlement. There are no old villages here because there were none to begin with. In August the harbour at Porto Cervo holds some of the largest private yachts in the world and the prices in the bars are set accordingly.',
     'The redeeming thing is the geology. Weathered pink granite, wind-carved into rounded shapes, dropping into water of a clarity that makes the sea look lit from below. The beaches between the resorts are public, as all Italian beaches are, and several of the best are reached on foot.'
   ],
@@ -4221,9 +4221,9 @@ const IT_GUIDE = {
     { n: 'Diving and sailing',
       d: 'Granite walls and clear water. The Costa Smeralda is a serious sailing centre and charter is available from several marinas.' },
     { n: 'The interior', t: 'half an hour inland',
-      d: 'Arzachena has prehistoric tombs — the Tomba dei Giganti di Coddu Vecchiu and the Nuraghe La Prisgiona — which are 4,000 years older than the resort and visited by a fraction of the people.' }
+      d: 'Arzachena has prehistoric tombs, the Tomba dei Giganti di Coddu Vecchiu and the Nuraghe La Prisgiona, which are 4,000 years older than the resort and visited by a fraction of the people.' }
   ],
-  when: 'May, June, September and early October. July and August are the peak in every sense — prices roughly triple and the roads to the beaches queue. Much closes from November to April.',
+  when: 'May, June, September and early October. July and August are the peak in every sense: prices roughly triple and the roads to the beaches queue. Much closes from November to April.',
   stay: 'A week. Inland or in Cannigione and Palau is far cheaper than the resorts themselves and ten minutes from the same beaches.',
   move: 'Car, essential. Olbia airport is half an hour away and ferries arrive there from the mainland.',
   eat: 'Sardinian: porceddu (suckling pig), culurgiones, bottarga, pane carasau, and seadas for pudding. Vermentino di Gallura is the local white and is excellent.'
@@ -4231,9 +4231,9 @@ const IT_GUIDE = {
 
 'SAR-golfo-di-orosei': {
   intro: [
-    'The Gulf of Orosei is forty kilometres of limestone cliff on the east coast of Sardinia, inside the Gennargentu national park, with no road along it. The beaches at the bottom — Cala Goloritzé, Cala Mariolu, Cala Luna, Cala Sisine — are reached by boat, or by walking in over the mountain, and there is nothing built on any of them.',
+    'The Gulf of Orosei is forty kilometres of limestone cliff on the east coast of Sardinia, inside the Gennargentu national park, with no road along it. The beaches at the bottom (Cala Goloritzé, Cala Mariolu, Cala Luna, Cala Sisine) are reached by boat, or by walking in over the mountain, and there is nothing built on any of them.',
     'Cala Goloritzé was formed by a landslide in 1962 and has a 143-metre limestone pinnacle standing beside it; it is a national monument and access is capped. The walk in takes about an hour and a half down a steep path from the Golgo plateau.',
-    'Behind the cliffs is the Supramonte, a karst massif of holm oak forest, gorges and sinkholes, including Su Gorropu — one of the deepest canyons in Europe, with walls up to 500 metres. This is the emptiest part of Sardinia and one of the emptiest parts of Italy.'
+    'Behind the cliffs is the Supramonte, a karst massif of holm oak forest, gorges and sinkholes, including Su Gorropu: one of the deepest canyons in Europe, with walls up to 500 metres. This is the emptiest part of Sardinia and one of the emptiest parts of Italy.'
   ],
   see: [
     { n: 'Cala Goloritzé', t: 'walk in, 90 minutes each way',
@@ -4259,8 +4259,8 @@ const IT_GUIDE = {
 
 'SAR-alghero': {
   intro: [
-    'Alghero was taken by the Catalans in 1353, who expelled the inhabitants and repopulated it from Barcelona and Valencia. Seven centuries later the old town still speaks a form of Catalan — Alguerès — alongside Italian, the street signs are bilingual, and the Generalitat of Catalonia maintains cultural links. Locals call it Barceloneta.',
-    'The old town sits on a promontory inside intact sea walls, built by the Aragonese and the Genoese, with seven towers and a walkway along the top that is the town’s evening promenade. The lanes inside are narrow, paved in dark stone and full of coral shops — red coral has been fished here for centuries and is the local craft.',
+    'Alghero was taken by the Catalans in 1353, who expelled the inhabitants and repopulated it from Barcelona and Valencia. Seven centuries later the old town still speaks a form of Catalan, Alguerès, alongside Italian, the street signs are bilingual, and the Generalitat of Catalonia maintains cultural links. Locals call it Barceloneta.',
+    'The old town sits on a promontory inside intact sea walls, built by the Aragonese and the Genoese, with seven towers and a walkway along the top that is the town’s evening promenade. The lanes inside are narrow, paved in dark stone and full of coral shops: red coral has been fished here for centuries and is the local craft.',
     'North of the town the coast runs to Capo Caccia, a huge limestone headland with sheer cliffs and a sea cave at its base, and south to a long stretch of pine-backed sand.'
   ],
   see: [
@@ -4313,7 +4313,7 @@ const IT_GUIDE = {
 
 'SAR-cagliari': {
   intro: [
-    'Cagliari is built on and around a limestone ridge above a natural harbour, with the Castello quarter — the medieval walled citadel built by the Pisans — standing over the rest of the city behind bastions and two white towers. D. H. Lawrence described it as a naked town rising steep, steep, golden-looking, and the view from the sea has not changed.',
+    'Cagliari is built on and around a limestone ridge above a natural harbour, with the Castello quarter, the medieval walled citadel built by the Pisans, standing over the rest of the city behind bastions and two white towers. D. H. Lawrence described it as a naked town rising steep, steep, golden-looking, and the view from the sea has not changed.',
     'It has been Phoenician, Carthaginian, Roman, Byzantine, Pisan, Aragonese and Spanish, and the layers are legible: a Roman amphitheatre cut into the rock, a Pisan tower you can climb, Catalan Gothic doorways, and a Spanish bastion turned into a terrace.',
     'The city also has a lagoon full of flamingos within the municipal boundary and a six-kilometre beach at Poetto a short bus ride from the centre, which is an unusual combination for a regional capital.'
   ],
@@ -4323,7 +4323,7 @@ const IT_GUIDE = {
     { n: 'Torre dell’Elefante and Torre di San Pancrazio',
       d: 'Two Pisan towers of 1305–07, open on one side so you can see the wooden floors inside. Both climbable, with the best views in the city.' },
     { n: 'The National Archaeological Museum',
-      d: 'The nuragic bronzetti — small bronze figures of warriors, wrestlers, shepherds and ships from 1000 BC — are the collection, and they are unlike anything else in the Mediterranean. The giants of Mont’e Prama, two-metre stone statues, are at Cabras but related.' },
+      d: 'The nuragic bronzetti (small bronze figures of warriors, wrestlers, shepherds and ships from 1000 BC) are the collection, and they are unlike anything else in the Mediterranean. The giants of Mont’e Prama, two-metre stone statues, are at Cabras but related.' },
     { n: 'The Roman amphitheatre',
       d: 'Cut directly into the limestone, with the seating carved from bedrock.' },
     { n: 'Poetto beach and the Molentargius lagoon',
@@ -4342,7 +4342,7 @@ const IT_GUIDE = {
 'SAR-neptunes-grotto': {
   intro: [
     'The Grotta di Nettuno is a sea cave at the foot of the Capo Caccia cliffs west of Alghero, discovered by fishermen in the 18th century and open to visitors since the 1950s. It extends about four kilometres into the rock, of which several hundred metres are accessible.',
-    'Inside is a saltwater lake — Lago La Marmora, one of the largest in Europe inside a cave — with columns, draperies and an organ-pipe formation rising directly out of it. The tour is guided, on a fixed walkway, and takes about forty-five minutes.',
+    'Inside is a saltwater lake (Lago La Marmora, one of the largest in Europe inside a cave) with columns, draperies and an organ-pipe formation rising directly out of it. The tour is guided, on a fixed walkway, and takes about forty-five minutes.',
     'Getting there is half the point. The Escala del Cabirol, the goat’s staircase, is 654 steps cut into the vertical cliff face in 1954, descending about 110 metres with the sea directly below. It is a serious climb back up, and the alternative is a boat from Alghero.'
   ],
   see: [
@@ -4367,13 +4367,13 @@ const IT_GUIDE = {
 
 'SAR-su-nuraxi': {
   intro: [
-    'There are around 7,000 nuraghi in Sardinia — drystone towers of stacked basalt blocks, built between roughly 1800 and 1100 BC, with corbelled interior chambers and no mortar. Nobody is certain what they were for: fortresses, watchtowers, temples, chieftains’ residences and status symbols have all been argued. They exist nowhere else on earth.',
+    'There are around 7,000 nuraghi in Sardinia: drystone towers of stacked basalt blocks, built between roughly 1800 and 1100 BC, with corbelled interior chambers and no mortar. Nobody is certain what they were for: fortresses, watchtowers, temples, chieftains’ residences and status symbols have all been argued. They exist nowhere else on earth.',
     'Su Nuraxi at Barumini is the largest and best preserved, and the only one with UNESCO status. A central tower of three storeys, originally perhaps eighteen metres high, is surrounded by a four-tower bastion, and around that is a village of about fifty circular huts with a meeting hut containing a stone bench.',
     'It was entirely buried under a hill until 1949, when heavy rain exposed the stonework and the archaeologist Giovanni Lilliu excavated it over the following decade. The society that built these structures left no writing, which is why the interpretation remains open.'
   ],
   see: [
     { n: 'The central tower', t: 'guided only',
-      d: 'You go inside and climb between the storeys. The corbelled vault — each course stepped slightly inward until the chamber closes — is the technical achievement, built without arch or mortar around 1500 BC.' },
+      d: 'You go inside and climb between the storeys. The corbelled vault, each course stepped slightly inward until the chamber closes, is the technical achievement, built without arch or mortar around 1500 BC.' },
     { n: 'The bastion and courtyard',
       d: 'Four outer towers linked by walls around a courtyard with a well. The whole thing was added some centuries after the central tower.' },
     { n: 'The village',
@@ -4388,12 +4388,12 @@ const IT_GUIDE = {
   when: 'Spring and autumn. The site is open and hot in summer; tours run on the hour and are compulsory.',
   stay: 'Two hours. An hour from Cagliari and often combined with the Giara.',
   move: 'Car. Public transport to Barumini is poor.',
-  eat: 'Barumini has simple places. This is interior Sardinia — lamb, pecorino, pane carasau, Cannonau.'
+  eat: 'Barumini has simple places. This is interior Sardinia: lamb, pecorino, pane carasau, Cannonau.'
 },
 
 'SAR-bosa': {
   intro: [
-    'Bosa is on the west coast, a few kilometres inland on the Temo — the only navigable river in Sardinia. The old town climbs a hill below the Malaspina castle in a mass of houses painted in strong colours, which is unusual in Sardinia and is said to have been a Spanish introduction.',
+    'Bosa is on the west coast, a few kilometres inland on the Temo: the only navigable river in Sardinia. The old town climbs a hill below the Malaspina castle in a mass of houses painted in strong colours, which is unusual in Sardinia and is said to have been a Spanish introduction.',
     'Along the far bank of the river stand the Sas Conzas, a row of 19th-century tanneries in stone, now mostly empty, which worked hides here until the 1960s. They are a listed industrial monument and give the riverfront an unusual character.',
     'The coast road north to Alghero is one of the best drives in Italy: forty-five kilometres of empty hairpins above the sea with no settlements at all, griffon vultures overhead and almost no traffic.'
   ],
@@ -4413,7 +4413,7 @@ const IT_GUIDE = {
   ],
   when: 'May, June, September. Bosa is quiet year-round and pleasant in spring when the hills are green.',
   stay: 'Two nights, or a stop on the west coast drive.',
-  move: 'Car, which is also the point — the coast road is the attraction.',
+  move: 'Car, which is also the point: the coast road is the attraction.',
   eat: 'River eel, which is the local speciality, plus lobster, pecorino, and the Malvasia.'
 },
 
@@ -4421,7 +4421,7 @@ const IT_GUIDE = {
   intro: [
     'Villasimius is at the southeast corner of Sardinia, about an hour from Cagliari along a coast road that improves steadily as it goes. The town itself is unremarkable and modern; the reason to come is the fifteen kilometres of beach and headland either side of it, most of it inside a protected marine area.',
     'The Area Marina Protetta Capo Carbonara covers nearly 9,000 hectares of sea around two islands and a long headland, with zoned restrictions that have kept both the water and the fish in good condition. There are several wrecks and a lot of posidonia meadow.',
-    'The beaches — Punta Molentis, Simius, Porto Giunco, Cala Caterina — are white sand on granite, with the usual Sardinian clarity. Porto Giunco has a saltwater lagoon behind it with flamingos, so you can stand on a spit with the sea on one side and pink birds on the other.'
+    'The beaches (Punta Molentis, Simius, Porto Giunco, Cala Caterina) are white sand on granite, with the usual Sardinian clarity. Porto Giunco has a saltwater lagoon behind it with flamingos, so you can stand on a spit with the sea on one side and pink birds on the other.'
   ],
   see: [
     { n: 'Porto Giunco and Notteri lagoon',
@@ -4447,12 +4447,12 @@ const IT_GUIDE = {
 'MAR-urbino': {
   intro: [
     'Urbino is a walled town on two hills in the Marche, and between about 1444 and 1482 it was one of the most remarkable courts in Europe. Federico da Montefeltro was a mercenary commander who made an enormous fortune hiring out his army and spent it on books, architecture and painters, and the result is concentrated in one building.',
-    'The Palazzo Ducale was designed principally by Luciano Laurana as a palace in the form of a city, with two slender towers between which a triple loggia opens onto the landscape. Federico’s studiolo — a small private study lined with trompe l’oeil intarsia showing half-open cupboards, musical instruments and books — is one of the most refined interiors of the Renaissance.',
+    'The Palazzo Ducale was designed principally by Luciano Laurana as a palace in the form of a city, with two slender towers between which a triple loggia opens onto the landscape. Federico’s studiolo: a small private study lined with trompe l’oeil intarsia showing half-open cupboards, musical instruments and books: is one of the most refined interiors of the Renaissance.',
     'Raphael was born here in 1483, the son of a court painter, and his birthplace is a few hundred metres up the hill. Bramante came from the same province. The university, founded in 1506, keeps the town alive outside the tourist season.'
   ],
   see: [
     { n: 'The Palazzo Ducale and the Galleria Nazionale',
-      d: 'Piero della Francesca’s Flagellation — small, enigmatic and endlessly argued over — along with his Madonna di Senigallia, Raphael’s Mute Woman and Paolo Uccello’s Profanation of the Host.' },
+      d: 'Piero della Francesca’s Flagellation (small, enigmatic and endlessly argued over) along with his Madonna di Senigallia, Raphael’s Mute Woman and Paolo Uccello’s Profanation of the Host.' },
     { n: 'The studiolo',
       d: 'A tiny room entirely panelled in inlaid wood depicting shelves, latticework and objects in perspective, with portraits of great men above. The best intarsia in existence.' },
     { n: 'The Torricini facade',
@@ -4467,7 +4467,7 @@ const IT_GUIDE = {
       d: 'A helical horse ramp inside the palace substructure, built so that riders could reach the stables from the valley without dismounting.' }
   ],
   when: 'Spring and autumn. Urbino is a hill town with steep streets and few visitors outside July and August.',
-  stay: 'One or two nights. It is genuinely remote — no railway — which is part of why it is quiet.',
+  stay: 'One or two nights. It is genuinely remote, no railway, which is part of why it is quiet.',
   move: 'Bus from Pesaro, about an hour. By car, park below and use the lifts up into the town.',
   eat: 'Crescia sfogliata, casciotta d’Urbino (a sheep and cow milk cheese Michelangelo was fond of), truffle from the hills, and Verdicchio from further south.'
 },
@@ -4476,11 +4476,11 @@ const IT_GUIDE = {
   intro: [
     'The Frasassi caves were found in 1971 by a group of local cavers who lowered themselves through a hole in the hillside and dropped into a chamber large enough to hold Milan cathedral. The Abisso Ancona is 180 metres long, 120 wide and 200 high, and it had been sealed for roughly 1.4 million years.',
     'The whole system runs to about thirty kilometres, of which a kilometre and a half is open on the standard tour, on a paved and lit walkway. The formations are exceptional because the cave was undisturbed: the Sala delle Candeline has stalagmites standing in shallow pools like candles, and the Sala dell’Infinito has draperies several metres across.',
-    'The caves sit in a limestone gorge cut by the Sentino, with a small Romanesque abbey and an 18th-century octagonal temple built into a cave mouth on the opposite side — both worth the short walk.'
+    'The caves sit in a limestone gorge cut by the Sentino, with a small Romanesque abbey and an 18th-century octagonal temple built into a cave mouth on the opposite side: both worth the short walk.'
   ],
   see: [
     { n: 'The standard tour', t: '70 minutes, 1.5 km',
-      d: 'Guided, on a flat lit walkway, through the Abisso Ancona, the Sala delle Candeline and the Sala dell’Infinito. Constant 14°C — bring a jacket whatever the season.' },
+      d: 'Guided, on a flat lit walkway, through the Abisso Ancona, the Sala delle Candeline and the Sala dell’Infinito. Constant 14°C, bring a jacket whatever the season.' },
     { n: 'The adventure routes', t: 'blue and red, by arrangement',
       d: 'Caving with overalls, helmet and lamp into non-tourist sections, including crawls and climbs. Booked separately and genuinely more demanding.' },
     { n: 'Tempio del Valadier',
@@ -4492,7 +4492,7 @@ const IT_GUIDE = {
     { n: 'Genga and the museum',
       d: 'The village below, with a small museum holding an ichthyosaur fossil found in the gorge.' }
   ],
-  when: 'Any time — the caves are a constant temperature. Tours run to a timetable and sell out in August and at holidays; book ahead. Closed some dates in winter.',
+  when: 'Any time: the caves are a constant temperature. Tours run to a timetable and sell out in August and at holidays; book ahead. Closed some dates in winter.',
   stay: 'Half a day including the temple walk.',
   move: 'Car, or train to Genga-San Vittore Terme, which is close to the ticket office. A shuttle runs to the cave entrance.',
   eat: 'The valley has simple places. Marchigiana cooking: crescia, rabbit, truffle, and Verdicchio.'
@@ -4512,7 +4512,7 @@ const IT_GUIDE = {
     { n: 'Sirolo and Numana',
       d: 'Two small towns on the cliff with belvederes over the coast. Sirolo has a piazza that ends in a drop to the sea.' },
     { n: 'The Passo del Lupo trail',
-      d: 'A path down the cliff to the Due Sorelle viewpoint, steep and partly eroded — check whether the lower section is open before setting out.' },
+      d: 'A path down the cliff to the Due Sorelle viewpoint, steep and partly eroded: check whether the lower section is open before setting out.' },
     { n: 'Rosso Conero', t: 'the slopes inland',
       d: 'Montepulciano grown on limestone, producing a firmer and more structured wine than the grape gives in Abruzzo. Several producers take visitors.' },
     { n: 'The Mezzavalle beach',
@@ -4528,7 +4528,7 @@ const IT_GUIDE = {
 
 'MAR-ascoli-piceno': {
   intro: [
-    'Ascoli Piceno is built almost entirely of travertine — the pale hard limestone quarried nearby — including the paving, which has been polished by use into something close to a mirror. Piazza del Popolo, enclosed on three sides by a 16th-century arcade with the Gothic church of San Francesco at one end, is among the handsomest squares in Italy and far less known than it should be.',
+    'Ascoli Piceno is built almost entirely of travertine, the pale hard limestone quarried nearby, including the paving, which has been polished by use into something close to a mirror. Piazza del Popolo, enclosed on three sides by a 16th-century arcade with the Gothic church of San Francesco at one end, is among the handsomest squares in Italy and far less known than it should be.',
     'The town stands between two rivers at the confluence of the Tronto and the Castellano, with a Roman bridge still in use and a street plan that is substantially Roman. It was the capital of the Piceni, who fought Rome in the Social War of 91 BC, and the town has kept a certain separateness since.',
     'Its contribution to Italian eating is the oliva all’ascolana: a large green olive, stoned, stuffed with a mixture of three meats, breaded and deep fried. It sounds like a snack and is in fact a considerable undertaking.'
   ],
@@ -4536,7 +4536,7 @@ const IT_GUIDE = {
     { n: 'Piazza del Popolo',
       d: 'Travertine paved and arcaded, with the Palazzo dei Capitani and San Francesco. Caffè Meletti on one side is a liberty-style café serving the local anisette.' },
     { n: 'Piazza Arringo and the Pinacoteca',
-      d: 'The older square, with the cathedral holding a Carlo Crivelli polyptych — Crivelli worked in the Marche and his spiky, jewel-like painting is best seen here.' },
+      d: 'The older square, with the cathedral holding a Carlo Crivelli polyptych: Crivelli worked in the Marche and his spiky, jewel-like painting is best seen here.' },
     { n: 'The medieval towers',
       d: 'Ascoli had around two hundred; some fifty survive in whole or part, which is why it is sometimes called the city of a hundred towers.' },
     { n: 'The Ponte Romano and Porta Solestà',
@@ -4548,21 +4548,21 @@ const IT_GUIDE = {
   ],
   when: 'Spring and autumn. The Quintana is in July and August. Note that the 2016 earthquakes damaged parts of the province; most of Ascoli itself was spared.',
   stay: 'Two nights, and a good base for the Sibillini.',
-  move: 'Walk; the centre is flat and compact. Trains are slow — the car is better.',
+  move: 'Walk; the centre is flat and compact. Trains are slow: the car is better.',
   eat: 'Olive all’ascolana, fritto misto all’ascolana (olives, lamb, artichoke and custard squares, all fried), and the anisette Meletti. Pecorino and Passerina are the local whites.'
 },
 
 'MAR-monti-sibillini': {
   intro: [
     'The Sibillini are a compact limestone massif on the Marche–Umbria border, rising to 2,476 metres at Monte Vettore, with rounded summits, deep gorges and very few trees above the valleys. The name comes from the Sibyl, who medieval legend placed in a cave near Monte Sibilla, and the range has a long association with necromancy and prophecy.',
-    'The Piano Grande at Castelluccio is the set piece: a high karst plain at 1,350 metres, almost perfectly flat, five kilometres across, with no drainage outlet — the water sinks through a swallow hole. Every year in late spring and early summer the lentil fields flower and the entire plain turns red, yellow, blue and white in bands.',
+    'The Piano Grande at Castelluccio is the set piece: a high karst plain at 1,350 metres, almost perfectly flat, five kilometres across, with no drainage outlet: the water sinks through a swallow hole. Every year in late spring and early summer the lentil fields flower and the entire plain turns red, yellow, blue and white in bands.',
     'Castelluccio village, on a hill in the middle of it, was almost completely destroyed by the earthquakes of October 2016. Reconstruction has been slow and the village is still largely rubble and temporary structures. The flowering continues, and the farmers are still working.'
   ],
   see: [
     { n: 'La Fiorita', t: 'late May to early July',
       d: 'The lentil flowering on the Piano Grande. Timing varies by a fortnight with the season; check locally before travelling. Parking and access are managed at the peak.' },
     { n: 'Monte Vettore', t: 'a long day walk',
-      d: 'The highest summit, usually climbed from Forca di Presta, with Lago di Pilato in a cirque below — a glacial lake holding a crustacean found nowhere else, and the lake where Pilate’s body was supposedly dumped.' },
+      d: 'The highest summit, usually climbed from Forca di Presta, with Lago di Pilato in a cirque below: a glacial lake holding a crustacean found nowhere else, and the lake where Pilate’s body was supposedly dumped.' },
     { n: 'Castelluccio',
       d: 'The village in the middle of the plain, still rebuilding after 2016. Visit with that in mind; the lentils are the economy.' },
     { n: 'Gola dell’Infernaccio',
@@ -4583,7 +4583,7 @@ const IT_GUIDE = {
   intro: [
     'Campo Imperatore is a high plain at around 1,800 metres under the Gran Sasso, about twenty kilometres long and eight across, treeless, grazed by sheep and horses, and known as Little Tibet. It is the largest plateau in the Apennines and it looks like nowhere else in Italy.',
     'Sergio Leone and others shot westerns here, and the emptiness is genuine: there are no settlements at all on the plain, only a few seasonal huts, an observatory and a hotel at the head of the cable car. That hotel is where Mussolini was imprisoned in 1943 after his arrest, and from where German paratroopers in gliders extracted him in September of that year.',
-    'The Gran Sasso above it rises to 2,912 metres at the Corno Grande, the highest peak in the Apennines, and holds the Calderone — the southernmost glacier in Europe, now reduced to a small permanent snowfield and likely to disappear.'
+    'The Gran Sasso above it rises to 2,912 metres at the Corno Grande, the highest peak in the Apennines, and holds the Calderone: the southernmost glacier in Europe, now reduced to a small permanent snowfield and likely to disappear.'
   ],
   see: [
     { n: 'The plain itself', t: 'drive or walk',
@@ -4601,7 +4601,7 @@ const IT_GUIDE = {
     { n: 'The wild horses and the sheep',
       d: 'The plain has been grazed by transhumant flocks for millennia and still is. Horses roam loose in summer.' }
   ],
-  when: 'June to October for the plain — it is snowbound and the road is closed much of the winter, though the ski area operates. Wildflowers in June, and the light in September is the best.',
+  when: 'June to October for the plain: it is snowbound and the road is closed much of the winter, though the ski area operates. Wildflowers in June, and the light in September is the best.',
   stay: 'Two or three nights at Santo Stefano or Castel del Monte.',
   move: 'Car. The cable car from Fonte Cerreto is the alternative. Fill up with fuel before going up; there is nothing on the plain.',
   eat: 'Abruzzese mountain food: arrosticini (skewers of castrated mutton grilled over a long narrow brazier), pecorino, lentils from Santo Stefano, and Montepulciano d’Abruzzo.'
@@ -4611,7 +4611,7 @@ const IT_GUIDE = {
   intro: [
     'Rocca Calascio is a ruined fortress at 1,460 metres, which makes it the highest in the Apennines and one of the highest in Europe. It is built of white limestone, roofless, with four round corner towers around a square keep, standing on a bare ridge with the Gran Sasso behind it and a drop on every side.',
     'It was built from the 10th century as a watchtower, part of a chain of signal posts across Abruzzo, and extended in the 14th. An earthquake in 1461 destroyed much of it and the village below was gradually abandoned. Nobody has lived in the rocca since.',
-    'Just below it stands Santa Maria della Pietà, a small octagonal church of the 16th or 17th century, alone on the ridge. The combination — ruined castle, octagonal chapel, empty mountain — has made it a film location, including Ladyhawke and parts of The Name of the Rose.'
+    'Just below it stands Santa Maria della Pietà, a small octagonal church of the 16th or 17th century, alone on the ridge. The combination (ruined castle, octagonal chapel, empty mountain) has made it a film location, including Ladyhawke and parts of The Name of the Rose.'
   ],
   see: [
     { n: 'The fortress', t: 'free, always open',
@@ -4623,11 +4623,11 @@ const IT_GUIDE = {
     { n: 'The abandoned village of Calascio',
       d: 'Below the fortress, partly ruined and partly restored, with a few residents and a couple of places to eat.' },
     { n: 'Santo Stefano di Sessanio', t: '7 km',
-      d: 'A Medici village restored as an albergo diffuso — rooms scattered through the old houses — with the Gran Sasso behind.' },
+      d: 'A Medici village restored as an albergo diffuso, rooms scattered through the old houses, with the Gran Sasso behind.' },
     { n: 'Campo Imperatore', t: '20 minutes',
       d: 'The high plain, easily combined into the same day.' }
   ],
-  when: 'Late spring to autumn. The approach road can be snowbound in winter. Early morning and evening are both the best light and the quietest — it gets busy in the middle of summer days.',
+  when: 'Late spring to autumn. The approach road can be snowbound in winter. Early morning and evening are both the best light and the quietest: it gets busy in the middle of summer days.',
   stay: 'Two hours at the site. Stay at Santo Stefano or Castel del Monte to catch the light.',
   move: 'Car to the lower car park, then fifteen minutes on foot uphill. In peak season a shuttle runs from Calascio village.',
   eat: 'Arrosticini and lentils in the villages below. There is a bar near the fortress in season.'
@@ -4651,7 +4651,7 @@ const IT_GUIDE = {
     { n: 'Pescasseroli',
       d: 'The main village and park headquarters, with a visitor centre and the organised walks and guided outings.' },
     { n: 'The autumn colour', t: 'late October',
-      d: 'The beech forests turn comprehensively and the park is at its best — also the season when bears are feeding hard before denning.' },
+      d: 'The beech forests turn comprehensively and the park is at its best: also the season when bears are feeding hard before denning.' },
     { n: 'Night skies',
       d: 'Very dark, and the park runs astronomy evenings in summer.' }
   ],
@@ -4665,7 +4665,7 @@ const IT_GUIDE = {
   intro: [
     'Scanno is a stone village at 1,050 metres above a lake of the same name, in a steep valley in the Abruzzo mountains. The old centre is a dense tangle of tall grey houses, external staircases and arched passages, almost unaltered, and it is built on a slope severe enough that roofs are at the level of neighbouring doorways.',
     'It became unexpectedly famous among photographers. Henri Cartier-Bresson came in 1951 and made a series here, and Mario Giacomelli followed in the late 1950s with images of the village women in traditional black dress that became among the best-known Italian photographs of the century. Several other photographers followed, and the village has a small museum about it.',
-    'A handful of elderly women still wear the costume, which is not a tourist performance — it is a surviving habit, and it is widely thought to preserve an eastern or Balkan influence of uncertain origin.'
+    'A handful of elderly women still wear the costume, which is not a tourist performance: it is a surviving habit, and it is widely thought to preserve an eastern or Balkan influence of uncertain origin.'
   ],
   see: [
     { n: 'The old village',
@@ -4677,7 +4677,7 @@ const IT_GUIDE = {
     { n: 'The photography museum',
       d: 'Small, about the village’s unusual place in the history of Italian photography.' },
     { n: 'The costume',
-      d: 'Worn by a few women daily and by more at festivals. The Scanno filigree jewellery that goes with it is still made locally — the presentosa, a star-shaped pendant, is the characteristic piece.' },
+      d: 'Worn by a few women daily and by more at festivals. The Scanno filigree jewellery that goes with it is still made locally: the presentosa, a star-shaped pendant, is the characteristic piece.' },
     { n: 'Walking in the Marsicani',
       d: 'Paths climb from the village into the mountains, with the national park a short drive south.' }
   ],
@@ -4689,7 +4689,7 @@ const IT_GUIDE = {
 
 'ABR-costa-dei-trabocchi': {
   intro: [
-    'Between Ortona and Vasto the Abruzzo coast is lined with trabocchi — timber fishing machines built on stilts out from the rocks, with long articulated arms carrying a square net that is lowered and raised by winch. They were built to fish without going to sea, on a coast where the weather makes small boats risky.',
+    'Between Ortona and Vasto the Abruzzo coast is lined with trabocchi: timber fishing machines built on stilts out from the rocks, with long articulated arms carrying a square net that is lowered and raised by winch. They were built to fish without going to sea, on a coast where the weather makes small boats risky.',
     'Gabriele d’Annunzio, who was from Pescara, described one as resembling a colossal amphibious spider, which is exact. Some are centuries old in design though rebuilt many times; around twenty survive along this stretch.',
     'A number have been converted into restaurants, where you eat on the platform over the water with the net below you. The old coastal railway line has been converted into a cycle path running the length of the coast, which is the best way to see them.'
   ],
@@ -4715,9 +4715,9 @@ const IT_GUIDE = {
 
 'ABR-sulmona': {
   intro: [
-    'Sulmona sits in a broad basin ringed by the Majella and Morrone massifs, which makes the approach dramatic from any direction. Ovid was born here in 43 BC and the town has never let it go — the letters SMPE, Sulmo mihi patria est, from his verse, appear on the civic arms and all over the town.',
+    'Sulmona sits in a broad basin ringed by the Majella and Morrone massifs, which makes the approach dramatic from any direction. Ovid was born here in 43 BC and the town has never let it go: the letters SMPE, Sulmo mihi patria est, from his verse, appear on the civic arms and all over the town.',
     'The medieval aqueduct runs along one side of Piazza Garibaldi on twenty-one arches, built in 1256, and the square beneath it holds a market twice a week and a Baroque fountain. It is one of the most satisfying urban spaces in Abruzzo.',
-    'The town’s product is confetti — sugared almonds — which have been made here since at least the 15th century and are assembled into elaborate flowers, bouquets and animals with wire and tulle. Several factories are open and the craft is genuinely local rather than a revival.'
+    'The town’s product is confetti, sugared almonds, which have been made here since at least the 15th century and are assembled into elaborate flowers, bouquets and animals with wire and tulle. Several factories are open and the craft is genuinely local rather than a revival.'
   ],
   see: [
     { n: 'Piazza Garibaldi and the aqueduct',
@@ -4729,7 +4729,7 @@ const IT_GUIDE = {
     { n: 'The Santissima Annunziata',
       d: 'A complex combining a Gothic palace facade with a Baroque church, which sounds wrong and works.' },
     { n: 'The Morrone hermitage and Santo Spirito',
-      d: 'Above the town, the hermitage where Pietro da Morrone lived before being dragged out to become Pope Celestine V in 1294 — the pope who resigned after five months and whom Dante probably put in the vestibule of hell for it.' },
+      d: 'Above the town, the hermitage where Pietro da Morrone lived before being dragged out to become Pope Celestine V in 1294: the pope who resigned after five months and whom Dante probably put in the vestibule of hell for it.' },
     { n: 'The Majella', t: 'behind the town',
       d: 'A national park of limestone and beech, with hermitages cut into the rock and some of the best walking in the Apennines.' }
   ],

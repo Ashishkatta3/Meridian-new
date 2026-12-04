@@ -52,7 +52,10 @@ function isClockVsSun(p){
    December, twenty-one in June, and it changes by about six
    minutes a day through the shoulder seasons.
    ===================================================== */
-function isDaylight(p){ return lkDaylight(p); }
+/* Named isDaylightFor, not isDaylight: core/sun.js already owns the
+   bare name for the day-or-night theme switch, and this file loads
+   after it, so the country prefix would have clobbered it. */
+function isDaylightFor(p){ return lkDaylight(p); }
 
 /* `wx` is optional: pass the forecast and the figures come from
    Open-Meteo, which is right to the minute at this latitude. */

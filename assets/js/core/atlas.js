@@ -129,6 +129,21 @@ const ATLAS_COUNTRIES = [
     ids: () => atRef(() => VN_PLACE_IDS, []), get: id => atRef(() => vnPlaceGet(id), null),
     region: c => atRef(() => vnRegionName(c), c), kind: k => atRef(() => vnKindLabel(k), k),
     regions: () => atRef(() => VN_REGIONS, {}) },
+
+  { cc: 'CN', name: 'China', continent: 'Asia', slug: 'china',
+    ids: () => atRef(() => CN_PLACE_IDS, []), get: id => atRef(() => cnPlaceGet(id), null),
+    region: c => atRef(() => cnRegionName(c), c), kind: k => atRef(() => cnKindLabel(k), k),
+    regions: () => atRef(() => CN_REGIONS, {}) },
+
+  { cc: 'ID', name: 'Indonesia', continent: 'Asia', slug: 'indonesia',
+    ids: () => atRef(() => ID_PLACE_IDS, []), get: id => atRef(() => idPlaceGet(id), null),
+    region: c => atRef(() => idRegionName(c), c), kind: k => atRef(() => idKindLabel(k), k),
+    regions: () => atRef(() => ID_REGIONS, {}) },
+
+  { cc: 'TR', name: 'Turkey', continent: 'Asia', slug: 'turkey',
+    ids: () => atRef(() => TR_PLACE_IDS, []), get: id => atRef(() => trPlaceGet(id), null),
+    region: c => atRef(() => trRegionName(c), c), kind: k => atRef(() => trKindLabel(k), k),
+    regions: () => atRef(() => TR_REGIONS, {}) },
 ];
 
 /* The order continents appear in on the world page. Alphabetical

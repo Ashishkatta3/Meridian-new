@@ -39,9 +39,9 @@ const IN_GUIDE = {
 /* ===================== UTTAR PRADESH ===================== */
 'UTP-agra': {
   intro: [
-    'The Taj Mahal is the most photographed building on earth and it survives the familiarity, which very few things do. What photographs do not carry is the scale — it is far larger than it looks in pictures — and the material. The marble is translucent to a depth of a few millimetres, so it takes the colour of whatever light is falling on it: pink before dawn, white at midday, gold at sunset, and a kind of blue-grey under a full moon.',
+    'The Taj Mahal is the most photographed building on earth and it survives the familiarity, which very few things do. What photographs do not carry is the scale, it is far larger than it looks in pictures, and the material. The marble is translucent to a depth of a few millimetres, so it takes the colour of whatever light is falling on it: pink before dawn, white at midday, gold at sunset, and a kind of blue-grey under a full moon.',
     'It was built by Shah Jahan for Mumtaz Mahal, who died in 1631 having her fourteenth child, and it took around twenty-two years. The symmetry is total except for one thing: Shah Jahan’s own cenotaph, added later by his son, sits off-centre beside hers. That asymmetry is the single most moving detail in the building, because it was not part of the plan.',
-    'Agra itself is a hard city — crowded, hustling and not especially interested in you except as a customer. That is worth knowing in advance so it does not spoil the monuments, of which there are three of World Heritage rank within a few kilometres.'
+    'Agra itself is a hard city: crowded, hustling and not especially interested in you except as a customer. That is worth knowing in advance so it does not spoil the monuments, of which there are three of World Heritage rank within a few kilometres.'
   ],
   see: [
     { n: 'The Taj Mahal at sunrise', t: 'first entry',
@@ -57,48 +57,48 @@ const IN_GUIDE = {
   ],
   when: 'October to March. April to June is brutal on the plains, and the monsoon brings humidity rather than relief. December and January bring fog that can hide the building entirely until mid-morning and disrupt trains.',
   stay: 'One full day and two nights, arriving the evening before so you can be at the gate at opening. Two days if you are adding Fatehpur Sikri properly.',
-  move: 'The Gatimaan and Shatabdi trains from Delhi take under two hours and are far better than the road. Within Agra, use the electric autos near the monuments — petrol vehicles are banned within a radius of the Taj.',
+  move: 'The Gatimaan and Shatabdi trains from Delhi take under two hours and are far better than the road. Within Agra, use the electric autos near the monuments: petrol vehicles are banned within a radius of the Taj.',
   eat: 'Agra is known for petha, a translucent ash-gourd sweet, which is an acquired taste. The Mughlai food is good but Lucknow does it better; eat well at your hotel and save your appetite.'
 },
 
 'UTP-varanasi': {
   intro: [
-    'Varanasi is probably the oldest continuously inhabited city on earth, and it is where Hindus come to die. Dying here, or being cremated here, is believed to break the cycle of rebirth, so the city has an entire economy built around death — hospices for people waiting, wood merchants selling by the kilo, and two ghats where the fires have not gone out in living memory.',
+    'Varanasi is probably the oldest continuously inhabited city on earth, and it is where Hindus come to die. Dying here, or being cremated here, is believed to break the cycle of rebirth, so the city has an entire economy built around death: hospices for people waiting, wood merchants selling by the kilo, and two ghats where the fires have not gone out in living memory.',
     'That sounds grim and is not. The overwhelming impression is of life at an extraordinary density: eighty-eight ghats along a four-kilometre bend of the Ganges, with people bathing, washing clothes, doing yoga, playing cricket, giving massages, and burning their dead, all within a few hundred metres of each other and all entirely unselfconscious about it.',
     'It is also genuinely difficult. The lanes behind the ghats are too narrow for cars and barely wide enough for two people and a cow. You will get lost, repeatedly. Accept it early.'
   ],
   see: [
     { n: 'A boat at dawn', t: 'the thing to do first',
-      d: 'Hire a rowing boat — not a motorboat — an hour before sunrise and go upstream along the ghats. The light comes up behind you over the sandbank on the far side, and the whole city is awake and in the water. Nothing else in India is quite like it.' },
+      d: 'Hire a rowing boat, not a motorboat, an hour before sunrise and go upstream along the ghats. The light comes up behind you over the sandbank on the far side, and the whole city is awake and in the water. Nothing else in India is quite like it.' },
     { n: 'Ganga Aarti at Dashashwamedh', t: 'every evening',
       d: 'A choreographed fire ceremony performed by young priests on platforms at the water’s edge, with bells, conches and a very large crowd. Watch from a boat on the river rather than the steps, where you will see nothing.' },
     { n: 'Manikarnika Ghat', t: 'with care',
       d: 'The main burning ghat, working around the clock. You may watch from a respectful distance; do not photograph, and refuse firmly anyone who offers to guide you upstairs for a donation, which is a long-running scam on grieving families and tourists alike.' },
     { n: 'The lanes of the old city',
-      d: 'Between the ghats and Vishwanath Gali — silk shops, paan sellers, shrines every few metres, and the best lassi in India at a couple of famous holes in the wall. Go without a destination.' },
+      d: 'Between the ghats and Vishwanath Gali: silk shops, paan sellers, shrines every few metres, and the best lassi in India at a couple of famous holes in the wall. Go without a destination.' },
     { n: 'Sarnath', t: 'half a day',
-      d: 'Ten kilometres out, where the Buddha preached his first sermon. A complete change of register — green, quiet, ordered — and a useful antidote after two days in the lanes.' }
+      d: 'Ten kilometres out, where the Buddha preached his first sermon. A complete change of register (green, quiet, ordered) and a useful antidote after two days in the lanes.' }
   ],
   when: 'November to February is cool and clear, though January fog is common. Avoid May and June, when the plains hit forty-five degrees. The monsoon raises the river and can submerge the lower ghats entirely.',
   stay: 'Three nights. Two is enough to see it and not enough to stop feeling assaulted by it.',
   move: 'Fly or take an overnight train from Delhi. In the old city you walk, and everything else is a cycle rickshaw or an auto to the edge of the lanes. Do not attempt to drive.',
-  eat: 'Strictly vegetarian in the old city, and very good: kachori sabzi for breakfast, chaat in the afternoon, and malaiyyo — a saffron milk foam — in winter only.'
+  eat: 'Strictly vegetarian in the old city, and very good: kachori sabzi for breakfast, chaat in the afternoon, and malaiyyo, a saffron milk foam, in winter only.'
 },
 
 /* ===================== RAJASTHAN ===================== */
 'RAJ-jaipur': {
   intro: [
-    'Jaipur was built from nothing in 1727 by Sawai Jai Singh II, an astronomer-king who laid it out on a nine-square grid taken from an ancient treatise on architecture, with streets of fixed widths and a wall around the whole thing. It was the first planned city in India and it still works — the old city remains legible in a way almost no other Indian city of its age is.',
+    'Jaipur was built from nothing in 1727 by Sawai Jai Singh II, an astronomer-king who laid it out on a nine-square grid taken from an ancient treatise on architecture, with streets of fixed widths and a wall around the whole thing. It was the first planned city in India and it still works: the old city remains legible in a way almost no other Indian city of its age is.',
     'The pink is more recent and more mundane: the city was painted terracotta in 1876 to welcome the Prince of Wales, and a municipal order has kept it that way ever since.',
     'What makes Jaipur a better first stop in Rajasthan than its rivals is that it does several things well rather than one thing superbly. There is a fort, a palace, an observatory, a serious craft economy and a food scene, all within half an hour of each other.'
   ],
   see: [
     { n: 'Amber Fort', t: 'go at opening',
-      d: 'Eleven kilometres out, on a ridge above a lake, and the best single sight in the city. Walk up rather than taking an elephant — the animals work in heat that they should not. The mirrored Sheesh Mahal inside is the showpiece.' },
+      d: 'Eleven kilometres out, on a ridge above a lake, and the best single sight in the city. Walk up rather than taking an elephant: the animals work in heat that they should not. The mirrored Sheesh Mahal inside is the showpiece.' },
     { n: 'Jantar Mantar', t: 'an hour, with a guide',
       d: 'Jai Singh’s observatory: nineteen masonry instruments built to measure time, declination and the positions of the stars, including the largest stone sundial in the world, accurate to two seconds. Incomprehensible without a guide and remarkable with one.' },
     { n: 'The City Palace',
-      d: 'Still partly the family’s home. The textile and armoury collections are excellent, and the four painted doorways in Pritam Niwas Chowk — one per season — are the most photographed corner in Jaipur for good reason.' },
+      d: 'Still partly the family’s home. The textile and armoury collections are excellent, and the four painted doorways in Pritam Niwas Chowk, one per season, are the most photographed corner in Jaipur for good reason.' },
     { n: 'Hawa Mahal', t: 'from the street',
       d: 'The honeycomb facade of nine hundred and fifty-three windows, built so royal women could watch processions unseen. It is one room deep and mostly a wall; see it from the café opposite at breakfast.' },
     { n: 'Block printing at Bagru or Sanganer',
@@ -106,7 +106,7 @@ const IN_GUIDE = {
     { n: 'Chandpole and Johari bazaars',
       d: 'The old city markets, still organised by trade. Silver in one lane, marble idols in another, wedding brocade in a third.' }
   ],
-  when: 'October to March. Diwali, usually October or November, is spectacular here — the whole walled city is lit and judged in a municipal competition. April to June is above forty degrees.',
+  when: 'October to March. Diwali, usually October or November, is spectacular here: the whole walled city is lit and judged in a municipal competition. April to June is above forty degrees.',
   stay: 'Three nights. Two leaves you choosing between the fort and the old city.',
   move: 'Four to five hours from Delhi on the expressway, or a comfortable train. Autos and app cabs within the city; the old city is best walked.',
   eat: 'Rajasthani thali, which is sweeter and heavier than you expect, and dal baati churma. Laal maas is the local mutton curry and is genuinely fiery. The pyaaz kachori at the old sweet shops is the thing to eat standing up.'
@@ -114,7 +114,7 @@ const IN_GUIDE = {
 
 'RAJ-udaipur': {
   intro: [
-    'Udaipur was founded in 1559 after Chittorgarh fell, by a dynasty — the Sisodias of Mewar — that made a point of never submitting to the Mughals when every other Rajput house had. That refusal is the city’s founding posture and it still shapes how it talks about itself.',
+    'Udaipur was founded in 1559 after Chittorgarh fell, by a dynasty, the Sisodias of Mewar, that made a point of never submitting to the Mughals when every other Rajput house had. That refusal is the city’s founding posture and it still shapes how it talks about itself.',
     'The setting is the thing. Lake Pichola was dammed and enlarged to create it, and the City Palace runs for nearly a quarter of a mile along the eastern shore, growing by accretion over four hundred years as each maharana added to it. Two island palaces sit out on the water, one of which is now among the more famous hotels in the world.',
     'It is the most immediately beautiful city in Rajasthan and the most touristed per square metre. The old lanes around Jagdish Temple are essentially one continuous shop. Walk ten minutes further and that stops.'
   ],
@@ -122,7 +122,7 @@ const IN_GUIDE = {
     { n: 'The City Palace', t: 'two to three hours',
       d: 'Enter from the main gate and work upward through courtyards that get smaller and more private as you climb, ending on terraces looking down on the lake. The mirror work, the peacock mosaics and the sheer accumulated layering are the point.' },
     { n: 'A boat on Lake Pichola', t: 'late afternoon',
-      d: 'The standard trip goes past the Lake Palace and stops at Jag Mandir island. Go an hour before sunset — the light on the palace wall from the water is what people come to Udaipur for.' },
+      d: 'The standard trip goes past the Lake Palace and stops at Jag Mandir island. Go an hour before sunset: the light on the palace wall from the water is what people come to Udaipur for.' },
     { n: 'The Monsoon Palace', t: 'sunset',
       d: 'A hilltop shell above the city, built to watch the rains come in. The building is empty; the view over the lakes and the Aravallis is the reason to go.' },
     { n: 'Bagore ki Haveli',
@@ -132,16 +132,16 @@ const IN_GUIDE = {
     { n: 'Shilpgram and the craft villages',
       d: 'A rural arts complex outside town, and a useful introduction to Mewar’s miniature painting tradition, which you can then see done properly in the small studios in the old city.' }
   ],
-  when: 'September to March. The weeks just after the monsoon are the best of the year — the lakes are full, which is not guaranteed in a dry year, and everything is green.',
+  when: 'September to March. The weeks just after the monsoon are the best of the year: the lakes are full, which is not guaranteed in a dry year, and everything is green.',
   stay: 'Three nights. It is also the most pleasant base in Rajasthan for simply stopping for a while.',
   move: 'Fly in, or take the overnight train from Delhi. The old city is walkable; everything else is a short auto ride.',
-  eat: 'Mewari food is milder than Marwari — gatte ki sabzi, dal baati, and a lot of cooking with asafoetida. The rooftop restaurants all have the same view and broadly the same menu; eat at the ones the locals use on the Hanuman Ghat side.'
+  eat: 'Mewari food is milder than Marwari: gatte ki sabzi, dal baati, and a lot of cooking with asafoetida. The rooftop restaurants all have the same view and broadly the same menu; eat at the ones the locals use on the Hanuman Ghat side.'
 },
 
 'RAJ-jodhpur': {
   intro: [
     'Mehrangarh is the most intact fort in India and arguably the most dramatic. It stands on a hundred-and-twenty-metre cliff that has been scarped smooth, so the walls and the rock below them read as one continuous vertical surface. There are cannonball scars on the second gate, left there deliberately.',
-    'Below it the old city is blue — painted with a lime and copper-sulphate wash that was originally a Brahmin marker and then spread because it repels insects and keeps houses cool. Seen from the ramparts at the right hour it is genuinely startling.',
+    'Below it the old city is blue: painted with a lime and copper-sulphate wash that was originally a Brahmin marker and then spread because it repels insects and keeps houses cool. Seen from the ramparts at the right hour it is genuinely startling.',
     'Jodhpur was the capital of Marwar, the land of death, on the edge of the Thar, and the harshness shows in the food, which is the richest and heaviest in Rajasthan for exactly the reasons you would expect.'
   ],
   see: [
@@ -164,8 +164,8 @@ const IN_GUIDE = {
 
 'RAJ-jaisalmer': {
   intro: [
-    'Jaisalmer Fort is one of very few living forts left in the world — around three thousand people still live inside the walls, in houses their families have held for generations, with shops, temples and hotels among them. That is the whole character of the place and also its central problem: the fort was built in the twelfth century with no drainage for modern water use, and the seepage has been undermining the foundations for decades.',
-    'Everything is built from the same yellow sandstone, which at sunset goes the colour of a lit lamp. The old merchant havelis below the fort — Patwon ki Haveli in particular — carry some of the most intricate stone carving in India, done by families who grew rich on the camel caravan trade between Delhi and Central Asia.',
+    'Jaisalmer Fort is one of very few living forts left in the world: around three thousand people still live inside the walls, in houses their families have held for generations, with shops, temples and hotels among them. That is the whole character of the place and also its central problem: the fort was built in the twelfth century with no drainage for modern water use, and the seepage has been undermining the foundations for decades.',
+    'Everything is built from the same yellow sandstone, which at sunset goes the colour of a lit lamp. The old merchant havelis below the fort, Patwon ki Haveli in particular, carry some of the most intricate stone carving in India, done by families who grew rich on the camel caravan trade between Delhi and Central Asia.',
     'Then the trade routes moved, and then Partition closed the border forty kilometres away, and Jaisalmer became a garrison town at the end of the line. Tourism is what has brought it back.'
   ],
   see: [
@@ -183,19 +183,19 @@ const IN_GUIDE = {
   when: 'November to February. The desert is genuinely cold at night in December. The Desert Festival in February is worth timing for. Summer here is among the hottest places in India.',
   stay: 'Two nights, plus one in the desert.',
   move: 'Overnight train from Jodhpur or Delhi, which is the pleasant way to arrive. The town is walkable.',
-  eat: 'Simple desert food — ker sangri, made from a bean and a berry that grow wild out there, is the local speciality and is unlike anything else.'
+  eat: 'Simple desert food: ker sangri, made from a bean and a berry that grow wild out there, is the local speciality and is unlike anything else.'
 },
 
 /* ===================== MAHARASHTRA ===================== */
 'MAH-mumbai': {
   intro: [
-    'Mumbai was seven islands, given to Charles II as part of a Portuguese dowry in 1661 and leased to the East India Company for ten pounds a year. The channels between them were filled in over two centuries of reclamation, which is why the city has the shape it does — a narrow peninsula with nowhere to grow except up and outward along two railway lines that carry something like seven million people a day.',
+    'Mumbai was seven islands, given to Charles II as part of a Portuguese dowry in 1661 and leased to the East India Company for ten pounds a year. The channels between them were filled in over two centuries of reclamation, which is why the city has the shape it does: a narrow peninsula with nowhere to grow except up and outward along two railway lines that carry something like seven million people a day.',
     'It is the richest city in India and has the largest slum population of any city in the world, frequently on the same street. It is also the most open: the standard observation that Mumbai asks what you do while Delhi asks who you know is a cliché because it is true.',
-    'For a visitor, the south of the city is the compact part that rewards walking — a remarkable ensemble of Victorian Gothic and Art Deco that was made World Heritage in 2018, on the grounds that there is more Art Deco here than anywhere outside Miami.'
+    'For a visitor, the south of the city is the compact part that rewards walking: a remarkable ensemble of Victorian Gothic and Art Deco that was made World Heritage in 2018, on the grounds that there is more Art Deco here than anywhere outside Miami.'
   ],
   see: [
     { n: 'The Fort district on foot', t: 'a morning',
-      d: 'Start at Chhatrapati Shivaji Terminus — a Gothic railway station of 1888 that is also one of the busiest in the world — and walk south past the High Court, the University and Flora Fountain to Horniman Circle. The whole ensemble was built in about forty years.' },
+      d: 'Start at Chhatrapati Shivaji Terminus, a Gothic railway station of 1888 that is also one of the busiest in the world, and walk south past the High Court, the University and Flora Fountain to Horniman Circle. The whole ensemble was built in about forty years.' },
     { n: 'Elephanta Caves', t: 'half a day',
       d: 'An hour by boat from the Gateway of India to sixth-century rock-cut Shiva caves, with a six-metre three-headed Sadashiva at the back that is among the great pieces of Indian sculpture.' },
     { n: 'Dharavi, with the right operator',
@@ -203,29 +203,29 @@ const IN_GUIDE = {
     { n: 'Marine Drive and Chowpatty at dusk',
       d: 'The curve of the bay with the lights coming on, which is why it is called the Queen’s Necklace. Walk it and eat bhelpuri at the far end.' },
     { n: 'The Kala Ghoda galleries and the Prince of Wales Museum',
-      d: 'The museum — now Chhatrapati Shivaji Maharaj Vastu Sangrahalaya — is one of the best in the country, and the arts district around it is where the city’s cultural life concentrates.' },
+      d: 'The museum, now Chhatrapati Shivaji Maharaj Vastu Sangrahalaya, is one of the best in the country, and the arts district around it is where the city’s cultural life concentrates.' },
     { n: 'Dhobi Ghat and the dabbawalas',
       d: 'Two pieces of Mumbai logistics worth seeing: an open-air laundry serving the whole city, and a lunch delivery system that moves two hundred thousand tiffins a day with an error rate that has been studied at Harvard.' }
   ],
-  when: 'November to February is dry and comparatively cool. The monsoon from June to September is spectacular and genuinely disruptive — the city floods most years. March to May is humid and heavy.',
+  when: 'November to February is dry and comparatively cool. The monsoon from June to September is spectacular and genuinely disruptive: the city floods most years. March to May is humid and heavy.',
   stay: 'Three nights for the south of the city. Longer if you are using it as a base for Ajanta and Ellora, which are better done from Chhatrapati Sambhajinagar.',
   move: 'The suburban trains are the fastest way north-south and are an experience in themselves outside rush hour; app cabs and autos otherwise. The south is walkable.',
-  eat: 'The best range in India. Vada pav and pav bhaji on the street, Parsi food at the old Irani cafés — dhansak, berry pulao, mutton cutlets — Gujarati thalis, Mangalorean seafood, and Mohammed Ali Road during Ramadan.'
+  eat: 'The best range in India. Vada pav and pav bhaji on the street, Parsi food at the old Irani cafés (dhansak, berry pulao, mutton cutlets) Gujarati thalis, Mangalorean seafood, and Mohammed Ali Road during Ramadan.'
 },
 
 'MAH-ajanta': {
   intro: [
     'Thirty caves cut into the inside of a horseshoe gorge above the Waghora river, in two phases: a first group around the second century BC, and a second, much more elaborate group in the fifth century AD. Then they were abandoned, the forest took the gorge, and nobody went in for roughly a thousand years until a British hunting party stumbled on them in 1819.',
-    'That thousand years of neglect is why Ajanta matters. The paintings inside — covering walls and ceilings in several caves — are the only substantial body of ancient Indian painting to survive anywhere, and they survived precisely because nobody was using the buildings. They are not frescoes; the pigment was applied to a dry surface over a mud-and-plaster ground, which makes their survival harder to explain and more fragile.',
+    'That thousand years of neglect is why Ajanta matters. The paintings inside, covering walls and ceilings in several caves, are the only substantial body of ancient Indian painting to survive anywhere, and they survived precisely because nobody was using the buildings. They are not frescoes; the pigment was applied to a dry surface over a mud-and-plaster ground, which makes their survival harder to explain and more fragile.',
     'What they show is not only religious. There are court scenes, foreign ambassadors, animals, women’s hairstyles, musical instruments and textiles, which together form the best picture we have of what the Gupta world actually looked like.'
   ],
   see: [
     { n: 'Caves 1 and 2', t: 'the paintings',
-      d: 'The two richest painted interiors, including the Bodhisattva Padmapani — the single most reproduced image in Indian art. Lighting inside is deliberately low and flash is prohibited; let your eyes adjust for a minute before you decide you cannot see anything.' },
+      d: 'The two richest painted interiors, including the Bodhisattva Padmapani: the single most reproduced image in Indian art. Lighting inside is deliberately low and flash is prohibited; let your eyes adjust for a minute before you decide you cannot see anything.' },
     { n: 'Cave 26', t: 'the sculpture',
       d: 'A later chaitya hall with a seven-metre reclining Buddha entering parinirvana carved along one wall, his followers grieving below and celestial figures above.' },
     { n: 'Cave 10', t: 'the oldest',
-      d: 'Second century BC, and the one the hunting party saw first — a British officer’s name is scratched into the wall. The ribbed ceiling imitates wooden construction that no longer exists anywhere.' },
+      d: 'Second century BC, and the one the hunting party saw first: a British officer’s name is scratched into the wall. The ribbed ceiling imitates wooden construction that no longer exists anywhere.' },
     { n: 'The viewpoint across the gorge',
       d: 'A short walk from the entrance to where the hunting party stood. The whole crescent of caves in the cliff face in one frame, which no photograph taken from inside can give you.' }
   ],
@@ -238,7 +238,7 @@ const IN_GUIDE = {
 'MAH-ellora': {
   intro: [
     'Ellora is thirty-four caves cut over about four hundred years from the sixth century, and the extraordinary thing about it is not any single cave but the sequence: twelve Buddhist, seventeen Hindu and five Jain, carved side by side along the same escarpment, overlapping in time. Whatever the politics of the period were, the stonemasons clearly worked for whoever was paying.',
-    'And then there is Cave 16. Kailasa is not a cave at all — it is a complete multi-storey temple, with courtyards, galleries, a gatehouse and free-standing elephants, carved downward out of the living basalt of the hillside as a single piece of rock. Something like two hundred thousand tonnes of stone were removed, starting from the top, with no possibility of correcting a mistake.',
+    'And then there is Cave 16. Kailasa is not a cave at all: it is a complete multi-storey temple, with courtyards, galleries, a gatehouse and free-standing elephants, carved downward out of the living basalt of the hillside as a single piece of rock. Something like two hundred thousand tonnes of stone were removed, starting from the top, with no possibility of correcting a mistake.',
     'It is the largest monolithic excavation in the world and it is genuinely difficult to stand in front of and believe.'
   ],
   see: [
@@ -247,7 +247,7 @@ const IN_GUIDE = {
     { n: 'The Buddhist group, Caves 1 to 12',
       d: 'Including Cave 10, a chaitya hall with a ribbed vault, and Cave 12, three storeys of monastic cells with a hall of Bodhisattvas on the top floor.' },
     { n: 'The Hindu group, Caves 13 to 29',
-      d: 'Cave 29 in particular, with enormous panels of Shiva, including the destruction of Andhaka — among the most violent and best pieces of carving on the site.' },
+      d: 'Cave 29 in particular, with enormous panels of Shiva, including the destruction of Andhaka: among the most violent and best pieces of carving on the site.' },
     { n: 'The Jain group, Caves 30 to 34',
       d: 'A kilometre further on and usually empty. Smaller and far finer in detail than anything else at Ellora, with a painted ceiling that still holds its colour.' },
     { n: 'Grishneshwar temple',
@@ -262,25 +262,25 @@ const IN_GUIDE = {
 /* ===================== KARNATAKA ===================== */
 'KAR-hampi': {
   intro: [
-    'Hampi was Vijayanagara, the capital of an empire that controlled most of southern India and was, in the early sixteenth century, one of the largest cities in the world — Portuguese visitors compared it to Rome. In 1565 a coalition of Deccan sultanates defeated its army at Talikota, and the city was systematically destroyed over several months and never reoccupied.',
-    'What that leaves is twenty-six square kilometres of ruin with nothing built on top of it — temples, bazaars, aqueducts, elephant stables and royal enclosures scattered across a landscape of granite boulders that look as if they were dropped there. The geology is the oldest exposed rock in India and makes the place genuinely surreal; the boulders are older than the continent’s current arrangement.',
+    'Hampi was Vijayanagara, the capital of an empire that controlled most of southern India and was, in the early sixteenth century, one of the largest cities in the world: Portuguese visitors compared it to Rome. In 1565 a coalition of Deccan sultanates defeated its army at Talikota, and the city was systematically destroyed over several months and never reoccupied.',
+    'What that leaves is twenty-six square kilometres of ruin with nothing built on top of it: temples, bazaars, aqueducts, elephant stables and royal enclosures scattered across a landscape of granite boulders that look as if they were dropped there. The geology is the oldest exposed rock in India and makes the place genuinely surreal; the boulders are older than the continent’s current arrangement.',
     'It is also, unusually for a site this size, still partly alive. The Virupaksha temple at the western end has been in continuous worship for over seven hundred years and did not stop when the city fell.'
   ],
   see: [
     { n: 'Virupaksha Temple', t: 'go early',
       d: 'The oldest functioning part of Hampi, with a fifty-metre gopuram and a temple elephant who is blessed and bathed in the river each morning. Worship here predates the empire and outlasted it.' },
     { n: 'Vittala Temple and the stone chariot', t: 'the set piece',
-      d: 'A shrine in the form of a chariot with wheels that once turned, and a hall of musical pillars that ring at different pitches when struck — which is why they are now roped off. The image on the fifty-rupee note.' },
+      d: 'A shrine in the form of a chariot with wheels that once turned, and a hall of musical pillars that ring at different pitches when struck, which is why they are now roped off. The image on the fifty-rupee note.' },
     { n: 'Matanga Hill at sunrise',
       d: 'A twenty-minute scramble to the highest point in the ruins, with the whole boulder field and the river laid out below. Go up for sunrise and come down before the heat.' },
     { n: 'The royal enclosure',
-      d: 'The Lotus Mahal, the elephant stables and the stepped tank. A different architectural register entirely — Indo-Islamic rather than temple style, which tells you something about how the court actually lived.' },
+      d: 'The Lotus Mahal, the elephant stables and the stepped tank. A different architectural register entirely: Indo-Islamic rather than temple style, which tells you something about how the court actually lived.' },
     { n: 'The coracle across to Anegundi',
       d: 'A round basket boat across the Tungabhadra to the older settlement on the north bank, which has its own ruins and a far quieter, more agricultural feel.' },
     { n: 'Hemakuta Hill at sunset',
       d: 'A cluster of small early temples on the slope above Virupaksha, facing west. Easy to reach and the standard place to end the day.' }
   ],
-  when: 'November to February. March onwards is punishing — this is one of the hottest parts of Karnataka and there is almost no shade among the boulders.',
+  when: 'November to February. March onwards is punishing: this is one of the hottest parts of Karnataka and there is almost no shade among the boulders.',
   stay: 'Three days. There is far more here than one day allows, and the distances between groups of ruins are real.',
   move: 'Overnight train or bus to Hospet, then half an hour. Hire a bicycle or a scooter; walking the whole site is not realistic. A guide for the first morning pays for itself.',
   eat: 'The Hampi bazaar side is vegetarian and alcohol-free by local rule. Virupapur Gaddi across the river is where the traveller cafés are.'
@@ -289,8 +289,8 @@ const IN_GUIDE = {
 /* ===================== PUNJAB ===================== */
 'PUN-amritsar': {
   intro: [
-    'The Golden Temple sits in the middle of a tank of water, reached by a single causeway, with its entrances open on all four sides — a deliberate statement that it is open to everyone from every direction. The lower half is marble, the upper half is gold leaf over copper, and the effect at night with the whole thing reflected is as good as anything in India.',
-    'The thing that stays with most visitors, though, is the langar. The community kitchen feeds anybody who sits down, regardless of religion, caste or nationality, free, every day, around the clock — somewhere between fifty and a hundred thousand meals a day, more at festivals. It is run almost entirely by volunteers, including the washing-up, which is done by people who have queued for the privilege.',
+    'The Golden Temple sits in the middle of a tank of water, reached by a single causeway, with its entrances open on all four sides: a deliberate statement that it is open to everyone from every direction. The lower half is marble, the upper half is gold leaf over copper, and the effect at night with the whole thing reflected is as good as anything in India.',
+    'The thing that stays with most visitors, though, is the langar. The community kitchen feeds anybody who sits down, regardless of religion, caste or nationality, free, every day, around the clock: somewhere between fifty and a hundred thousand meals a day, more at festivals. It is run almost entirely by volunteers, including the washing-up, which is done by people who have queued for the privilege.',
     'Three hundred metres away is Jallianwala Bagh, where in 1919 British troops fired on an enclosed crowd for ten minutes. The bullet holes are marked in the walls. The two sites together are not an easy afternoon, and they should probably be done in that order.'
   ],
   see: [
@@ -315,7 +315,7 @@ const IN_GUIDE = {
 'ASM-kaziranga': {
   intro: [
     'Kaziranga holds roughly two-thirds of the entire world population of the greater one-horned rhinoceros. In 1905 there were perhaps a dozen animals left here; the reserve was created on the initiative of Mary Curzon, the Viceroy’s wife, who came to see a rhino and did not manage to. There are now well over two thousand.',
-    'The park is Brahmaputra floodplain — tall elephant grass, shallow water bodies and patches of semi-evergreen forest — and it floods every monsoon, sometimes catastrophically. The flooding is not a failure of the park but the process that maintains it; the animals move to higher ground across the highway, which is why there are speed limits and corridors, and why some of them die on the road every year anyway.',
+    'The park is Brahmaputra floodplain (tall elephant grass, shallow water bodies and patches of semi-evergreen forest) and it floods every monsoon, sometimes catastrophically. The flooding is not a failure of the park but the process that maintains it; the animals move to higher ground across the highway, which is why there are speed limits and corridors, and why some of them die on the road every year anyway.',
     'It also has one of the highest tiger densities of any protected area in the world, though the grass is tall enough that you are unlikely to see one.'
   ],
   see: [
@@ -324,28 +324,28 @@ const IN_GUIDE = {
     { n: 'The Western range at Bagori',
       d: 'More open grassland and generally better for birds and for photographing rhino against water. Quieter than Central.' },
     { n: 'The Eastern range at Agoratoli',
-      d: 'The birding zone — pelicans, storks and waders on the beels, with far fewer vehicles. Take this one if you have three mornings.' },
+      d: 'The birding zone: pelicans, storks and waders on the beels, with far fewer vehicles. Take this one if you have three mornings.' },
     { n: 'Elephant-back safari, with a caveat',
       d: 'Offered at dawn and gets you closer into the grass than a jeep can. Welfare standards vary considerably and some visitors choose to skip it on those grounds.' },
     { n: 'Tea estates around the park',
       d: 'Assam tea country starts at the boundary, and several colonial-era bungalows take guests. A good way to spend the middle of the day when the park is shut.' }
   ],
-  when: 'The park is open roughly November to April and closed through the monsoon. February and March are the best balance of weather and grass height — after burning, when sightlines open up.',
+  when: 'The park is open roughly November to April and closed through the monsoon. February and March are the best balance of weather and grass height, after burning, when sightlines open up.',
   stay: 'Two nights, three if you want all three ranges.',
-  move: 'Fly to Jorhat or Guwahati and drive — four to five hours from Guwahati. Safaris are booked through the forest department, usually by your lodge.',
-  eat: 'Assamese food, which is lighter and more sour than the rest of India — fish with lemon, khar, bamboo shoot, and very good rice. Try it rather than defaulting to the lodge buffet.'
+  move: 'Fly to Jorhat or Guwahati and drive: four to five hours from Guwahati. Safaris are booked through the forest department, usually by your lodge.',
+  eat: 'Assamese food, which is lighter and more sour than the rest of India: fish with lemon, khar, bamboo shoot, and very good rice. Try it rather than defaulting to the lodge buffet.'
 },
 
 /* ===================== KERALA ===================== */
 'KER-alleppey': {
   intro: [
-    'The backwaters are nine hundred kilometres of interconnected lagoons, canals and rivers running parallel to the coast behind a barrier of sand, and Alappuzha sits in the middle of the network. Much of the land around it is below sea level and was reclaimed from the lake in the nineteenth century — the Kuttanad paddy fields are among the few places on earth where rice is farmed under sea level, behind bunds, with the water pumped out.',
+    'The backwaters are nine hundred kilometres of interconnected lagoons, canals and rivers running parallel to the coast behind a barrier of sand, and Alappuzha sits in the middle of the network. Much of the land around it is below sea level and was reclaimed from the lake in the nineteenth century: the Kuttanad paddy fields are among the few places on earth where rice is farmed under sea level, behind bunds, with the water pumped out.',
     'The houseboats are converted kettuvallam, cargo barges that once carried rice and spice and were built without a single nail, the planks stitched together with coir rope. The first was converted for tourism in the early 1990s and there are now well over a thousand.',
     'That number is the thing to think about. A night on a houseboat is genuinely lovely and the fleet has had real effects on water quality. The quieter route is to go by public ferry or small punted canoe into the narrow canals the big boats cannot enter.'
   ],
   see: [
     { n: 'A houseboat overnight', t: 'the main event',
-      d: 'You board around noon, cruise for a few hours, moor at dusk — the boats are not permitted to run after dark — and come back in the morning. Food is cooked on board and is usually excellent. Choose a smaller boat and insist on one with a solar or electric option if you can.' },
+      d: 'You board around noon, cruise for a few hours, moor at dusk, the boats are not permitted to run after dark, and come back in the morning. Food is cooked on board and is usually excellent. Choose a smaller boat and insist on one with a solar or electric option if you can.' },
     { n: 'The canoe through the narrow canals', t: 'half a day',
       d: 'Punted, silent, and into channels two metres wide where the houseboats cannot follow. Village life happens on the bank at arm’s length. Most people who do both say this was the better half.' },
     { n: 'The public ferry to Kottayam', t: 'about three hours',
@@ -358,18 +358,18 @@ const IN_GUIDE = {
   when: 'November to February is dry and comfortable. The monsoon from June is beautiful on the water but relentless. August and September bring the boat races and heavy rain together.',
   stay: 'One night on a boat is enough for most people; two if you want to get further into the network.',
   move: 'Alappuzha is on the main line between Kochi and Trivandrum. Houseboats leave from the Finishing Point jetty. Book through a known operator rather than at the jetty.',
-  eat: 'Karimeen pollichathu — pearl spot fish grilled in banana leaf — is the local dish and is best eaten on the boat. Toddy shops along the canals serve fiery fish curry with fermented palm sap.'
+  eat: 'Karimeen pollichathu, pearl spot fish grilled in banana leaf, is the local dish and is best eaten on the boat. Toddy shops along the canals serve fiery fish curry with fermented palm sap.'
 },
 
 'KER-munnar': {
   intro: [
-    'Munnar is tea, laid over a landscape that was not made for it. The British planted the first bushes here in the 1880s on land leased from the Poonjar royal family, and the plantations now cover entire mountainsides in a clipped green that follows every contour — from above it looks like a topographic map rendered in hedge.',
+    'Munnar is tea, laid over a landscape that was not made for it. The British planted the first bushes here in the 1880s on land leased from the Poonjar royal family, and the plantations now cover entire mountainsides in a clipped green that follows every contour, from above it looks like a topographic map rendered in hedge.',
     'It sits at about sixteen hundred metres where three mountain streams meet, which is what the name means, and the air is cold enough at night that it was a genuine relief for people coming up from the plains.',
     'Above the tea the land gets wilder. Eravikulam National Park protects shola-grassland, a mosaic of stunted evergreen forest in the folds and grass on the ridges that exists only in the southern Western Ghats, and about half the world’s remaining Nilgiri tahr live in it.'
   ],
   see: [
     { n: 'Eravikulam National Park', t: 'go at opening',
-      d: 'A short bus and a walk up a tarred path, with Nilgiri tahr usually standing on the rocks beside it — they are entirely unbothered by people. Anamudi, the highest peak in India south of the Himalaya, is at the back. The park closes for about two months in the calving season.' },
+      d: 'A short bus and a walk up a tarred path, with Nilgiri tahr usually standing on the rocks beside it: they are entirely unbothered by people. Anamudi, the highest peak in India south of the Himalaya, is at the back. The park closes for about two months in the calving season.' },
     { n: 'A tea estate and the Tata museum',
       d: 'The small museum at Nallathanni explains the history and the processing, and most estates will show you the factory. The smell inside a withering loft is worth the trip on its own.' },
     { n: 'Top Station', t: 'early morning',
@@ -382,13 +382,13 @@ const IN_GUIDE = {
   when: 'September to March. The monsoon is heavy here and landslides close roads. April and May are warm and hazy but the tea is at its greenest after the first rains.',
   stay: 'Two or three nights. The town itself is scruffy and congested; stay out in the estates.',
   move: 'Four hours from Kochi on a winding road. A car and driver is the normal arrangement; buses exist and are slow.',
-  eat: 'Kerala food plus the plantation inheritance — strong tea, and some genuinely good estate-bungalow cooking if you stay in one.'
+  eat: 'Kerala food plus the plantation inheritance: strong tea, and some genuinely good estate-bungalow cooking if you stay in one.'
 },
 
 'KER-kochi': {
   intro: [
     'Kochi has been a port for as long as there have been ports on this coast, and it has been colonised in sequence by the Portuguese, the Dutch and the British, each of whom left their buildings standing. The result in Fort Kochi is a few square kilometres holding a Portuguese church where Vasco da Gama was buried, a Dutch palace with Keralan murals, a synagogue of 1568 with hand-painted Chinese floor tiles, and fishing nets of a design that came from the court of Kublai Khan.',
-    'The Jewish community that built the synagogue has almost entirely gone — a handful of people remain — but Jew Town around it is still there, now mostly antique shops and spice warehouses that smell of cardamom from the street.',
+    'The Jewish community that built the synagogue has almost entirely gone, a handful of people remain, but Jew Town around it is still there, now mostly antique shops and spice warehouses that smell of cardamom from the street.',
     'Modern Ernakulam across the water is an ordinary busy Indian city and is where most people actually live. The two halves together make Kochi much more interesting than the heritage quarter alone.'
   ],
   see: [
@@ -408,7 +408,7 @@ const IN_GUIDE = {
   when: 'November to March. The monsoon from June to September is dramatic and the old buildings leak. Biennale years are busiest.',
   stay: 'Two or three nights in Fort Kochi, which is also the logical first or last stop in Kerala.',
   move: 'Good airport with international flights. Ferries between Fort Kochi and Ernakulam are the quickest and nicest crossing. The fort area is walked.',
-  eat: 'Syrian Christian food — duck roast, appam with stew, meen curry — alongside Muslim Mappila dishes and the Jewish inheritance. The fish you buy at the Chinese nets can be cooked at the stalls behind them.'
+  eat: 'Syrian Christian food (duck roast, appam with stew, meen curry) alongside Muslim Mappila dishes and the Jewish inheritance. The fish you buy at the Chinese nets can be cooked at the stalls behind them.'
 },
 
 /* ===================== LADAKH ===================== */
@@ -420,7 +420,7 @@ const IN_GUIDE = {
   ],
   see: [
     { n: 'Doing nothing, for two days', t: 'genuinely the first item',
-      d: 'Walk slowly around the bazaar, drink a great deal of water, skip alcohol, and sleep. This is not caution for its own sake — it is what makes everything below possible.' },
+      d: 'Walk slowly around the bazaar, drink a great deal of water, skip alcohol, and sleep. This is not caution for its own sake: it is what makes everything below possible.' },
     { n: 'Leh Palace and Namgyal Tsemo',
       d: 'The palace is a shell and the climb above it to the gompa is short and steep, which at this altitude means something. Go up for sunset on day two and see how your lungs are doing.' },
     { n: 'Shanti Stupa',
@@ -435,13 +435,13 @@ const IN_GUIDE = {
   when: 'June to September, when the passes are open and the road from Manali or Srinagar is passable. Flights run year round, but much of the region is inaccessible from November to May and the cold is serious.',
   stay: 'Two nights acclimatising in Leh plus five to ten for everything else. Anything less than a week is not worth the altitude penalty.',
   move: 'Fly from Delhi, or drive up from Manali or Srinagar over two days, which acclimatises you properly and is a far better arrival. Inner Line Permits are required for Nubra, Pangong and Tso Moriri and are arranged online or through any agent in town.',
-  eat: 'Ladakhi and Tibetan — thukpa, momos, skyu, and butter tea which is salty and takes some getting used to. Apricots from the Nubra valley in season.'
+  eat: 'Ladakhi and Tibetan: thukpa, momos, skyu, and butter tea which is salty and takes some getting used to. Apricots from the Nubra valley in season.'
 },
 
 'LAD-pangong': {
   intro: [
-    'Pangong Tso is a hundred and thirty kilometres of lake at four thousand three hundred metres, of which about a third is in India and the rest in Tibet. It is salt water, it freezes solid in winter despite the salinity, and the colour is the reason people come — a blue that shifts through turquoise, cobalt and grey over the course of a day depending on light and depth, and which does not photograph convincingly.',
-    'It became famous in India after a Bollywood film shot its closing scene here in 2009, and the resulting traffic has been a mixed blessing — there are now a great many camps along the shore at Spangmik and some pressure on a fragile place.',
+    'Pangong Tso is a hundred and thirty kilometres of lake at four thousand three hundred metres, of which about a third is in India and the rest in Tibet. It is salt water, it freezes solid in winter despite the salinity, and the colour is the reason people come: a blue that shifts through turquoise, cobalt and grey over the course of a day depending on light and depth, and which does not photograph convincingly.',
+    'It became famous in India after a Bollywood film shot its closing scene here in 2009, and the resulting traffic has been a mixed blessing: there are now a great many camps along the shore at Spangmik and some pressure on a fragile place.',
     'The Line of Actual Control runs through the lake, and the area has seen serious confrontations between Indian and Chinese troops in recent years. Access rules can change at short notice.'
   ],
   see: [
@@ -452,21 +452,21 @@ const IN_GUIDE = {
     { n: 'Driving further east to Merak and Man',
       d: 'Two villages beyond the main camp strip, with fewer people and a better sense of what the shore is actually like. Permits cover them; check current access.' },
     { n: 'Chang La on the way',
-      d: 'The pass at about five thousand three hundred metres that the road crosses to get here. Do not spend long at the top — there is an army canteen and a lot of people feeling unwell.' },
+      d: 'The pass at about five thousand three hundred metres that the road crosses to get here. Do not spend long at the top: there is an army canteen and a lot of people feeling unwell.' },
     { n: 'The night sky',
       d: 'At this altitude with no light for a hundred kilometres, the Milky Way is bright enough to cast a sense of shadow. Bring everything warm you own.' }
   ],
   when: 'May to September. The lake freezes from around November and the road over Chang La closes with snow. Nights are below freezing even in summer.',
   stay: 'One night, which is enough. Two if you are going on to Tso Moriri via the Chushul route when it is open.',
-  move: 'Five to six hours from Leh over Chang La. Inner Line Permit required and checked. Do not come here on your first or second day in Ladakh — the altitude gain from Leh is another eight hundred metres.',
+  move: 'Five to six hours from Leh over Chang La. Inner Line Permit required and checked. Do not come here on your first or second day in Ladakh: the altitude gain from Leh is another eight hundred metres.',
   eat: 'Camp food, which is basic Indian and Tibetan. Carry snacks and far more water than feels necessary.'
 },
 
 /* ===================== UTTARAKHAND ===================== */
 'UTK-rishikesh': {
   intro: [
-    'Rishikesh is where the Ganges comes out of the mountains, and it has been a place of retreat and meditation for as long as there are records. It became internationally known in February 1968 when the Beatles arrived at Maharishi Mahesh Yogi’s ashram and wrote most of the White Album there over about seven weeks — the abandoned ashram is now open and covered in murals.',
-    'The modern town is two things at once and they sit together oddly. One is the spiritual centre: hundreds of ashrams, a vegetarian and alcohol-free rule across the whole city, and the evening aarti on the ghats. The other is the adventure capital of north India — whitewater rafting, bungee jumping and cliff camping, mostly run for young Indians on weekend breaks.',
+    'Rishikesh is where the Ganges comes out of the mountains, and it has been a place of retreat and meditation for as long as there are records. It became internationally known in February 1968 when the Beatles arrived at Maharishi Mahesh Yogi’s ashram and wrote most of the White Album there over about seven weeks: the abandoned ashram is now open and covered in murals.',
+    'The modern town is two things at once and they sit together oddly. One is the spiritual centre: hundreds of ashrams, a vegetarian and alcohol-free rule across the whole city, and the evening aarti on the ghats. The other is the adventure capital of north India: whitewater rafting, bungee jumping and cliff camping, mostly run for young Indians on weekend breaks.',
     'The river is the reason for both. It is clear and very cold here, still mountain water, and swimming in it is a different experience from anything further down.'
   ],
   see: [
@@ -492,7 +492,7 @@ const IN_GUIDE = {
 /* ===================== WEST BENGAL ===================== */
 'WBG-kolkata': {
   intro: [
-    'Kolkata was the capital of British India until 1911 and the second city of the empire, and the built fabric of that period is still almost entirely present — not restored, mostly, but present: colonnaded mansions with trees growing out of them, a Victorian Gothic high court, and an enormous white marble memorial to a dead queen standing in a park.',
+    'Kolkata was the capital of British India until 1911 and the second city of the empire, and the built fabric of that period is still almost entirely present, not restored, mostly, but present: colonnaded mansions with trees growing out of them, a Victorian Gothic high court, and an enormous white marble memorial to a dead queen standing in a park.',
     'It is also the intellectual capital of the country and does not let you forget it. The city produced Tagore, Ray and a disproportionate share of India’s scientists and film-makers, and it retains a coffee-house culture, a Communist political tradition and an argumentative public life that the rest of India finds either admirable or exhausting.',
     'The decay is real and so is the warmth. Kolkata is the friendliest of the Indian metros by a wide margin, and the one where a stranger is most likely to stop and explain something to you at length whether you asked or not.'
   ],
@@ -502,29 +502,29 @@ const IN_GUIDE = {
     { n: 'Kumartuli', t: 'best in autumn',
       d: 'The potters’ quarter, where the clay idols for Durga Puja are built on straw and bamboo frames and painted. Working all year, frantic from August, and one of the most photogenic working districts in India.' },
     { n: 'Durga Puja', t: 'September or October',
-      d: 'Five days when the entire city builds competitive temporary pavilions — some of them genuinely ambitious works of art — and nobody sleeps. Now on the UNESCO intangible heritage list. If you can time a trip around anything, time it around this.' },
+      d: 'Five days when the entire city builds competitive temporary pavilions, some of them genuinely ambitious works of art, and nobody sleeps. Now on the UNESCO intangible heritage list. If you can time a trip around anything, time it around this.' },
     { n: 'The Indian Museum and the Marble Palace',
       d: 'The oldest museum in India, founded 1814, and a private nineteenth-century mansion stuffed with European art and live birds. The latter needs a free permit, obtained a day ahead.' },
     { n: 'A tram, and the Howrah Bridge at rush hour',
-      d: 'The last tram network in India, slow and lovely. The bridge carries something over a hundred thousand vehicles and far more pedestrians daily and has no bolts — it is entirely riveted.' },
+      d: 'The last tram network in India, slow and lovely. The bridge carries something over a hundred thousand vehicles and far more pedestrians daily and has no bolts: it is entirely riveted.' },
     { n: 'College Street and the Indian Coffee House',
       d: 'A kilometre of second-hand book stalls, and above them a cavernous coffee house where the Bengali left has been arguing since the 1940s.' }
   ],
   when: 'October to March. Durga Puja falls in autumn and is the city at full power. Avoid April to June, which is hot and extremely humid, and the monsoon floods streets routinely.',
   stay: 'Three or four nights. Kolkata rewards slow walking more than almost any Indian city.',
   move: 'The metro is the oldest in India and is quick. Yellow Ambassador taxis, app cabs, trams and the ferry across the Hooghly. Walk the centre.',
-  eat: 'Bengali food is its own cuisine and deserves attention: shorshe ilish, kosha mangsho, and a vegetarian tradition built around banana flower and bitter gourd. Then the sweets — rosogolla, sandesh, mishti doi — and the Anglo-Indian and Chinese-Indian food that exists nowhere else in this form.'
+  eat: 'Bengali food is its own cuisine and deserves attention: shorshe ilish, kosha mangsho, and a vegetarian tradition built around banana flower and bitter gourd. Then the sweets (rosogolla, sandesh, mishti doi) and the Anglo-Indian and Chinese-Indian food that exists nowhere else in this form.'
 },
 
 'WBG-darjeeling': {
   intro: [
-    'Darjeeling was leased from Sikkim in 1835 as a sanatorium, planted with tea from the 1840s, and became the summer capital of Bengal. It sits on a ridge at around two thousand metres with the plains on one side and, on a clear morning, Kanchenjunga filling the northern sky — the third-highest mountain on earth, close enough to feel like it is at the end of the street.',
+    'Darjeeling was leased from Sikkim in 1835 as a sanatorium, planted with tea from the 1840s, and became the summer capital of Bengal. It sits on a ridge at around two thousand metres with the plains on one side and, on a clear morning, Kanchenjunga filling the northern sky: the third-highest mountain on earth, close enough to feel like it is at the end of the street.',
     'The tea is the other half of the identity. Darjeeling is a protected designation and the first flush, picked in late March and April, sells for more per kilogram than almost any tea in the world. It is also an industry with a difficult labour history that the estates are still reckoning with.',
-    'The town itself is crowded, steep and in places visibly struggling with water supply and landslides. It is also unmistakably itself — Nepali, Tibetan, Lepcha and Bengali at once, with a Victorian skeleton underneath.'
+    'The town itself is crowded, steep and in places visibly struggling with water supply and landslides. It is also unmistakably itself: Nepali, Tibetan, Lepcha and Bengali at once, with a Victorian skeleton underneath.'
   ],
   see: [
     { n: 'Tiger Hill at dawn', t: 'if the sky is clear',
-      d: 'Leave at four in the morning for sunrise on Kanchenjunga, with Everest visible far to the west on the best days. It is cold, crowded and often cloudy — check the forecast and be prepared to skip it.' },
+      d: 'Leave at four in the morning for sunrise on Kanchenjunga, with Everest visible far to the west on the best days. It is cold, crowded and often cloudy: check the forecast and be prepared to skip it.' },
     { n: 'The Darjeeling Himalayan Railway',
       d: 'Running since 1881 on two-foot gauge, World Heritage, and still partly steam-hauled. The full run from Siliguri takes seven hours; the Ghum joyride takes two and is what most people do.' },
     { n: 'A working tea estate',
@@ -539,40 +539,40 @@ const IN_GUIDE = {
   when: 'March to May and October to November. The monsoon brings landslides, leeches and no view at all. December and January are clear and very cold.',
   stay: 'Three nights, and consider splitting with Kalimpong or a homestay in a tea village.',
   move: 'Fly to Bagdogra, then three to four hours by shared jeep up the hill. The toy train is for the experience rather than transport. The town is steep and walked.',
-  eat: 'Momos, thukpa and Nepali thali rather than Bengali food. The tea, obviously — buy from an estate shop rather than the bazaar if you want first flush.'
+  eat: 'Momos, thukpa and Nepali thali rather than Bengali food. The tea, obviously: buy from an estate shop rather than the bazaar if you want first flush.'
 },
 
 /* ===================== TAMIL NADU ===================== */
 'TND-madurai': {
   intro: [
-    'Madurai has been continuously inhabited for well over two thousand years and was described by Greek and Roman writers trading for pepper. The city is laid out in concentric squares around the Meenakshi temple, which is not a monument with a town attached but the organising fact of the whole place — the streets are named for their distance from it.',
-    'The temple as it stands is largely seventeenth-century Nayak work on much older foundations. Fourteen gopurams, the tallest around fifty metres, are covered in thousands of brightly painted stucco figures, repainted every twelve years. Inside are a thousand-pillar hall, a tank for ritual bathing, and two sanctums — unusually, the goddess Meenakshi takes precedence over her consort Shiva, which is rare and locally significant.',
+    'Madurai has been continuously inhabited for well over two thousand years and was described by Greek and Roman writers trading for pepper. The city is laid out in concentric squares around the Meenakshi temple, which is not a monument with a town attached but the organising fact of the whole place: the streets are named for their distance from it.',
+    'The temple as it stands is largely seventeenth-century Nayak work on much older foundations. Fourteen gopurams, the tallest around fifty metres, are covered in thousands of brightly painted stucco figures, repainted every twelve years. Inside are a thousand-pillar hall, a tank for ritual bathing, and two sanctums: unusually, the goddess Meenakshi takes precedence over her consort Shiva, which is rare and locally significant.',
     'It is a working temple with something like fifteen thousand visitors a day, not a museum. Non-Hindus may enter most of the complex but not the inner sanctums.'
   ],
   see: [
     { n: 'Meenakshi Temple, twice',
-      d: 'Once in the early morning when the light comes through the pillared halls, and once in the evening for the atmosphere. Leave shoes and cameras at the counter — phone cameras are also restricted inside.' },
+      d: 'Once in the early morning when the light comes through the pillared halls, and once in the evening for the atmosphere. Leave shoes and cameras at the counter: phone cameras are also restricted inside.' },
     { n: 'The night ceremony', t: 'around nine',
       d: 'An image of Shiva is carried in procession to Meenakshi’s chamber for the night, with drums and a palanquin, and carried back at dawn. Short, nightly, and the best half hour in the temple.' },
     { n: 'The Pudhu Mandapam',
       d: 'A seventeenth-century pillared hall just outside the east gopuram, now full of tailors and booksellers working between carved columns. An entirely ordinary use of an extraordinary building.' },
     { n: 'Thirumalai Nayak Palace',
-      d: 'What survives is about a quarter of the original — a courtyard of enormous columns and a dome built without girders. Worth an hour.' },
+      d: 'What survives is about a quarter of the original: a courtyard of enormous columns and a dome built without girders. Worth an hour.' },
     { n: 'Gandhi Memorial Museum',
       d: 'In an old palace, and holding the blood-stained dhoti Gandhi was wearing when he was shot. He adopted the dhoti in Madurai in 1921, which is why it is here.' },
     { n: 'The flower market at dawn',
       d: 'Behind the temple, jasmine by the kilo being strung for the day’s offerings. Madurai jasmine has its own geographical indication.' }
   ],
-  when: 'November to February. The Chithirai festival in April or May is enormous — a million people — and the city is unmanageable and extraordinary in equal measure. Summer is very hot.',
+  when: 'November to February. The Chithirai festival in April or May is enormous, a million people, and the city is unmanageable and extraordinary in equal measure. Summer is very hot.',
   stay: 'Two nights.',
   move: 'Good rail links and an airport. The old city around the temple is walked; autos elsewhere.',
-  eat: 'Madurai is a serious food town and unusually non-vegetarian for Tamil Nadu — kari dosa, mutton chukka, jigarthanda to drink, and the late-night stalls that stay open past midnight.'
+  eat: 'Madurai is a serious food town and unusually non-vegetarian for Tamil Nadu: kari dosa, mutton chukka, jigarthanda to drink, and the late-night stalls that stay open past midnight.'
 },
 
 /* ===================== TELANGANA ===================== */
 'TEL-hyderabad': {
   intro: [
-    'Hyderabad was founded in 1591 by the Qutb Shahi sultans, passed to the Mughals, and then ran for two centuries as a princely state under the Nizams, who at one point were reckoned the richest men in the world. It did not join India until 1948, and the Deccani culture that developed in that long semi-independence — Persianate, Muslim-majority at the centre, speaking its own dialect of Urdu — is still distinct.',
+    'Hyderabad was founded in 1591 by the Qutb Shahi sultans, passed to the Mughals, and then ran for two centuries as a princely state under the Nizams, who at one point were reckoned the richest men in the world. It did not join India until 1948, and the Deccani culture that developed in that long semi-independence (Persianate, Muslim-majority at the centre, speaking its own dialect of Urdu) is still distinct.',
     'The old city around the Charminar is dense, loud and almost entirely given over to pearls, bangles and food. North of the Musi river is the colonial and modern city, and west of that is Hitec City, which was farmland in 1995 and now houses a large share of India’s software industry.',
     'The biryani is not a cliché. Hyderabadi dum biryani is cooked with raw marinated meat and rice sealed together in one vessel, and the city argues about it with a seriousness other places reserve for politics.'
   ],
@@ -584,7 +584,7 @@ const IN_GUIDE = {
     { n: 'The Qutb Shahi tombs',
       d: 'Seven generations of sultans in a single necropolis below the fort, recently and very well restored. Go at the end of the day when the stone is warm and there is nobody there.' },
     { n: 'The Salar Jung Museum',
-      d: 'One man’s collection, and one of the largest one-person collections in the world — Mughal daggers, Aurangzeb’s sword, European painting, and a famous veiled marble figure.' },
+      d: 'One man’s collection, and one of the largest one-person collections in the world: Mughal daggers, Aurangzeb’s sword, European painting, and a famous veiled marble figure.' },
     { n: 'Chowmahalla Palace',
       d: 'The Nizams’ seat, with a durbar hall of Belgian chandeliers and a courtyard of vintage cars including a yellow Rolls-Royce used to collect rubbish, by a Nizam making a point.' },
     { n: 'Eating, as an itinerary',
@@ -599,7 +599,7 @@ const IN_GUIDE = {
 /* ===================== ODISHA ===================== */
 'ODI-konark': {
   intro: [
-    'The Sun Temple at Konark was built around 1250 as a colossal stone chariot for Surya, the sun god — twenty-four carved wheels, three metres across, along the base, and seven horses straining to pull it eastward out of the sand. The main tower, which may have stood seventy metres, collapsed at some point before the nineteenth century; what remains is the audience hall, which is itself enormous.',
+    'The Sun Temple at Konark was built around 1250 as a colossal stone chariot for Surya, the sun god: twenty-four carved wheels, three metres across, along the base, and seven horses straining to pull it eastward out of the sand. The main tower, which may have stood seventy metres, collapsed at some point before the nineteenth century; what remains is the audience hall, which is itself enormous.',
     'The wheels are not decorative. They are functioning sundials: the spokes and the axis cast a shadow that tells the time to within a few minutes, and locals will show you how to read it.',
     'The carving covers every available surface, and a substantial amount of it is erotic, in the same tradition as Khajuraho. The site sits about three kilometres inland now; the sea has retreated since it was built, and the temple was once a landmark for sailors who called it the Black Pagoda.'
   ],
@@ -611,7 +611,7 @@ const IN_GUIDE = {
     { n: 'The archaeological museum',
       d: 'Holds much of the loose sculpture removed from the site, including pieces from the fallen tower. Small and necessary.' },
     { n: 'Chandrabhaga beach',
-      d: 'Three kilometres away, where the temple’s builders would have had the shoreline. Empty, wide, and not for swimming — the undertow is serious.' },
+      d: 'Three kilometres away, where the temple’s builders would have had the shoreline. Empty, wide, and not for swimming: the undertow is serious.' },
     { n: 'The Konark Dance Festival', t: 'early December',
       d: 'Classical Indian dance performed on an open stage with the temple lit behind it. One of the better-sited festivals in the country.' }
   ],
@@ -624,15 +624,15 @@ const IN_GUIDE = {
 /* ===================== BIHAR ===================== */
 'BIH-bodh-gaya': {
   intro: [
-    'This is where Siddhartha Gautama sat down under a tree and resolved not to get up until he understood, and where, by tradition, he did. Whatever you make of that, it makes this the single most important place in Buddhism — the first of the four great pilgrimage sites the Buddha himself named.',
+    'This is where Siddhartha Gautama sat down under a tree and resolved not to get up until he understood, and where, by tradition, he did. Whatever you make of that, it makes this the single most important place in Buddhism: the first of the four great pilgrimage sites the Buddha himself named.',
     'The Mahabodhi Temple as it stands is largely a fifth or sixth-century structure, heavily restored in the nineteenth century, with a fifty-metre pyramidal tower. Beside it is the Bodhi tree: not the original, but grown from a cutting of a cutting, the lineage traced back through a sapling taken to Sri Lanka by Ashoka’s daughter in the third century BC and brought back when the original died.',
-    'Around the temple, every Buddhist country has built a monastery in its own national style — Thai, Bhutanese, Japanese, Tibetan, Burmese — which makes a walk through the town a tour of the whole Buddhist world in about an hour.'
+    'Around the temple, every Buddhist country has built a monastery in its own national style (Thai, Bhutanese, Japanese, Tibetan, Burmese) which makes a walk through the town a tour of the whole Buddhist world in about an hour.'
   ],
   see: [
     { n: 'The Mahabodhi Temple and the Bodhi tree', t: 'early morning',
       d: 'Pilgrims from a dozen countries chanting in a dozen languages around the same tree, with monks doing prostrations on wooden boards. Go at dawn and sit for a while rather than walking round once.' },
     { n: 'The Vajrasana',
-      d: 'A polished sandstone slab under the tree, marking the seat itself and placed by Ashoka in the third century BC — the oldest datable object on the site.' },
+      d: 'A polished sandstone slab under the tree, marking the seat itself and placed by Ashoka in the third century BC: the oldest datable object on the site.' },
     { n: 'The national monasteries',
       d: 'Walk the loop: the Thai temple with its gold roof, the Japanese Daijokyo with its eighty-foot Buddha, the Bhutanese with its murals, the Tibetan with its prayer wheels.' },
     { n: 'Sujata Stupa and the river',
@@ -643,7 +643,7 @@ const IN_GUIDE = {
   when: 'October to March. December and January bring the Tibetan community down from the hills, and teachings by senior lamas draw very large crowds. Summer is above forty.',
   stay: 'Two nights, more if you are sitting a course.',
   move: 'Gaya has an airport with regional flights and is on the Delhi–Kolkata main line. Bodh Gaya is thirteen kilometres from Gaya station.',
-  eat: 'Tibetan and Thai food around the monasteries, which is a relief if you have been in Bihar a while. Bihari food proper — litti chokha — is better found in Patna.'
+  eat: 'Tibetan and Thai food around the monasteries, which is a relief if you have been in Bihar a while. Bihari food proper, litti chokha, is better found in Patna.'
 },
 
 /* ===================== MADHYA PRADESH ===================== */
@@ -651,7 +651,7 @@ const IN_GUIDE = {
   intro: [
     'The Chandela dynasty built around eighty-five temples here between roughly 950 and 1050 AD, in a burst of about a hundred years, and then the capital moved and the site was forgotten. The jungle covered it until a British engineer was taken there by local guides in 1838. Twenty-five temples survive.',
     'They are famous for one thing, and the fame is slightly misleading. Erotic sculpture makes up perhaps a tenth of the total carving; the rest is gods, dancers, musicians, animals, battles and an enormous amount of daily life. But that tenth is explicit, prominent and carved with the same care as everything else, and the arguments about why have been running for a century and a half without resolution.',
-    'What is less argued about is the architecture. These are among the finest examples of the Nagara style anywhere — temples raised on high platforms with no enclosing walls, their towers built up from clustered subsidiary spires in a way that is meant to evoke a mountain range.'
+    'What is less argued about is the architecture. These are among the finest examples of the Nagara style anywhere: temples raised on high platforms with no enclosing walls, their towers built up from clustered subsidiary spires in a way that is meant to evoke a mountain range.'
   ],
   see: [
     { n: 'Kandariya Mahadeva', t: 'the Western group',
@@ -659,7 +659,7 @@ const IN_GUIDE = {
     { n: 'Lakshmana and Vishvanatha temples',
       d: 'Also in the Western group, and the best preserved in terms of their complete platform arrangement with subsidiary shrines at the corners.' },
     { n: 'The Eastern group',
-      d: 'Jain temples, in continuous worship, and markedly different in feel — the Parshvanatha has some of the finest individual figures on the whole site.' },
+      d: 'Jain temples, in continuous worship, and markedly different in feel: the Parshvanatha has some of the finest individual figures on the whole site.' },
     { n: 'The Southern group',
       d: 'Duladeo and Chaturbhuja, a couple of kilometres out, late in the sequence and usually deserted. Worth the cycle ride.' },
     { n: 'The light and sound show',
@@ -676,8 +676,8 @@ const IN_GUIDE = {
 /* ===================== DELHI ===================== */
 'DEL-red-fort': {
   intro: [
-    'Shah Jahan moved the Mughal capital here in 1648 and built the Red Fort as its citadel — two kilometres of red sandstone wall enclosing palaces, gardens and a water channel called the Stream of Paradise that ran through the royal apartments.',
-    'Most of what stood inside is gone. The British demolished around eighty per cent of the internal buildings after 1857 and turned the rest into barracks, which is why the lawns are so empty. What survives — the Diwan-i-Khas, the hammam, the Pearl Mosque — is enough to suggest the rest.',
+    'Shah Jahan moved the Mughal capital here in 1648 and built the Red Fort as its citadel: two kilometres of red sandstone wall enclosing palaces, gardens and a water channel called the Stream of Paradise that ran through the royal apartments.',
+    'Most of what stood inside is gone. The British demolished around eighty per cent of the internal buildings after 1857 and turned the rest into barracks, which is why the lawns are so empty. What survives (the Diwan-i-Khas, the hammam, the Pearl Mosque) is enough to suggest the rest.',
     'It remains the symbolic centre of the Indian state: the prime minister addresses the nation from the ramparts every Independence Day, a deliberate inheritance of Mughal authority.'
   ],
   see: [
@@ -690,7 +690,7 @@ const IN_GUIDE = {
     { n: 'Chhatta Chowk',
       d: 'The covered bazaar inside the gate, which has sold things to visitors since the seventeenth century and still does.' }
   ],
-  when: 'October to March. Closed Mondays. Go at opening — it fills with school groups by mid-morning.',
+  when: 'October to March. Closed Mondays. Go at opening: it fills with school groups by mid-morning.',
   stay: 'Two hours, usually combined with Old Delhi and the Jama Masjid next door.',
   move: 'Lal Qila metro station is at the gate. Do not attempt to drive into Chandni Chowk.',
   eat: 'Walk out into Chandni Chowk and eat at Paranthe Wali Gali, or Karim’s behind the Jama Masjid.'
@@ -698,7 +698,7 @@ const IN_GUIDE = {
 
 'DEL-humayuns-tomb': {
   intro: [
-    'Humayun’s widow commissioned this in 1565, nine years after his death, and it is the first of the great Mughal garden tombs — the building from which the Taj Mahal is directly descended. The charbagh layout, the high central dome, the red sandstone with white marble inlay: all of it starts here.',
+    'Humayun’s widow commissioned this in 1565, nine years after his death, and it is the first of the great Mughal garden tombs: the building from which the Taj Mahal is directly descended. The charbagh layout, the high central dome, the red sandstone with white marble inlay: all of it starts here.',
     'It had fallen into serious disrepair by the twentieth century, and the restoration carried out from 2007 by the Aga Khan Trust is among the most thorough conservation projects in India. They removed a million kilograms of concrete added by earlier repairs and relaid the garden’s water channels.',
     'The complex holds over a hundred other graves, which earned it the nickname of the dormitory of the Mughals. The last emperor, Bahadur Shah Zafar, was captured here in 1857.'
   ],
@@ -720,13 +720,13 @@ const IN_GUIDE = {
 
 'DEL-qutb-minar': {
   intro: [
-    'The Qutb complex is where Islamic rule in north India begins, physically. Qutb-ud-din Aibak started the minaret in 1199 to mark his victory and built the mosque beside it from the pillars of twenty-seven demolished Hindu and Jain temples — you can still see the original carving, with the figures defaced.',
+    'The Qutb complex is where Islamic rule in north India begins, physically. Qutb-ud-din Aibak started the minaret in 1199 to mark his victory and built the mosque beside it from the pillars of twenty-seven demolished Hindu and Jain temples: you can still see the original carving, with the figures defaced.',
     'That uncomfortable fact is visible rather than hidden, which makes the site more interesting than a straightforward monument. The tower is seventy-three metres of fluted red sandstone in five tapering storeys, each by a different ruler over a hundred and fifty years, and the joins between their styles are obvious.',
-    'In the courtyard stands a seven-metre iron pillar from the fourth century, moved here from elsewhere, which has not meaningfully rusted in sixteen hundred years — a metallurgical puzzle only properly explained in 2003.'
+    'In the courtyard stands a seven-metre iron pillar from the fourth century, moved here from elsewhere, which has not meaningfully rusted in sixteen hundred years: a metallurgical puzzle only properly explained in 2003.'
   ],
   see: [
     { n: 'The minaret',
-      d: 'You cannot climb it — closed after a stampede in 1981 — but the calligraphic bands and the changing style up the storeys repay a slow walk around the base.' },
+      d: 'You cannot climb it, closed after a stampede in 1981, but the calligraphic bands and the changing style up the storeys repay a slow walk around the base.' },
     { n: 'Quwwat-ul-Islam mosque',
       d: 'The reused temple pillars are the thing to look at, along with a screen of pointed arches built by masons who had never seen a true arch and corbelled them instead.' },
     { n: 'The iron pillar',
@@ -742,7 +742,7 @@ const IN_GUIDE = {
 
 'DEL-old-delhi': {
   intro: [
-    'Shahjahanabad was laid out in 1648 as a walled city with the fort at one end and the largest mosque in India at the other, joined by a boulevard — Chandni Chowk, the moonlit square — that had a canal running down the middle of it.',
+    'Shahjahanabad was laid out in 1648 as a walled city with the fort at one end and the largest mosque in India at the other, joined by a boulevard (Chandni Chowk, the moonlit square) that had a canal running down the middle of it.',
     'The canal is gone and the boulevard carries a density of traffic, wiring and humanity that has to be seen. The lanes off it are organised by trade in a way that has not changed in centuries: one for wedding brocade, one for spices, one for paper, one for auto parts.',
     'It is the best street food in north India and one of the more overwhelming urban experiences anywhere. Go with somebody who knows it, or go early while the lanes are still walkable.'
   ],
@@ -750,7 +750,7 @@ const IN_GUIDE = {
     { n: 'Jama Masjid and its minaret',
       d: 'Shah Jahan’s great mosque, finished in 1656, holding twenty-five thousand in the courtyard. Climb the southern minaret for the best rooftop view of the old city. Robes are lent at the gate.' },
     { n: 'Chandni Chowk on foot', t: 'early morning',
-      d: 'Before about ten it is possible to walk it. The spice market at Khari Baoli — the largest in Asia — will make you sneeze from the street.' },
+      d: 'Before about ten it is possible to walk it. The spice market at Khari Baoli, the largest in Asia, will make you sneeze from the street.' },
     { n: 'Paranthe Wali Gali',
       d: 'A lane of shops frying stuffed parathas in ghee since the 1870s. Order two, not four.' },
     { n: 'Karim’s',
@@ -761,18 +761,18 @@ const IN_GUIDE = {
   when: 'October to March. Ramadan evenings at the Jama Masjid are extraordinary. Avoid Sundays, when the markets shut and the lanes are still full.',
   stay: 'Half a day, ideally starting at eight in the morning.',
   move: 'Chandni Chowk or Jama Masjid metro. Walking and cycle rickshaws only.',
-  eat: 'The point of coming. Parathas, kebabs, nihari, jalebi at Old Famous, and daulat ki chaat in winter — a milk foam that exists for about three months a year.'
+  eat: 'The point of coming. Parathas, kebabs, nihari, jalebi at Old Famous, and daulat ki chaat in winter: a milk foam that exists for about three months a year.'
 },
 
 'DEL-lutyens': {
   intro: [
-    'When the capital moved from Calcutta in 1911, Edwin Lutyens and Herbert Baker were given an empty plain and an instruction to build something permanent. What they produced over twenty years is one of the most complete pieces of imperial urban design anywhere — a processional axis from India Gate to the Viceroy’s House, with the secretariat buildings on a rise between them.',
+    'When the capital moved from Calcutta in 1911, Edwin Lutyens and Herbert Baker were given an empty plain and an instruction to build something permanent. What they produced over twenty years is one of the most complete pieces of imperial urban design anywhere: a processional axis from India Gate to the Viceroy’s House, with the secretariat buildings on a rise between them.',
     'Lutyens tried to fuse classical and Indian forms, and the result is genuinely strange: a dome drawn from the Sanchi stupa on a palace plan, chhatris and chhajjas grafted onto a European composition, elephant capitals instead of Corinthian.',
     'The empire it was built for lasted sixteen years after the city was inaugurated. The Indian state took it over wholesale and has governed from it since.'
   ],
   see: [
     { n: 'Kartavya Path', t: 'early morning or dusk',
-      d: 'Walk the axis from India Gate towards the secretariat. The slope was designed so the Viceroy’s House sinks from view as you approach — a row between Lutyens and Baker that Lutyens called his Bakerloo.' },
+      d: 'Walk the axis from India Gate towards the secretariat. The slope was designed so the Viceroy’s House sinks from view as you approach: a row between Lutyens and Baker that Lutyens called his Bakerloo.' },
     { n: 'India Gate',
       d: 'A memorial to the Indian soldiers who died in the First World War and the Third Anglo-Afghan War, with thirteen thousand names on it.' },
     { n: 'Rashtrapati Bhavan', t: 'book ahead',
@@ -788,7 +788,7 @@ const IN_GUIDE = {
 
 'DEL-lodhi-gardens': {
   intro: [
-    'Ninety acres of park with fifteenth and sixteenth-century tombs standing in it — Sayyid and Lodi dynasty work, from the interval between the Delhi Sultanate and the Mughals. The gardens were landscaped around them in 1936 and are now where central Delhi walks, runs and does yoga.',
+    'Ninety acres of park with fifteenth and sixteenth-century tombs standing in it: Sayyid and Lodi dynasty work, from the interval between the Delhi Sultanate and the Mughals. The gardens were landscaped around them in 1936 and are now where central Delhi walks, runs and does yoga.',
     'That mixture of use is the appeal. These are serious pieces of architecture, with squinches and glazed tiles and painted plaster, and people eat their lunch in them.'
   ],
   see: [
@@ -810,7 +810,7 @@ const IN_GUIDE = {
 'DEL-mehrauli': {
   intro: [
     'Mehrauli has been continuously occupied for a thousand years, which makes it the oldest inhabited part of Delhi, and the archaeological park beside the Qutb complex holds the evidence across a hundred acres of scrub.',
-    'There are over four hundred monuments in it, almost none labelled, ranging from the tomb of Balban — where the first true arch in India was built — to a colonial-era folly. You will have most of it entirely to yourself.'
+    'There are over four hundred monuments in it, almost none labelled, ranging from the tomb of Balban, where the first true arch in India was built, to a colonial-era folly. You will have most of it entirely to yourself.'
   ],
   see: [
     { n: 'Balban’s tomb',
@@ -832,7 +832,7 @@ const IN_GUIDE = {
   intro: [
     'Completed in 2005 by the Swaminarayan sect, Akshardham is a vast carved stone temple complex built with no structural steel, using techniques drawn from traditional shilpa texts. Around seven thousand craftsmen worked on it.',
     'Opinions divide sharply. It is unquestionably an extraordinary feat of contemporary stone carving, and it is also a theme-park presentation of Hinduism complete with an animatronic show and a boat ride, which some visitors find jarring.',
-    'Security is airport-grade and nothing electronic is permitted — no phones, no cameras, no bags. Factor in the queue.'
+    'Security is airport-grade and nothing electronic is permitted: no phones, no cameras, no bags. Factor in the queue.'
   ],
   see: [
     { n: 'The main monument',
@@ -870,7 +870,7 @@ const IN_GUIDE = {
 /* ===================== UTTAR PRADESH, continued ===================== */
 'UTP-fatehpur-sikri': {
   intro: [
-    'Akbar built a new capital here between 1571 and 1585 in red sandstone, on a ridge above a lake, and then left it. The usual explanation is water — the lake could not supply the city — though a campaign in the northwest also drew the court away. Either way it was occupied for about fourteen years and has stood more or less empty since.',
+    'Akbar built a new capital here between 1571 and 1585 in red sandstone, on a ridge above a lake, and then left it. The usual explanation is water, the lake could not supply the city, though a campaign in the northwest also drew the court away. Either way it was occupied for about fourteen years and has stood more or less empty since.',
     'That makes it the most complete Mughal city anywhere. Nothing was built over it and nothing adapted, so the layout of courts, palaces and audience halls survives as designed.',
     'The architecture is the clearest statement of Akbar’s religious syncretism: Hindu brackets, Jain columns, Islamic arches and Gujarati carving in the same buildings, by intention rather than accident.'
   ],
@@ -894,7 +894,7 @@ const IN_GUIDE = {
 
 'UTP-sarnath': {
   intro: [
-    'After his enlightenment at Bodh Gaya the Buddha walked to Sarnath and preached his first sermon to five former companions, setting out the four noble truths. That event — the first turning of the wheel of dharma — makes this one of the four great Buddhist pilgrimage sites, inscribed by UNESCO in 2026.',
+    'After his enlightenment at Bodh Gaya the Buddha walked to Sarnath and preached his first sermon to five former companions, setting out the four noble truths. That event, the first turning of the wheel of dharma, makes this one of the four great Buddhist pilgrimage sites, inscribed by UNESCO in 2026.',
     'Ashoka built here in the third century BC, and it was his pillar at Sarnath whose lion capital became the emblem of the Republic of India. The capital itself is in the site museum a few hundred metres from where it stood.',
     'The site was destroyed around the twelfth century and excavated from 1835. What remains is the enormous Dhamek Stupa, the foundations of monasteries, and a calm that is startling after the lanes of Varanasi ten kilometres away.'
   ],
@@ -902,7 +902,7 @@ const IN_GUIDE = {
     { n: 'The Dhamek Stupa',
       d: 'Forty-three metres of brick and stone from around 500 AD, with carved floral bands on the lower section, marking the spot of the first sermon.' },
     { n: 'The archaeological museum',
-      d: 'Holds the Lion Capital — the original, in polished Chunar sandstone with a mirror finish nobody has fully explained — and an outstanding collection of Gupta Buddhas.' },
+      d: 'Holds the Lion Capital (the original, in polished Chunar sandstone with a mirror finish nobody has fully explained) and an outstanding collection of Gupta Buddhas.' },
     { n: 'Mulagandha Kuti Vihara',
       d: 'A twentieth-century temple with murals by a Japanese artist and a sapling of the Bodhi tree in the garden.' },
     { n: 'The modern monasteries',
@@ -916,17 +916,17 @@ const IN_GUIDE = {
 
 'UTP-lucknow': {
   intro: [
-    'Lucknow was the capital of Awadh, and under the Nawabs in the eighteenth and nineteenth centuries it developed a courtly culture — in language, manners, music, dance and food — that Indians still invoke as a standard. The phrase pehle aap, after you, is a joke about Lucknawi politeness that is also basically true.',
+    'Lucknow was the capital of Awadh, and under the Nawabs in the eighteenth and nineteenth centuries it developed a courtly culture (in language, manners, music, dance and food) that Indians still invoke as a standard. The phrase pehle aap, after you, is a joke about Lucknawi politeness that is also basically true.',
     'The British annexed Awadh in 1856, one of the direct causes of the uprising the following year, and the Residency where the British community was besieged for five months has been left exactly as it was: shell-scarred, roofless and overgrown.',
     'The food is the other reason to come and is not negotiable. Galouti kebabs were reputedly invented for a toothless Nawab and are made with meat minced to a paste with papaya and around a hundred spices.'
   ],
   see: [
     { n: 'Bara Imambara and the Bhul Bhulaiya',
-      d: 'A vast vaulted hall built in 1784 as famine relief work — the roof spans fifty metres with no beams — above a labyrinth of passages in the walls. Take the official guide; people genuinely get lost.' },
+      d: 'A vast vaulted hall built in 1784 as famine relief work, the roof spans fifty metres with no beams, above a labyrinth of passages in the walls. Take the official guide; people genuinely get lost.' },
     { n: 'The Residency',
       d: 'Left as a ruin since 1857, with cannon damage, a cemetery and a museum. One of the more sobering colonial sites in India and beautifully overgrown.' },
     { n: 'Chota Imambara',
-      d: 'Smaller, later and far more decorated — chandeliers, gilt and calligraphy covering the facade. Lit during Muharram.' },
+      d: 'Smaller, later and far more decorated: chandeliers, gilt and calligraphy covering the facade. Lit during Muharram.' },
     { n: 'Chikankari workshops',
       d: 'The city’s shadow-work embroidery, done by hand on fine cotton. Chowk has the shops; some will show you the stitching.' },
     { n: 'Eating in Chowk and Aminabad',
@@ -935,12 +935,12 @@ const IN_GUIDE = {
   when: 'October to March. Muharram is significant here and observed seriously.',
   stay: 'Two nights.',
   move: 'Good rail and air links, and a metro. Autos and app cabs within the city.',
-  eat: 'Awadhi cooking is slower, milder and more aromatic than Mughlai — dum pukht, a lighter biryani than Hyderabad’s, and the kebabs.'
+  eat: 'Awadhi cooking is slower, milder and more aromatic than Mughlai: dum pukht, a lighter biryani than Hyderabad’s, and the kebabs.'
 },
 
 'UTP-mathura-vrindavan': {
   intro: [
-    'Mathura is where Krishna was born, in a prison cell by tradition, and Vrindavan ten kilometres away is where he grew up among the cowherds. Together they form the heart of the Braj region, which has a devotional culture of its own — unusually musical, unusually playful, organised around a god who is a mischievous child rather than a remote figure.',
+    'Mathura is where Krishna was born, in a prison cell by tradition, and Vrindavan ten kilometres away is where he grew up among the cowherds. Together they form the heart of the Braj region, which has a devotional culture of its own: unusually musical, unusually playful, organised around a god who is a mischievous child rather than a remote figure.',
     'Vrindavan has something over five thousand temples, from enormous modern constructions to lanes where every third doorway is a shrine. It also has a large population of widows who come here to live out their lives, and a famously assertive population of monkeys that will take your glasses.',
     'Holi here is not a normal Holi. It runs for over a week across Braj, including one at Barsana where women drive men off with sticks, and the colour at the Banke Bihari temple is less a festival than a condition.'
   ],
@@ -964,8 +964,8 @@ const IN_GUIDE = {
 
 'UTP-prayagraj': {
   intro: [
-    'Prayagraj — Allahabad until 2018 — stands at the Triveni Sangam, where the Ganges and the Yamuna meet the mythical Saraswati. The two visible rivers meet at a point where the colours do not mix for some distance, which you can see clearly from a boat.',
-    'Every twelve years the Kumbh Mela here becomes the largest gathering of human beings on the planet — tens of millions over several weeks, in a temporary city built on the floodplain with its own roads, power and sanitation. A smaller Magh Mela happens annually and an Ardh Kumbh every six years.',
+    'Prayagraj, Allahabad until 2018, stands at the Triveni Sangam, where the Ganges and the Yamuna meet the mythical Saraswati. The two visible rivers meet at a point where the colours do not mix for some distance, which you can see clearly from a boat.',
+    'Every twelve years the Kumbh Mela here becomes the largest gathering of human beings on the planet: tens of millions over several weeks, in a temporary city built on the floodplain with its own roads, power and sanitation. A smaller Magh Mela happens annually and an Ardh Kumbh every six years.',
     'Outside the melas it is a quiet university city with a strong colonial-era legal and intellectual tradition; three prime ministers came from here.'
   ],
   see: [
@@ -978,7 +978,7 @@ const IN_GUIDE = {
     { n: 'Khusro Bagh',
       d: 'A walled Mughal garden with three large tombs, including that of Jahangir’s rebellious son. Rarely visited.' }
   ],
-  when: 'November to February. The Magh Mela runs in January and February. If a Kumbh falls during your trip, everything else here is irrelevant — go.',
+  when: 'November to February. The Magh Mela runs in January and February. If a Kumbh falls during your trip, everything else here is irrelevant: go.',
   stay: 'One or two nights.',
   move: 'Major rail junction and an airport. Autos within the city.',
   eat: 'Simple north Indian; the chaat around Civil Lines is good.'
@@ -987,7 +987,7 @@ const IN_GUIDE = {
 'UTP-ayodhya': {
   intro: [
     'Ayodhya is held by tradition to be the birthplace of Rama and the capital of his kingdom, and it has been the most politically consequential piece of ground in modern India. The Babri Masjid that stood on the disputed site was demolished in 1992, and a temple was consecrated in 2024 after a Supreme Court judgment in 2019.',
-    'The town itself is small, old and full of temples and ghats along the Sarayu. It is being rapidly rebuilt — new roads, a new airport, a new station — in anticipation of very large pilgrim numbers.',
+    'The town itself is small, old and full of temples and ghats along the Sarayu. It is being rapidly rebuilt (new roads, a new airport, a new station) in anticipation of very large pilgrim numbers.',
     'It is worth approaching with some awareness of what has happened here rather than as a straightforward sight.'
   ],
   see: [
@@ -1000,7 +1000,7 @@ const IN_GUIDE = {
     { n: 'Kanak Bhavan',
       d: 'A nineteenth-century temple with silver-faced shrines, said to stand where Sita’s palace was.' }
   ],
-  when: 'October to March. Ram Navami and Diwali — when the ghats are lit with hundreds of thousands of lamps — are the biggest occasions.',
+  when: 'October to March. Ram Navami and Diwali, when the ghats are lit with hundreds of thousands of lamps, are the biggest occasions.',
   stay: 'One night.',
   move: 'New airport and upgraded rail links. Autos and e-rickshaws in town.',
   eat: 'Strictly vegetarian, simple and cheap.'
@@ -1008,7 +1008,7 @@ const IN_GUIDE = {
 
 'UTP-dudhwa': {
   intro: [
-    'Dudhwa sits on the Nepal border in the terai — the belt of tall grassland and sal forest along the base of the Himalaya that was malarial swamp until the 1950s and is now one of the last places this habitat survives at scale.',
+    'Dudhwa sits on the Nepal border in the terai: the belt of tall grassland and sal forest along the base of the Himalaya that was malarial swamp until the 1950s and is now one of the last places this habitat survives at scale.',
     'It has tiger, leopard, swamp deer in large numbers, and a reintroduced population of one-horned rhino brought from Assam in the 1980s. It gets a fraction of the visitors of the central Indian parks.',
     'Its creation owes a great deal to Billy Arjan Singh, a hunter turned conservationist who lived on the boundary and hand-raised a tigress and a leopard to release into the wild.'
   ],
@@ -1052,7 +1052,7 @@ const IN_GUIDE = {
 'UTP-kushinagar': {
   intro: [
     'Kushinagar is where the Buddha died, aged about eighty, lying on his right side between two sal trees, and where he was cremated. It is the fourth of the great pilgrimage sites and the quietest of them.',
-    'The main shrine holds a six-metre reclining Buddha carved from a single block of sandstone in the fifth century, found in pieces in 1876 and reassembled. The face is said to change expression depending on where you stand — sorrowful from one end, smiling from the other.'
+    'The main shrine holds a six-metre reclining Buddha carved from a single block of sandstone in the fifth century, found in pieces in 1876 and reassembled. The face is said to change expression depending on where you stand: sorrowful from one end, smiling from the other.'
   ],
   see: [
     { n: 'The Mahaparinirvana Temple',
@@ -1071,7 +1071,7 @@ const IN_GUIDE = {
 'UTP-jhansi': {
   intro: [
     'Jhansi fort stands on a rocky outcrop in the middle of the town, and it is attached to one of the defining figures of 1857: Rani Lakshmibai, widowed, refused a succession under the doctrine of lapse, who took command of the state and died in battle at Gwalior in 1858 at about twenty-nine.',
-    'The fort is seventeenth-century Bundela work with ten gates, and the town below is mostly a transit point — but it is the obvious base for Orchha, eighteen kilometres away.'
+    'The fort is seventeenth-century Bundela work with ten gates, and the town below is mostly a transit point, but it is the obvious base for Orchha, eighteen kilometres away.'
   ],
   see: [
     { n: 'Jhansi Fort',
@@ -1090,7 +1090,7 @@ const IN_GUIDE = {
 'UTP-orchha-approach': {
   intro: [
     'Bateshwar is a kilometre of over a hundred sandstone temples along the Yamuna, built by the Gurjara-Pratihara dynasty between the eighth and tenth centuries, and almost all of them were rubble by the twentieth.',
-    'What makes the site remarkable is the restoration. From 2005 an Archaeological Survey team rebuilt around eighty of the temples by hand, sorting the collapsed blocks and fitting them back like jigsaw pieces — work carried out partly in negotiation with the dacoits who then controlled the ravines.'
+    'What makes the site remarkable is the restoration. From 2005 an Archaeological Survey team rebuilt around eighty of the temples by hand, sorting the collapsed blocks and fitting them back like jigsaw pieces: work carried out partly in negotiation with the dacoits who then controlled the ravines.'
   ],
   see: [
     { n: 'The temple cluster',
@@ -1131,13 +1131,13 @@ const IN_GUIDE = {
 
 'RAJ-pushkar': {
   intro: [
-    'Pushkar is built around a small lake said to have formed where Brahma dropped a lotus flower, and it holds one of very few temples to Brahma anywhere — he is almost never worshipped directly. Fifty-two ghats ring the water and a circuit takes about half an hour.',
+    'Pushkar is built around a small lake said to have formed where Brahma dropped a lotus flower, and it holds one of very few temples to Brahma anywhere: he is almost never worshipped directly. Fifty-two ghats ring the water and a circuit takes about half an hour.',
     'It is a strict town: vegetarian, alcohol-free and egg-free by local rule, with shoes removed near the ghats. It has also been firmly on the traveller circuit since the 1960s, which gives the bazaar a particular mix of pilgrims, sadhus and backpackers.',
     'Once a year in the lunar month of Kartik the camel fair turns a town of twenty thousand into a temporary city with tens of thousands of animals, traders and visitors.'
   ],
   see: [
     { n: 'The ghats at dawn or dusk',
-      d: 'Walk the circuit. Be firm with the self-appointed priests who press a flower on you and then demand a substantial donation — the so-called Pushkar passport.' },
+      d: 'Walk the circuit. Be firm with the self-appointed priests who press a flower on you and then demand a substantial donation: the so-called Pushkar passport.' },
     { n: 'Brahma Temple',
       d: 'Fourteenth-century in its current form, with a silver turtle set in the floor and a red spire.' },
     { n: 'Savitri Temple at sunrise',
@@ -1145,7 +1145,7 @@ const IN_GUIDE = {
     { n: 'The camel fair', t: 'October or November',
       d: 'Trading, racing, moustache competitions and an enormous encampment. Book months ahead.' }
   ],
-  when: 'October to March. The fair dates shift with the lunar calendar — check them well in advance.',
+  when: 'October to March. The fair dates shift with the lunar calendar: check them well in advance.',
   stay: 'Two nights, or longer if you fall into the pace, which many do.',
   move: 'Half an hour from Ajmer, on the main line. The town is walked.',
   eat: 'Vegetarian only. The rooftop cafés are pleasant; malpua at Halwai Gali is the local sweet.'
@@ -1153,8 +1153,8 @@ const IN_GUIDE = {
 
 'RAJ-bikaner': {
   intro: [
-    'Bikaner was founded in 1488 on the caravan route across the Thar and grew rich on it. Junagarh Fort, unusually, is not on a hill — it sits on the flat, was never taken by force, and the interiors are among the best preserved in Rajasthan because nobody ever sacked them.',
-    'The city has a strong camel culture, including a government research farm, and a reputation for fried snacks taken seriously across north India — bhujia from here is a national product.',
+    'Bikaner was founded in 1488 on the caravan route across the Thar and grew rich on it. Junagarh Fort, unusually, is not on a hill: it sits on the flat, was never taken by force, and the interiors are among the best preserved in Rajasthan because nobody ever sacked them.',
+    'The city has a strong camel culture, including a government research farm, and a reputation for fried snacks taken seriously across north India: bhujia from here is a national product.',
     'Thirty kilometres away at Deshnoke is the Karni Mata temple, where some twenty-five thousand rats are venerated, fed and allowed to run everywhere. You go in barefoot.'
   ],
   see: [
@@ -1175,7 +1175,7 @@ const IN_GUIDE = {
 
 'RAJ-chittorgarh': {
   intro: [
-    'Chittorgarh is the largest fort in India by area — about three hundred hectares on a plateau rising a hundred and eighty metres from the plain — and the most freighted. It was the Sisodia capital, besieged and taken three times, and on each occasion the defending men rode out to die and the women inside committed jauhar rather than be captured.',
+    'Chittorgarh is the largest fort in India by area, about three hundred hectares on a plateau rising a hundred and eighty metres from the plain, and the most freighted. It was the Sisodia capital, besieged and taken three times, and on each occasion the defending men rode out to die and the women inside committed jauhar rather than be captured.',
     'That history is why Mewar moved the capital to Udaipur in 1559, and why Chittorgarh remains a place of pilgrimage for Rajputs rather than simply a monument.',
     'The fort is enormous and you drive or cycle between its buildings. The Tower of Victory, nine storeys of carved sandstone built in 1448, is the set piece.'
   ],
@@ -1200,7 +1200,7 @@ const IN_GUIDE = {
 'RAJ-kumbhalgarh': {
   intro: [
     'Kumbhalgarh has thirty-six kilometres of wall running along the ridgelines of the Aravallis, the second-longest continuous wall in the world after China’s. In places it is wide enough for eight horses abreast.',
-    'Built in the fifteenth century by Rana Kumbha, it was taken only once — and then only because the water supply was poisoned — and served as the refuge of Mewar whenever Chittorgarh or Udaipur fell. Maharana Pratap was born here.',
+    'Built in the fifteenth century by Rana Kumbha, it was taken only once, and then only because the water supply was poisoned, and served as the refuge of Mewar whenever Chittorgarh or Udaipur fell. Maharana Pratap was born here.',
     'The fort sits in a wildlife sanctuary of dry deciduous forest with leopard, wolf and sloth bear, which makes the approach more interesting than most.'
   ],
   see: [
@@ -1224,12 +1224,12 @@ const IN_GUIDE = {
 'RAJ-mount-abu': {
   intro: [
     'Mount Abu is Rajasthan’s only hill station, at twelve hundred metres on an isolated granite massif in the Aravallis, and functions mostly as a cool-weather escape for Gujarati and Rajasthani families.',
-    'The reason to make the climb is the Dilwara temples — five Jain temples built between the eleventh and thirteenth centuries in white marble, carved so finely that in places the stone is translucent. Craftsmen were reputedly paid by the weight of marble dust removed, which encouraged a particular kind of obsessiveness.',
+    'The reason to make the climb is the Dilwara temples: five Jain temples built between the eleventh and thirteenth centuries in white marble, carved so finely that in places the stone is translucent. Craftsmen were reputedly paid by the weight of marble dust removed, which encouraged a particular kind of obsessiveness.',
     'Photography is prohibited inside, which is mildly frustrating and probably why the carving is in the condition it is.'
   ],
   see: [
     { n: 'Dilwara Temples', t: 'afternoons for non-Jains',
-      d: 'Vimal Vasahi and Luna Vasahi are the two great ones — ceilings cut into concentric rings of figures with a central pendant that appears to hang from nothing. Leave leather and cameras outside.' },
+      d: 'Vimal Vasahi and Luna Vasahi are the two great ones: ceilings cut into concentric rings of figures with a central pendant that appears to hang from nothing. Leave leather and cameras outside.' },
     { n: 'Nakki Lake',
       d: 'A small lake in the middle of town with boats and snack stalls. Pleasant rather than remarkable.' },
     { n: 'Guru Shikhar',
@@ -1245,7 +1245,7 @@ const IN_GUIDE = {
 
 'RAJ-bundi': {
   intro: [
-    'Bundi sits in a narrow valley below a fort, and its palace holds the best surviving Rajput wall painting anywhere — the Bundi school of miniature, enlarged onto walls and ceilings, in blues and greens that have held their colour for three hundred years.',
+    'Bundi sits in a narrow valley below a fort, and its palace holds the best surviving Rajput wall painting anywhere: the Bundi school of miniature, enlarged onto walls and ceilings, in blues and greens that have held their colour for three hundred years.',
     'The town is blue-washed like Jodhpur, has a stepwell on nearly every corner, and sees a fraction of the traffic the famous Rajasthani cities do. Kipling stayed here and wrote part of Kim.',
     'The palace is semi-ruined and partly overrun by a large and confident troop of langurs, which is either charming or a problem depending on your sandwiches.'
   ],
@@ -1255,7 +1255,7 @@ const IN_GUIDE = {
     { n: 'Taragarh Fort',
       d: 'Above the palace, overgrown and atmospheric, with vast cisterns cut into the rock and a view down the valley.' },
     { n: 'Raniji ki Baori',
-      d: 'A forty-six metre stepwell of 1699 with carved elephants on the piers — the finest of the fifty or so in town.' },
+      d: 'A forty-six metre stepwell of 1699 with carved elephants on the piers: the finest of the fifty or so in town.' },
     { n: 'The blue lanes and Nawal Sagar',
       d: 'A small lake with a half-submerged temple, and the painted houses above it.' }
   ],
@@ -1268,7 +1268,7 @@ const IN_GUIDE = {
 'RAJ-keoladeo': {
   intro: [
     'Keoladeo was created in the 1890s as a duck-shooting reserve for the Maharaja of Bharatpur, who flooded a natural depression to attract birds for his guests. Record bags in the 1930s ran to several thousand birds in a day, and a stone plaque still lists them.',
-    'Shooting stopped in 1972 and it became a national park in 1982. It is now one of the great wetland bird sites of Asia — around three hundred and seventy species, with huge numbers of wintering waterfowl, painted storks nesting in colonies, and historically the last Indian wintering ground of the Siberian crane, not recorded here since 2002.',
+    'Shooting stopped in 1972 and it became a national park in 1982. It is now one of the great wetland bird sites of Asia: around three hundred and seventy species, with huge numbers of wintering waterfowl, painted storks nesting in colonies, and historically the last Indian wintering ground of the Siberian crane, not recorded here since 2002.',
     'It is entirely flat, has no vehicles beyond cycle rickshaws, and is one of the few major Indian wildlife sites you can walk.'
   ],
   see: [
@@ -1289,13 +1289,13 @@ const IN_GUIDE = {
 
 'RAJ-ranakpur': {
   intro: [
-    'The Chaumukha temple at Ranakpur was begun in 1437 and took around fifty years. It has one thousand four hundred and forty-four marble pillars, and the standing claim is that no two are carved alike — people have checked.',
+    'The Chaumukha temple at Ranakpur was begun in 1437 and took around fifty years. It has one thousand four hundred and forty-four marble pillars, and the standing claim is that no two are carved alike: people have checked.',
     'The plan is four-faced, open on all sides to the tirthankara in the centre, with twenty-nine halls and over eighty domes at varying heights, producing an interior where light comes from everywhere and nothing blocks the view of the sanctum from any pillar.',
     'It sits in a forested valley in the Aravallis with almost nothing else around it, which makes the scale of what was built here harder to account for and more impressive.'
   ],
   see: [
     { n: 'The main hall',
-      d: 'Walk the perimeter, then stand in the centre. The ceiling carvings — concentric, deeply undercut, each different — are the thing to look up at.' },
+      d: 'Walk the perimeter, then stand in the centre. The ceiling carvings (concentric, deeply undercut, each different) are the thing to look up at.' },
     { n: 'The Parshvanath temple',
       d: 'Beside the main one, with an extraordinary sculpture of a thousand-headed serpent whose coils cannot be untangled by eye.' },
     { n: 'The sun temple and the forest',
@@ -1309,7 +1309,7 @@ const IN_GUIDE = {
 
 'RAJ-jawai': {
   intro: [
-    'Jawai is a landscape of granite hills and scrub around a dam in Pali district, and leopards live in the caves and crevices of those hills in unusual density — perhaps fifty animals in a relatively small area — alongside Rabari herders and their livestock.',
+    'Jawai is a landscape of granite hills and scrub around a dam in Pali district, and leopards live in the caves and crevices of those hills in unusual density, perhaps fifty animals in a relatively small area, alongside Rabari herders and their livestock.',
     'What makes it remarkable is that there is no fence and essentially no conflict. The Rabari regard the leopards as belonging to the local deity and do not retaliate when stock is taken, and the leopards do not attack people. The arrangement has held for generations and is studied as an example of coexistence.',
     'It became a luxury safari destination in the 2010s and the camps are expensive. The wildlife is genuinely there regardless.'
   ],
@@ -1331,7 +1331,7 @@ const IN_GUIDE = {
 
 'RAJ-shekhawati': {
   intro: [
-    'Shekhawati is a cluster of desert towns north of Jaipur — Mandawa, Nawalgarh, Fatehpur, Ramgarh and others — whose Marwari merchant families grew enormously wealthy in the nineteenth century on the trade routes, and covered their havelis inside and out with painted frescoes.',
+    'Shekhawati is a cluster of desert towns north of Jaipur (Mandawa, Nawalgarh, Fatehpur, Ramgarh and others) whose Marwari merchant families grew enormously wealthy in the nineteenth century on the trade routes, and covered their havelis inside and out with painted frescoes.',
     'The subjects are a record of a world changing fast: Krishna and Rama alongside steam trains, hot air balloons, gramophones, bicycles and Englishmen in hats, often painted by artists who had never seen any of them.',
     'Then the trade moved to the ports, the families moved to Bombay and Calcutta, and the houses were left to caretakers. Many are now crumbling, some have been restored as hotels, and a good few are simply locked.'
   ],
@@ -1353,7 +1353,7 @@ const IN_GUIDE = {
 
 'RAJ-ajmer': {
   intro: [
-    'The dargah of Khwaja Moinuddin Chishti is the most important Sufi shrine in South Asia. He arrived in the twelfth century, and the order he founded shaped Islam across the subcontinent — Akbar walked here from Agra on pilgrimage more than once.',
+    'The dargah of Khwaja Moinuddin Chishti is the most important Sufi shrine in South Asia. He arrived in the twelfth century, and the order he founded shaped Islam across the subcontinent: Akbar walked here from Agra on pilgrimage more than once.',
     'What is distinctive is who comes. Muslims and Hindus both, in very large numbers, along with Sikhs and Christians; the Chishti tradition of openness is taken seriously and the shrine has never been exclusive.',
     'The urs, marking the saint’s death anniversary, draws hundreds of thousands over six days. Qawwali is sung at the shrine every evening regardless.'
   ],
@@ -1376,7 +1376,7 @@ const IN_GUIDE = {
 'RAJ-sariska': {
   intro: [
     'Sariska is a cautionary tale and a recovery. By 2004 careful surveys established that poaching had removed every single tiger from the reserve, which the forest department had not noticed. It was the scandal that forced a national rethink of tiger monitoring.',
-    'From 2008 tigers were flown in from Ranthambore — the first time tigers had been relocated to repopulate a reserve anywhere — and the population has slowly re-established, though not without setbacks including a poisoning.',
+    'From 2008 tigers were flown in from Ranthambore, the first time tigers had been relocated to repopulate a reserve anywhere, and the population has slowly re-established, though not without setbacks including a poisoning.',
     'The park is dry deciduous forest in the Aravallis with ruined temples, a hilltop fort and a seventeenth-century palace inside it, and it is very close to Delhi.'
   ],
   see: [
@@ -1421,7 +1421,7 @@ const IN_GUIDE = {
 'HPR-spiti': {
   intro: [
     'Spiti is a high desert valley at around four thousand metres behind the main Himalayan range, geologically and culturally part of the Tibetan plateau rather than India. The rain never reaches it, so the mountains are bare rock in ochre and grey and the only green is irrigated barley around the villages.',
-    'It was closed to outsiders until 1992. The monasteries — Tabo, Key, Dhankar, Lhalung — hold wall painting and sculpture that survived the Cultural Revolution precisely because they were on this side of the border.',
+    'It was closed to outsiders until 1992. The monasteries (Tabo, Key, Dhankar, Lhalung) hold wall painting and sculpture that survived the Cultural Revolution precisely because they were on this side of the border.',
     'Getting in is half the experience. The Manali road crosses Kunzum La at four thousand five hundred metres and is open roughly June to October; the Shimla–Kinnaur road along the Sutlej is open most of the year and is one of the more alarming drives anywhere.'
   ],
   see: [
@@ -1437,7 +1437,7 @@ const IN_GUIDE = {
       d: 'A crescent lake at four thousand three hundred metres near Kunzum La, with camping nearby and an absurd intensity of blue.' }
   ],
   when: 'June to September for the full circuit; the Kinnaur road gets you in during winter if you can handle minus twenty. Snow leopard tracking trips run in February.',
-  stay: 'A week minimum. Build in two nights low to acclimatise — altitude sickness here is common and occasionally serious.',
+  stay: 'A week minimum. Build in two nights low to acclimatise: altitude sickness here is common and occasionally serious.',
   move: 'No airport, no railway. Shared taxis and buses from Manali or Shimla, or hire a vehicle. Fuel at Kaza and Tabo only; carry cash, as ATMs fail regularly.',
   eat: 'Homestays, thukpa, momos and barley. Spiti homestay food is simple and genuinely good.'
 },
@@ -1445,7 +1445,7 @@ const IN_GUIDE = {
 'HPR-manali': {
   intro: [
     'Manali sits at two thousand metres at the head of the Kullu valley, with deodar forest, apple orchards and the Beas running through it. It is the busiest hill station in Himachal and in high season the traffic can be absurd.',
-    'Old Manali and Vashisht, up the slopes, are the pleasanter halves — stone and timber houses, hot springs, and a long-established traveller scene. The town below is where the buses and the shopping are.',
+    'Old Manali and Vashisht, up the slopes, are the pleasanter halves: stone and timber houses, hot springs, and a long-established traveller scene. The town below is where the buses and the shopping are.',
     'It is also the trailhead for a great deal: Spiti over Rohtang, Lahaul through the Atal Tunnel, Leh up the Manali–Leh highway, and a dozen treks into the Pir Panjal.'
   ],
   see: [
@@ -1487,14 +1487,14 @@ const IN_GUIDE = {
   when: 'March to June and September to November. The monsoon here is extremely heavy. Losar in February or March is the Tibetan new year.',
   stay: 'Three nights, longer if you are doing a course of anything.',
   move: 'Gaggal airport is twenty minutes away; the toy train to Kangra is slow and charming. Buses from Delhi overnight.',
-  eat: 'Tibetan — thenthuk, momos, shabhaley — and some of the best bakeries in the Himalaya.'
+  eat: 'Tibetan (thenthuk, momos, shabhaley) and some of the best bakeries in the Himalaya.'
 },
 
 'HPR-shimla': {
   intro: [
     'Shimla was the summer capital of British India. From 1864 the entire government moved here for six months a year, up a cart road from the plains, and the result is a ridge-top town of gabled houses, a mock-Tudor post office, a Gothic church and a Scottish-baronial viceregal lodge at two thousand two hundred metres.',
     'The Mall and the Ridge are pedestrian and remain the social centre. Below them the town falls away in layers of corrugated iron down ravines that were never meant to hold this many people.',
-    'The narrow-gauge railway up from Kalka — a hundred and three tunnels, eight hundred bridges, five hours for ninety-six kilometres — is a World Heritage site and the right way to arrive.'
+    'The narrow-gauge railway up from Kalka (a hundred and three tunnels, eight hundred bridges, five hours for ninety-six kilometres) is a World Heritage site and the right way to arrive.'
   ],
   see: [
     { n: 'The Kalka–Shimla railway',
@@ -1516,7 +1516,7 @@ const IN_GUIDE = {
 
 'HPR-kasol-parvati': {
   intro: [
-    'The Parvati valley runs east from Bhuntar into high granite country, and it has two reputations. The first is a trekking valley of great beauty — hot springs, deodar forest, meadows, and a pass over into Spiti. The second is cannabis: Malana cream is produced here and is the reason a significant fraction of visitors come.',
+    'The Parvati valley runs east from Bhuntar into high granite country, and it has two reputations. The first is a trekking valley of great beauty: hot springs, deodar forest, meadows, and a pass over into Spiti. The second is cannabis: Malana cream is produced here and is the reason a significant fraction of visitors come.',
     'Kasol and the villages above it have become dense with cafés and hostels. Further up, Tosh, Kalga and Pulga are quieter, and the walk to Kheerganga through forest to a hot spring at three thousand metres is the valley’s standard pilgrimage.',
     'A sobering note: a number of foreign visitors have disappeared in this valley over the past three decades. Walk with a guide, tell someone your route, and be sensible about who you follow where.'
   ],
@@ -1526,7 +1526,7 @@ const IN_GUIDE = {
     { n: 'Tosh and Pulga',
       d: 'Villages at the head of the valley, quieter than Kasol, with the Tosh glacier visible above.' },
     { n: 'Malana',
-      d: 'A village with its own customs, its own language and strict rules about outsiders touching anything — including the inhabitants. Go with a guide and respect the rules absolutely.' },
+      d: 'A village with its own customs, its own language and strict rules about outsiders touching anything, including the inhabitants. Go with a guide and respect the rules absolutely.' },
     { n: 'Manikaran',
       d: 'Hot springs so hot that food is cooked in them, with a gurdwara and a Shiva temple sharing the site.' },
     { n: 'Sar Pass or Pin Parvati',
@@ -1540,7 +1540,7 @@ const IN_GUIDE = {
 
 'HPR-kinnaur': {
   intro: [
-    'Kinnaur is the valley of the Sutlej between the Shimla hills and the Tibetan border, and it is a transition zone in every sense — the architecture shifts from Hindu temple to Buddhist gompa as you climb, and many villages hold both in the same compound.',
+    'Kinnaur is the valley of the Sutlej between the Shimla hills and the Tibetan border, and it is a transition zone in every sense: the architecture shifts from Hindu temple to Buddhist gompa as you climb, and many villages hold both in the same compound.',
     'Kinnaur Kailash, a nineteen-metre rock shaft on a peak above Kalpa, is held to be a form of Shiva, and the view of it from Kalpa at sunrise is the standard image of the region.',
     'The old Hindustan–Tibet road along the Sutlej is cut into cliff faces and is genuinely frightening in places. It is also the all-season route into Spiti.'
   ],
@@ -1628,7 +1628,7 @@ const IN_GUIDE = {
 
 'HPR-bir-billing': {
   intro: [
-    'Billing, a ridge above the village of Bir, is one of the best paragliding sites in the world — the Dhauladhar generates reliable thermals and the valley gives a long, open landing area at Bir fourteen kilometres away. The 2015 world championship was held here.',
+    'Billing, a ridge above the village of Bir, is one of the best paragliding sites in the world: the Dhauladhar generates reliable thermals and the valley gives a long, open landing area at Bir fourteen kilometres away. The 2015 world championship was held here.',
     'Bir itself is a Tibetan settlement with a monastery, a tea garden and an increasingly good café scene, and it has become a quiet place to work remotely for a few weeks.',
     'A tandem flight needs no experience and takes twenty to thirty minutes. Pick an operator with proper equipment and ask about their insurance; the safety record is mixed.'
   ],
@@ -1650,7 +1650,7 @@ const IN_GUIDE = {
 
 'HPR-great-himalayan-np': {
   intro: [
-    'The Great Himalayan National Park was inscribed by UNESCO in 2014 for the completeness of its altitudinal range — from two thousand to over six thousand metres with no roads, no villages and no grazing inside the core.',
+    'The Great Himalayan National Park was inscribed by UNESCO in 2014 for the completeness of its altitudinal range, from two thousand to over six thousand metres with no roads, no villages and no grazing inside the core.',
     'There is no vehicle access at all. Everything is walked, from four-day routes up the Tirthan and Sainj valleys to two-week crossings, with porters and a permit.',
     'What it protects is the western Himalayan forest and alpine system essentially intact: Himalayan tahr, blue sheep, musk deer, black and brown bear, and western tragopan, which birders come a long way for.'
   ],
@@ -1660,7 +1660,7 @@ const IN_GUIDE = {
     { n: 'Sainj and Jiwa valleys',
       d: 'Less used, with better chances of large mammals.' },
     { n: 'Birding the lower forest',
-      d: 'Western tragopan, koklass and cheer pheasant — four of the five Himalayan pheasants occur here.' },
+      d: 'Western tragopan, koklass and cheer pheasant: four of the five Himalayan pheasants occur here.' },
     { n: 'Trout fishing in the Tirthan',
       d: 'In the buffer zone outside the park; catch and release is the norm.' }
   ],
@@ -1673,7 +1673,7 @@ const IN_GUIDE = {
 'HPR-dalhousie-khajjiar': {
   intro: [
     'Dalhousie was built in the 1850s on five hills as a cantonment and sanatorium, and the British churches, the mall roads and the deodar forest are all still there. It is smaller and quieter than Shimla and has aged less gracefully.',
-    'Khajjiar, twenty kilometres away, is a saucer-shaped meadow with a lake in the middle, ringed by deodar, which a Swiss diplomat once called a mini Switzerland — a label the tourism department has never let go of. The horses, zorbing and photo stalls have done it no favours, but the meadow itself is genuinely lovely out of season.'
+    'Khajjiar, twenty kilometres away, is a saucer-shaped meadow with a lake in the middle, ringed by deodar, which a Swiss diplomat once called a mini Switzerland: a label the tourism department has never let go of. The horses, zorbing and photo stalls have done it no favours, but the meadow itself is genuinely lovely out of season.'
   ],
   see: [
     { n: 'Khajjiar meadow',
@@ -1714,9 +1714,9 @@ const IN_GUIDE = {
 
 'HPR-rohtang': {
   intro: [
-    'Rohtang La at three thousand nine hundred and eighty metres was for a century the only way from Manali into Lahaul and Spiti, open roughly June to October and notorious for weather, mud and bodies — the name means pile of corpses.',
+    'Rohtang La at three thousand nine hundred and eighty metres was for a century the only way from Manali into Lahaul and Spiti, open roughly June to October and notorious for weather, mud and bodies: the name means pile of corpses.',
     'The Atal Tunnel, opened in 2020, runs nine kilometres under the pass and cut the journey from five hours to ten minutes while making Lahaul accessible all year. It is one of the longest highway tunnels above three thousand metres anywhere.',
-    'The pass itself is now a day excursion from Manali with a permit cap, and Lahaul beyond it — Sissu, Keylong, the Chandra valley — has gone from remote to reachable in a single winter.'
+    'The pass itself is now a day excursion from Manali with a permit cap, and Lahaul beyond it (Sissu, Keylong, the Chandra valley) has gone from remote to reachable in a single winter.'
   ],
   see: [
     { n: 'The Atal Tunnel',
@@ -1737,13 +1737,13 @@ const IN_GUIDE = {
 /* ===================== UTTARAKHAND ===================== */
 'UTK-jim-corbett': {
   intro: [
-    'Corbett was established in 1936 as Hailey National Park, the first national park in mainland Asia, and renamed for Jim Corbett — a hunter who shot a documented nineteen man-eating tigers and leopards in these hills and then spent his later life arguing for their protection and writing about it extremely well.',
-    'It was also where Project Tiger was launched in 1973. The density of tigers in the Dhikala grasslands is among the highest anywhere, and the setting — sal forest, the Ramganga river, and the Himalayan foothills behind — is more varied than the central Indian parks.',
+    'Corbett was established in 1936 as Hailey National Park, the first national park in mainland Asia, and renamed for Jim Corbett: a hunter who shot a documented nineteen man-eating tigers and leopards in these hills and then spent his later life arguing for their protection and writing about it extremely well.',
+    'It was also where Project Tiger was launched in 1973. The density of tigers in the Dhikala grasslands is among the highest anywhere, and the setting (sal forest, the Ramganga river, and the Himalayan foothills behind) is more varied than the central Indian parks.',
     'The park is divided into zones. Dhikala, the core, requires an overnight stay in forest accommodation booked months ahead and is much the best; Bijrani and Jhirna take day visitors.'
   ],
   see: [
     { n: 'Dhikala',
-      d: 'Forest rest house accommodation inside the core, with a chaur — grassland — in front of it where elephant, hog deer and tiger come out. Book the moment the window opens.' },
+      d: 'Forest rest house accommodation inside the core, with a chaur, grassland, in front of it where elephant, hog deer and tiger come out. Book the moment the window opens.' },
     { n: 'Jeep safaris in Bijrani',
       d: 'The most reliable day zone, dense sal forest with good tiger movement.' },
     { n: 'The Ramganga reservoir',
@@ -1761,7 +1761,7 @@ const IN_GUIDE = {
 
 'UTK-valley-of-flowers': {
   intro: [
-    'The Valley of Flowers is a glacial valley at about three thousand five hundred metres in the Bhyundar, and for roughly ten weeks after the snow melts it produces around five hundred species of flowering plant in succession — blue poppies, cobra lilies, primulas, anemones, brahma kamal.',
+    'The Valley of Flowers is a glacial valley at about three thousand five hundred metres in the Bhyundar, and for roughly ten weeks after the snow melts it produces around five hundred species of flowering plant in succession: blue poppies, cobra lilies, primulas, anemones, brahma kamal.',
     'It was stumbled on in 1931 by Frank Smythe, a mountaineer who had lost his way coming down from Kamet, and has been a national park since 1982. Nobody is allowed to stay inside; you walk up from Ghangaria and back the same day.',
     'It is paired with Hemkund Sahib, a Sikh shrine at a lake at four thousand three hundred metres a steep six kilometres the other way from the same village, so the trail carries flower pilgrims and religious pilgrims together.'
   ],
@@ -1784,7 +1784,7 @@ const IN_GUIDE = {
 'UTK-haridwar': {
   intro: [
     'Haridwar is where the Ganges leaves the mountains and enters the plains, and it is one of the seven holiest cities in Hinduism and one of four Kumbh Mela sites. The name means gateway to God.',
-    'Har ki Pauri is the principal ghat, where a footprint of Vishnu is said to be set in a wall, and the evening aarti there — rows of priests with tiered oil lamps, and thousands of leaf boats of flowers going downstream — is the most theatrical river ceremony in India after Varanasi.',
+    'Har ki Pauri is the principal ghat, where a footprint of Vishnu is said to be set in a wall, and the evening aarti there: rows of priests with tiered oil lamps, and thousands of leaf boats of flowers going downstream: is the most theatrical river ceremony in India after Varanasi.',
     'It is also strictly vegetarian and dry, and much more a pilgrimage town than a sightseeing one. Rishikesh twenty kilometres upstream is where visitors generally sleep.'
   ],
   see: [
@@ -1793,7 +1793,7 @@ const IN_GUIDE = {
     { n: 'Mansa Devi by cable car',
       d: 'A hilltop temple above the town, with the Ganges and the whole ghat system laid out below.' },
     { n: 'The bathing ghats at dawn',
-      d: 'Quieter, with the current running fast and cold straight off the mountains. Chains are set in the river for a reason — hold on.' },
+      d: 'Quieter, with the current running fast and cold straight off the mountains. Chains are set in the river for a reason: hold on.' },
     { n: 'Chandi Devi and Daksha Mahadev',
       d: 'Two more major temples, the latter at the site of a mythological sacrifice central to the Shiva story.' }
   ],
@@ -1805,7 +1805,7 @@ const IN_GUIDE = {
 
 'UTK-nainital': {
   intro: [
-    'Nainital is built around a pear-shaped lake at nineteen hundred metres, in a bowl of forested hills, and it has been the Kumaon hill station since a British sugar trader found the lake in 1841 — it had been deliberately kept quiet by local people.',
+    'Nainital is built around a pear-shaped lake at nineteen hundred metres, in a bowl of forested hills, and it has been the Kumaon hill station since a British sugar trader found the lake in 1841: it had been deliberately kept quiet by local people.',
     'The lake is the town: boats on it, a mall road along one side, and the hills rising directly behind. It is one of India’s most popular domestic holiday destinations and in May and June it is extremely full.',
     'A landslide in 1880 killed over a hundred and fifty people and buried part of the town; the flat ground at one end of the lake is where it came down.'
   ],
@@ -1830,7 +1830,7 @@ const IN_GUIDE = {
 'UTK-mussoorie': {
   intro: [
     'Mussoorie sits on a ridge at two thousand metres with the Doon valley on one side and the snows on the other, and it has been a hill station since 1823. It is close enough to Delhi to have been thoroughly colonised by weekend traffic.',
-    'What survives is the Camel’s Back road, a four-kilometre walk around the ridge with no traffic, several good nineteenth-century buildings, and Landour above the town — a cantonment of deodar, old bungalows and almost no commerce, where Ruskin Bond has lived and written for decades.',
+    'What survives is the Camel’s Back road, a four-kilometre walk around the ridge with no traffic, several good nineteenth-century buildings, and Landour above the town: a cantonment of deodar, old bungalows and almost no commerce, where Ruskin Bond has lived and written for decades.',
     'Stay in Landour, not Mussoorie, and the place is transformed.'
   ],
   see: [
@@ -1854,7 +1854,7 @@ const IN_GUIDE = {
 'UTK-badrinath': {
   intro: [
     'Badrinath is one of the four Char Dham shrines that define Hindu pilgrimage across India, and the northernmost. It sits at three thousand one hundred metres in a bare valley between the Nar and Narayan peaks, with the Alaknanda running past the temple and a hot spring at its foot.',
-    'The temple is small, brightly painted and, by tradition, served by a head priest from Kerala — an arrangement attributed to Adi Shankara in the eighth century and maintained ever since. It is open roughly late April to November and closed by snow the rest of the year.',
+    'The temple is small, brightly painted and, by tradition, served by a head priest from Kerala: an arrangement attributed to Adi Shankara in the eighth century and maintained ever since. It is open roughly late April to November and closed by snow the rest of the year.',
     'Three kilometres on is Mana, the last village before Tibet, which claims to be the start of the route the Pandavas took to heaven.'
   ],
   see: [
@@ -1868,14 +1868,14 @@ const IN_GUIDE = {
       d: 'A steep three kilometres above the temple to a boulder bearing what is said to be Vishnu’s footprint.' }
   ],
   when: 'The temple opens in late April or early May and closes in November. May to June and September to October are the practical windows; the monsoon brings landslides.',
-  stay: 'One or two nights. Allow time to acclimatise — the road climbs fast.',
+  stay: 'One or two nights. Allow time to acclimatise: the road climbs fast.',
   move: 'Ten to twelve hours from Rishikesh by road, with registration now required for Char Dham travel. Helicopters serve nearby.',
   eat: 'Simple vegetarian. The tea shop at Mana is a destination of its own.'
 },
 
 'UTK-kedarnath': {
   intro: [
-    'Kedarnath is the highest of the twelve jyotirlingas, at three thousand five hundred and eighty metres below the Kedarnath peak, and it is reached only on foot — sixteen kilometres up from Gaurikund, or by helicopter.',
+    'Kedarnath is the highest of the twelve jyotirlingas, at three thousand five hundred and eighty metres below the Kedarnath peak, and it is reached only on foot: sixteen kilometres up from Gaurikund, or by helicopter.',
     'In June 2013 a glacial lake burst above the valley and a wall of water and rock came down through the town. Several thousand people died. The temple survived because a single large boulder lodged behind it and split the flow; it is still there and is now venerated.',
     'The valley has been rebuilt since, with a wider path and much heavier regulation. It remains a serious mountain pilgrimage rather than a sight, and the arrival at the temple with the peak directly behind it is among the most affecting things in the Himalaya.'
   ],
@@ -1897,7 +1897,7 @@ const IN_GUIDE = {
 
 'UTK-auli': {
   intro: [
-    'Auli is a meadow slope at between two thousand five hundred and three thousand metres above Joshimath, and it is the best ski resort in India — which is a modest claim, but the slope is real, the snow is reliable from January to March, and the backdrop is Nanda Devi.',
+    'Auli is a meadow slope at between two thousand five hundred and three thousand metres above Joshimath, and it is the best ski resort in India, which is a modest claim, but the slope is real, the snow is reliable from January to March, and the backdrop is Nanda Devi.',
     'Out of season it is a ridge walk with an alpine meadow, a cable car that is among the longest in Asia, and an artificial lake used for snow-making.',
     'Joshimath below is also the roadhead for Badrinath and the Valley of Flowers, which makes Auli easy to bolt onto a bigger trip.'
   ],
@@ -1913,13 +1913,13 @@ const IN_GUIDE = {
   ],
   when: 'January to March for snow; April to June and September to November for walking.',
   stay: 'Two or three nights.',
-  move: 'Rishikesh to Joshimath is nine to ten hours; then cable car or road. Joshimath has had subsidence problems — check conditions.',
+  move: 'Rishikesh to Joshimath is nine to ten hours; then cable car or road. Joshimath has had subsidence problems: check conditions.',
   eat: 'Resort and GMVN kitchens; Joshimath has dhabas.'
 },
 
 'UTK-chopta-tungnath': {
   intro: [
-    'Chopta is a meadow and a few tea shops at two thousand seven hundred metres, and from it a three-and-a-half kilometre path climbs to Tungnath — at three thousand six hundred and eighty metres the highest Shiva temple in the world, and one of the Panch Kedar.',
+    'Chopta is a meadow and a few tea shops at two thousand seven hundred metres, and from it a three-and-a-half kilometre path climbs to Tungnath, at three thousand six hundred and eighty metres the highest Shiva temple in the world, and one of the Panch Kedar.',
     'Another kilometre and a half up is Chandrashila at four thousand metres, which gives a two-hundred-degree view of the Garhwal Himalaya: Nanda Devi, Trishul, Kedarnath peak, Chaukhamba, Bandarpunch.',
     'It is one of the few places in the high Himalaya where a fit person with no experience can stand above four thousand metres and be back for dinner.'
   ],
@@ -1935,7 +1935,7 @@ const IN_GUIDE = {
   ],
   when: 'April to June and September to November. December to March for a snow trek. The monsoon is wet and leech-ridden.',
   stay: 'Two nights at Chopta or Sari.',
-  move: 'Haridwar or Rishikesh to Chopta is about eight hours. Limited accommodation — camps and a few homestays; book ahead.',
+  move: 'Haridwar or Rishikesh to Chopta is about eight hours. Limited accommodation: camps and a few homestays; book ahead.',
   eat: 'Tea shops at Chopta and at the temple. Maggi and chai, essentially.'
 },
 
@@ -1984,7 +1984,7 @@ const IN_GUIDE = {
 
 'UTK-almora': {
   intro: [
-    'Almora is a ridge town founded in 1568 as the Chand capital, and the old bazaar along the spine of the ridge — flagstone paved, with carved wooden shopfronts — is the best-preserved thing of its kind in Kumaon.',
+    'Almora is a ridge town founded in 1568 as the Chand capital, and the old bazaar along the spine of the ridge (flagstone paved, with carved wooden shopfronts) is the best-preserved thing of its kind in Kumaon.',
     'It has attracted an unusual set of outsiders: Swami Vivekananda, Timothy Leary, Bob Dylan, D H Lawrence’s circle, and a long line of people looking for a quiet place to think. Kasar Devi above the town has a reputation among them.',
     'It is the natural base for Kumaon: Jageshwar, Binsar, Kausani and the Panchachuli view are all within two hours.'
   ],
@@ -2003,12 +2003,12 @@ const IN_GUIDE = {
   when: 'October to June. November to February for clear mountains.',
   stay: 'Three nights as a base for Kumaon.',
   move: 'Kathgodam railhead, three hours. Taxis and buses to everything nearby.',
-  eat: 'Kumaoni food — bhatt ki churkani, aloo ke gutke, bal mithai, which is the local sweet and extremely sweet.'
+  eat: 'Kumaoni food: bhatt ki churkani, aloo ke gutke, bal mithai, which is the local sweet and extremely sweet.'
 },
 
 'UTK-rajaji': {
   intro: [
-    'Rajaji runs along the Shivalik foothills from Haridwar to Dehradun, and it is where the Ganges leaves the mountains — which makes it an elephant corridor as much as a park. Around five hundred elephants move through it.',
+    'Rajaji runs along the Shivalik foothills from Haridwar to Dehradun, and it is where the Ganges leaves the mountains, which makes it an elephant corridor as much as a park. Around five hundred elephants move through it.',
     'It was declared a tiger reserve in 2015 and tigers have slowly returned from Corbett, but elephants, leopard, sloth bear and king cobra are the realistic sightings, and the birding is excellent.',
     'It is very close to Rishikesh and Haridwar and almost never on anyone’s itinerary, which is its chief advantage.'
   ],
@@ -2030,9 +2030,9 @@ const IN_GUIDE = {
 
 'UTK-nanda-devi': {
   intro: [
-    'Nanda Devi is seven thousand eight hundred and sixteen metres, the highest mountain entirely within India, and it stands inside a ring of peaks — the Nanda Devi Sanctuary — that was not penetrated until 1934, when Shipton and Tilman found a way up the Rishi Ganga gorge.',
+    'Nanda Devi is seven thousand eight hundred and sixteen metres, the highest mountain entirely within India, and it stands inside a ring of peaks, the Nanda Devi Sanctuary, that was not penetrated until 1934, when Shipton and Tilman found a way up the Rishi Ganga gorge.',
     'The sanctuary has been closed to all entry since 1983, after expedition traffic did serious damage, and remains closed. There is also an unresolved episode from 1965 in which a CIA–Indian team lost a plutonium-powered surveillance device on the mountain; it has never been found.',
-    'What you can do is walk the outer approaches — Kuari Pass, Lata and the biosphere buffer — which give the views without the sanctuary.'
+    'What you can do is walk the outer approaches (Kuari Pass, Lata and the biosphere buffer) which give the views without the sanctuary.'
   ],
   see: [
     { n: 'Kuari Pass trek',
@@ -2054,7 +2054,7 @@ const IN_GUIDE = {
 /* ===================== LADAKH, continued ===================== */
 'LAD-nubra': {
   intro: [
-    'Nubra is the valley north of Leh, reached over Khardung La, where the Shyok and Nubra rivers meet in a wide flat basin at around three thousand metres — low, by Ladakhi standards, which means apricot orchards and warmth alongside sand dunes and double-humped Bactrian camels left over from the Silk Road caravans.',
+    'Nubra is the valley north of Leh, reached over Khardung La, where the Shyok and Nubra rivers meet in a wide flat basin at around three thousand metres: low, by Ladakhi standards, which means apricot orchards and warmth alongside sand dunes and double-humped Bactrian camels left over from the Silk Road caravans.',
     'It was a restricted area until 1994 and parts of it still require an inner-line permit. The road runs on towards the Siachen glacier and the Pakistani border, and army convoys are a constant presence.',
     'Hunder and Diskit are the usual bases. Turtuk, further on towards the Line of Control, is a Balti village that was in Pakistan until 1971 and is culturally quite distinct.'
   ],
@@ -2079,7 +2079,7 @@ const IN_GUIDE = {
 'LAD-tso-moriri': {
   intro: [
     'Tso Moriri sits at four thousand five hundred and twenty metres in the Changthang, a high plateau of saline lakes and open grazing that runs east into Tibet. It is nineteen kilometres long, intensely blue, and ringed by peaks over six thousand metres.',
-    'Unlike Pangong it is a Ramsar wetland and a breeding site for black-necked crane, bar-headed goose and Brahminy duck, and it is substantially quieter — the road is worse and the drive longer, which filters the traffic.',
+    'Unlike Pangong it is a Ramsar wetland and a breeding site for black-necked crane, bar-headed goose and Brahminy duck, and it is substantially quieter: the road is worse and the drive longer, which filters the traffic.',
     'Korzok on the shore is one of the highest permanently inhabited settlements anywhere, with a monastery and a Changpa nomad population who still move livestock across the plateau.'
   ],
   see: [
@@ -2096,7 +2096,7 @@ const IN_GUIDE = {
   ],
   when: 'June to September. Permits required. Nights are below freezing in any month.',
   stay: 'One or two nights, often on a loop with Pangong via Chushul.',
-  move: 'Seven to eight hours from Leh. Rough road. Fuel only at Karu — fill up.',
+  move: 'Seven to eight hours from Leh. Rough road. Fuel only at Karu: fill up.',
   eat: 'Homestays and tented camps at Korzok. Carry water and snacks.'
 },
 
@@ -2104,7 +2104,7 @@ const IN_GUIDE = {
   intro: [
     'Hemis is the largest and wealthiest monastery in Ladakh, of the Drukpa lineage, founded in its present form in 1630 and tucked into a side valley forty-five kilometres from Leh where it was hidden from raiders coming up the Indus.',
     'The Hemis festival, on the tenth day of the fifth Tibetan month, is the best-known in Ladakh: masked cham dances in the courtyard over two days, and once every twelve years the unveiling of a giant thangka of Padmasambhava.',
-    'The monastery also features in a durable piece of nonsense — a nineteenth-century claim that manuscripts here record Jesus studying in India. No such manuscripts have ever been produced.'
+    'The monastery also features in a durable piece of nonsense: a nineteenth-century claim that manuscripts here record Jesus studying in India. No such manuscripts have ever been produced.'
   ],
   see: [
     { n: 'The main assembly hall and museum',
@@ -2124,7 +2124,7 @@ const IN_GUIDE = {
 
 'LAD-thiksey': {
   intro: [
-    'Thiksey is a twelve-storey monastery stacked up a hill nineteen kilometres from Leh, and it is the one that looks most like the Potala — which is not accidental, since both belong to the Gelugpa order.',
+    'Thiksey is a twelve-storey monastery stacked up a hill nineteen kilometres from Leh, and it is the one that looks most like the Potala, which is not accidental, since both belong to the Gelugpa order.',
     'The fifteen-metre Maitreya Buddha inside was installed in 1970 to mark a visit by the Dalai Lama; it sits across two storeys, so you meet it at chest height on the upper floor.',
     'Morning puja, around six thirty, is open to visitors: horns, cymbals, chanting, and tea poured for the monks from a copper urn. It is the thing to come for and almost nobody does.'
   ],
@@ -2136,7 +2136,7 @@ const IN_GUIDE = {
     { n: 'The roof terrace',
       d: 'A view down the Indus valley to Shey and Stok, and the Stok Kangri range opposite.' },
     { n: 'Shey Palace and Stok',
-      d: 'Both within ten minutes — Shey with a large copper Buddha, Stok with the royal family’s museum.' }
+      d: 'Both within ten minutes: Shey with a large copper Buddha, Stok with the royal family’s museum.' }
   ],
   when: 'May to September. Gustor festival falls in October or November.',
   stay: 'Two hours, or a morning with Shey and Stok.',
@@ -2146,7 +2146,7 @@ const IN_GUIDE = {
 
 'LAD-lamayuru': {
   intro: [
-    'Lamayuru is the oldest surviving monastery in Ladakh, of the Drikung Kagyu order, and it stands above a landscape of eroded clay badlands that everyone calls moonland — pale, folded, utterly bare sediment from an ancient lake bed.',
+    'Lamayuru is the oldest surviving monastery in Ladakh, of the Drikung Kagyu order, and it stands above a landscape of eroded clay badlands that everyone calls moonland: pale, folded, utterly bare sediment from an ancient lake bed.',
     'The eleventh-century assembly hall holds a cave where the translator Naropa is said to have meditated, and the monastery claims a lineage running back before Buddhism’s second diffusion into Tibet.',
     'It sits on the Leh–Srinagar highway, which makes it easy to reach and a natural overnight on that drive.'
   ],
@@ -2168,7 +2168,7 @@ const IN_GUIDE = {
 
 'LAD-alchi': {
   intro: [
-    'Alchi holds the most important early Buddhist wall painting in the Indian Himalaya. The temples date from the eleventh and twelfth centuries and were painted by Kashmiri artists, in a style that vanished in Kashmir itself when the region turned to Islam — which makes these murals the last surviving record of it.',
+    'Alchi holds the most important early Buddhist wall painting in the Indian Himalaya. The temples date from the eleventh and twelfth centuries and were painted by Kashmiri artists, in a style that vanished in Kashmir itself when the region turned to Islam, which makes these murals the last surviving record of it.',
     'The figures are unlike anything in later Tibetan art: slender, Indian in feature, wearing patterned textiles rendered in extraordinary detail, with Persian and Central Asian elements in the borders.',
     'It escaped destruction because the Indus shifted and the village fell off the trade route. Photography is forbidden and the interiors are lit only by what comes through the door.'
   ],
@@ -2190,7 +2190,7 @@ const IN_GUIDE = {
 
 'LAD-khardung-la': {
   intro: [
-    'Khardung La is the pass between Leh and the Nubra valley, and the sign at the top claims five thousand six hundred and two metres and the title of the world’s highest motorable road. Both figures are wrong — it is about five thousand three hundred and sixty metres and several Ladakhi passes are higher — but it remains a genuinely high crossing on a working road.',
+    'Khardung La is the pass between Leh and the Nubra valley, and the sign at the top claims five thousand six hundred and two metres and the title of the world’s highest motorable road. Both figures are wrong: it is about five thousand three hundred and sixty metres and several Ladakhi passes are higher, but it remains a genuinely high crossing on a working road.',
     'The road was built in 1976 and opened to civilians in 1988. It is a strategic artery to the Siachen glacier and the Border Roads Organisation keeps it open through most of the year with a lot of effort.',
     'There is nothing at the top but a sign, a cafeteria, prayer flags and less than half the oxygen at sea level. Do not linger, and do not come up on your first day in Ladakh.'
   ],
@@ -2213,7 +2213,7 @@ const IN_GUIDE = {
 'LAD-zanskar': {
   intro: [
     'Zanskar is a valley cut off from everywhere by passes that close for seven months a year. Until the Nimmu–Padum road neared completion it was reachable in summer only by a single road over Pensi La from Kargil, and in winter only by walking down the frozen Zanskar river.',
-    'That walk — the Chadar — runs for several days on river ice through a gorge, and was the lifeline the valley actually used. It is now a commercial trek, and a warming climate is making the ice less reliable each year.',
+    'That walk, the Chadar, runs for several days on river ice through a gorge, and was the lifeline the valley actually used. It is now a commercial trek, and a warming climate is making the ice less reliable each year.',
     'Padum is the only town. The monasteries at Karsha, Phuktal and Stongdey, and the Markha and Darcha–Padum trekking routes, are what people come for.'
   ],
   see: [
@@ -2253,7 +2253,7 @@ const IN_GUIDE = {
   when: 'June to September. Permits required, arranged in Leh.',
   stay: 'One or two nights. Homestays are the whole accommodation stock and are the point.',
   move: 'Three hours beyond Diskit in Nubra; seven to eight from Leh.',
-  eat: 'Balti home cooking — buckwheat pancakes, apricot soup, and bread baked in a floor oven.'
+  eat: 'Balti home cooking: buckwheat pancakes, apricot soup, and bread baked in a floor oven.'
 },
 
 'LAD-kargil': {
@@ -2266,7 +2266,7 @@ const IN_GUIDE = {
     { n: 'Kargil War Memorial, Dras',
       d: 'Tololing and Tiger Hill visible from the site, with a museum and army guides who fought there.' },
     { n: 'The Suru valley',
-      d: 'South towards Rangdum and Zanskar, with Nun and Kun — both over seven thousand metres — standing over the valley at Panikhar.' },
+      d: 'South towards Rangdum and Zanskar, with Nun and Kun, both over seven thousand metres, standing over the valley at Panikhar.' },
     { n: 'Mulbekh Chamba',
       d: 'A nine-metre Maitreya carved into a roadside rock face, probably eighth century, on the way to Leh.' },
     { n: 'The bazaar',
@@ -2280,7 +2280,7 @@ const IN_GUIDE = {
 
 'LAD-markha': {
   intro: [
-    'The Markha valley is the standard Ladakhi trek and deserves to be — six to eight days from Chilling or Zingchen over two passes, through a side valley of the Zanskar range with villages every few hours and homestays in most of them.',
+    'The Markha valley is the standard Ladakhi trek and deserves to be: six to eight days from Chilling or Zingchen over two passes, through a side valley of the Zanskar range with villages every few hours and homestays in most of them.',
     'The homestay network means you can walk it without tents or a support crew, eating and sleeping with families, which is both easier and far more interesting than camping.',
     'The high point is Kongmaru La at just over five thousand metres, with Kang Yatse standing over the upper valley at six thousand four hundred.'
   ],
@@ -2299,7 +2299,7 @@ const IN_GUIDE = {
   when: 'June to September. River crossings are highest in July with snowmelt.',
   stay: 'Six to eight days walking, plus three days acclimatising in Leh first.',
   move: 'Road to Zingchen or Chilling from Leh. Guides and pack animals hired in Leh; permits for parts of the route.',
-  eat: 'Homestay kitchens — thukpa, skyu, tsampa and endless butter tea.'
+  eat: 'Homestay kitchens: thukpa, skyu, tsampa and endless butter tea.'
 },
 
 /* ===================== JAMMU & KASHMIR ===================== */
@@ -2324,13 +2324,13 @@ const IN_GUIDE = {
   when: 'April and May for blossom, September and October for chinar colour. December to February for snow and frozen lake edges. The tulip garden opens for a few weeks in April.',
   stay: 'Three nights.',
   move: 'Flights from Delhi; the road from Jammu is long and subject to closure. Autos and shikaras in the city.',
-  eat: 'Wazwan is the thing — a multi-course Kashmiri feast, with rista, gushtaba and tabak maaz. Also kahwa tea, and harissa in winter mornings.'
+  eat: 'Wazwan is the thing: a multi-course Kashmiri feast, with rista, gushtaba and tabak maaz. Also kahwa tea, and harissa in winter mornings.'
 },
 
 'JKA-gulmarg': {
   intro: [
     'Gulmarg is a meadow bowl at twenty-six hundred metres surrounded by fir forest, with the Afarwat ridge rising above it to over four thousand. The gondola up that ridge is among the highest cable cars in the world, and it gives access to a vast amount of off-piste terrain.',
-    'That terrain is why serious skiers come. The lift-served vertical, the snow quality and the backcountry around Afarwat are as good as anywhere in Asia, and there is essentially no piste grooming or avalanche control, which cuts both ways — people have died here. Hire a certified guide and carry transceiver, shovel and probe.',
+    'That terrain is why serious skiers come. The lift-served vertical, the snow quality and the backcountry around Afarwat are as good as anywhere in Asia, and there is essentially no piste grooming or avalanche control, which cuts both ways: people have died here. Hire a certified guide and carry transceiver, shovel and probe.',
     'In summer it is a golf course at an absurd altitude, a meadow of wildflowers, and a base for walks.'
   ],
   see: [
@@ -2375,7 +2375,7 @@ const IN_GUIDE = {
 
 'JKA-sonamarg': {
   intro: [
-    'Sonamarg is a meadow at twenty-seven hundred metres on the road to Ladakh, just below Zoji La, and the name means meadow of gold — for the flowers, or for the light on the peaks, depending on who is telling you.',
+    'Sonamarg is a meadow at twenty-seven hundred metres on the road to Ladakh, just below Zoji La, and the name means meadow of gold, for the flowers, or for the light on the peaks, depending on who is telling you.',
     'The Thajiwas glacier hangs above it, close enough to walk to, and the Sindh river runs through fast and very cold. It is the last Kashmiri stop before the pass and the Ladakh side.',
     'It is also the trailhead for the Kashmir Great Lakes trek, which is the best-known multi-day walk in the region.'
   ],
@@ -2397,7 +2397,7 @@ const IN_GUIDE = {
 
 'JKA-vaishno-devi': {
   intro: [
-    'The Vaishno Devi shrine is a cave at seventeen hundred metres in the Trikuta hills above Katra, and it is one of the most visited religious sites in the world — somewhere around eight to ten million pilgrims a year, which puts it in the same bracket as Mecca and the Vatican.',
+    'The Vaishno Devi shrine is a cave at seventeen hundred metres in the Trikuta hills above Katra, and it is one of the most visited religious sites in the world: somewhere around eight to ten million pilgrims a year, which puts it in the same bracket as Mecca and the Vatican.',
     'The approach is a thirteen-kilometre paved track from Katra, climbing about eleven hundred metres, walked day and night by a continuous stream of people. Ponies, palanquins, battery cars and helicopters all serve it.',
     'Inside the cave are three natural rock formations representing the goddess in three aspects. The queue for darshan is managed by numbered slips and can run many hours.'
   ],
@@ -2441,7 +2441,7 @@ const IN_GUIDE = {
 
 'JKA-jammu': {
   intro: [
-    'Jammu is the winter capital of the union territory and the gateway to it from the plains — a Dogra city on bluffs above the Tawi, Hindu-majority and culturally closer to Punjab than to the Kashmir valley.',
+    'Jammu is the winter capital of the union territory and the gateway to it from the plains: a Dogra city on bluffs above the Tawi, Hindu-majority and culturally closer to Punjab than to the Kashmir valley.',
     'Most people pass through on the way to Vaishno Devi or Srinagar. The Raghunath temple complex, with its gilded interiors and a library of Sanskrit manuscripts, and the Amar Mahal palace above the river, are the reasons to stop for half a day.'
   ],
   see: [
@@ -2457,7 +2457,7 @@ const IN_GUIDE = {
   when: 'October to March. Summer on this side of the mountains is extremely hot.',
   stay: 'Half a day in transit.',
   move: 'Major railhead and airport. The highway to Srinagar runs from here and closes in bad weather.',
-  eat: 'Dogra food — rajma chawal, kaladi cheese, and good patisa.'
+  eat: 'Dogra food: rajma chawal, kaladi cheese, and good patisa.'
 },
 
 'JKA-doodhpathri': {
@@ -2490,7 +2490,7 @@ const IN_GUIDE = {
   ],
   see: [
     { n: 'The Beating Retreat ceremony',
-      d: 'Arrive at least ninety minutes early. Foreign passport holders get a separate and better section — ask at the gate.' },
+      d: 'Arrive at least ninety minutes early. Foreign passport holders get a separate and better section: ask at the gate.' },
     { n: 'The crowd',
       d: 'Half the interest. Dancing in the road before it starts, and the response when the Pakistani side gets louder.' },
     { n: 'Attari village',
@@ -2506,7 +2506,7 @@ const IN_GUIDE = {
 
 'PUN-anandpur-sahib': {
   intro: [
-    'Anandpur Sahib is where Guru Gobind Singh founded the Khalsa in 1699, calling for five men willing to give their heads and then initiating them — the event that gave Sikhism its distinct identity, its five articles of faith and its martial character.',
+    'Anandpur Sahib is where Guru Gobind Singh founded the Khalsa in 1699, calling for five men willing to give their heads and then initiating them: the event that gave Sikhism its distinct identity, its five articles of faith and its martial character.',
     'It is one of the five takhts, the seats of Sikh temporal authority, and the gurdwara stands on a rise above the Sutlej with the Shivaliks behind.',
     'Hola Mohalla, held the day after Holi, is the great occasion: three days of mock battles, horsemanship and gatka martial arts displays by the Nihang orders, who are not performing for tourists.'
   ],
@@ -2529,7 +2529,7 @@ const IN_GUIDE = {
 'PUN-chandigarh': {
   intro: [
     'Chandigarh was built from nothing after partition to replace Lahore as the Punjabi capital, master-planned by Le Corbusier from 1951 in a grid of numbered sectors, each intended to be self-sufficient.',
-    'It is the most complete piece of modernist city planning anywhere, and the Capitol Complex — the High Court, Secretariat and Assembly, with the Open Hand monument — is a World Heritage site. The buildings are raw concrete, enormous, and in places genuinely overwhelming.',
+    'It is the most complete piece of modernist city planning anywhere, and the Capitol Complex (the High Court, Secretariat and Assembly, with the Open Hand monument) is a World Heritage site. The buildings are raw concrete, enormous, and in places genuinely overwhelming.',
     'It also contains the Rock Garden, forty acres built single-handed and without permission over eighteen years by a road inspector named Nek Chand out of industrial waste and broken crockery, which may be the better of the two things here.'
   ],
   see: [
@@ -2552,7 +2552,7 @@ const IN_GUIDE = {
 
 'PUN-patiala': {
   intro: [
-    'Patiala was a princely state whose rulers were enthusiastic to the point of legend — the Patiala peg, a double measure of whisky, is named for them, and so is a necklace Cartier made containing nearly three thousand diamonds.',
+    'Patiala was a princely state whose rulers were enthusiastic to the point of legend: the Patiala peg, a double measure of whisky, is named for them, and so is a necklace Cartier made containing nearly three thousand diamonds.',
     'Qila Mubarak in the centre is an eighteenth-century fort complex with painted halls, and the Sheesh Mahal outside town holds a museum and a startlingly large collection of medals.',
     'It is also a centre of Punjabi music and of the Patiala gharana of classical singing, and it is where the salwar is cut in the style that carries the city’s name.'
   ],
@@ -2569,14 +2569,14 @@ const IN_GUIDE = {
   when: 'October to March.',
   stay: 'A day, or a night between Delhi and Amritsar.',
   move: 'An hour from Chandigarh, with a railway station.',
-  eat: 'Patiala is a serious eating town — kulcha, lassi in a steel tumbler the size of a bucket, and the best chole bhature in the state.'
+  eat: 'Patiala is a serious eating town: kulcha, lassi in a steel tumbler the size of a bucket, and the best chole bhature in the state.'
 },
 
 /* ===================== HARYANA ===================== */
 'HAR-kurukshetra': {
   intro: [
     'Kurukshetra is where the Mahabharata war was fought, and where Krishna is said to have delivered the Bhagavad Gita to Arjuna on the first morning of it. For a battlefield of such mythological weight, it is a remarkably ordinary stretch of Haryana farmland.',
-    'The site is marked by a set of tanks, temples and a tree — the Jyotisar banyan, held to stand where the Gita was spoken. There is a well-made museum and a light-and-sound presentation.',
+    'The site is marked by a set of tanks, temples and a tree: the Jyotisar banyan, held to stand where the Gita was spoken. There is a well-made museum and a light-and-sound presentation.',
     'It is a long-standing pilgrimage centre, particularly at solar eclipses, when enormous numbers bathe in the Brahma Sarovar.'
   ],
   see: [
@@ -2592,7 +2592,7 @@ const IN_GUIDE = {
   when: 'October to March. Gita Jayanti in November or December is the main festival.',
   stay: 'Half a day.',
   move: 'Two and a half hours from Delhi on the Grand Trunk Road, with a railway station.',
-  eat: 'Haryanvi dhaba food on the highway — among the best roadside eating in India.'
+  eat: 'Haryanvi dhaba food on the highway: among the best roadside eating in India.'
 },
 
 'HAR-sultanpur': {
@@ -2660,14 +2660,14 @@ const IN_GUIDE = {
   when: 'November to February. The Rann is under water from June to October and the salt is not walkable.',
   stay: 'Three nights, based at Dhordo, Hodka or Bhuj.',
   move: 'Bhuj is the railhead and airport, eighty kilometres from the Rann. Permits for the border zone from Bhirandiyara; carry ID.',
-  eat: 'Kutchi Gujarati — bajra rotla, kadhi, and a lot of ghee. The tented camps feed you well.'
+  eat: 'Kutchi Gujarati: bajra rotla, kadhi, and a lot of ghee. The tented camps feed you well.'
 },
 
 'GUJ-gir': {
   intro: [
     'Gir holds the only wild Asiatic lions left on earth. The population fell to perhaps twenty animals at the start of the twentieth century, saved by a Nawab of Junagadh who banned hunting on his own land, and has recovered to something over six hundred across the wider landscape.',
     'The forest is dry teak and acacia, more open than the tiger parks, and the lions are relatively relaxed about vehicles. Sightings are among the most reliable of any large predator in India.',
-    'Maldhari pastoralists still live inside the sanctuary with their buffalo, in settlements called nesses, and have done for generations — an arrangement that complicates conservation and has largely worked.'
+    'Maldhari pastoralists still live inside the sanctuary with their buffalo, in settlements called nesses, and have done for generations: an arrangement that complicates conservation and has largely worked.'
   ],
   see: [
     { n: 'Jeep safaris from Sasan Gir',
@@ -2689,7 +2689,7 @@ const IN_GUIDE = {
 
 'GUJ-ahmedabad': {
   intro: [
-    'Ahmedabad was founded in 1411 and became the first Indian city inscribed by UNESCO as a World Heritage City, in 2017 — for its pols, the dense residential clusters of the walled city, with shared courtyards, carved timber facades and bird feeders on poles.',
+    'Ahmedabad was founded in 1411 and became the first Indian city inscribed by UNESCO as a World Heritage City, in 2017, for its pols, the dense residential clusters of the walled city, with shared courtyards, carved timber facades and bird feeders on poles.',
     'It is also where Gandhi based himself for fifteen years. The Sabarmati Ashram, from which he set out on the Salt March in 1930, is still there and is unusually restrained for an Indian national memorial.',
     'And it holds two outstanding pieces of modern architecture: Le Corbusier’s Mill Owners’ Association and Sanskar Kendra, and Louis Kahn’s IIM campus, which is among the finest brick buildings of the twentieth century.'
   ],
@@ -2710,12 +2710,12 @@ const IN_GUIDE = {
   when: 'November to February. Uttarayan, the kite festival on 14 January, fills the sky and is the best time to be here.',
   stay: 'Three nights.',
   move: 'Airport, major rail hub, and a metro. The old city is walked; autos elsewhere.',
-  eat: 'Gujarati thali at Agashiye or Vishalla, street food at Manek Chowk after dark, and the city is dry — alcohol is prohibited across the state.'
+  eat: 'Gujarati thali at Agashiye or Vishalla, street food at Manek Chowk after dark, and the city is dry: alcohol is prohibited across the state.'
 },
 
 'GUJ-rani-ki-vav': {
   intro: [
-    'Rani ki Vav is a stepwell at Patan built around 1063 by a queen in memory of her husband, and it is the most elaborate example of the form anywhere — seven storeys descending inverted into the ground, with over five hundred major sculptures and a thousand minor ones lining the walls.',
+    'Rani ki Vav is a stepwell at Patan built around 1063 by a queen in memory of her husband, and it is the most elaborate example of the form anywhere: seven storeys descending inverted into the ground, with over five hundred major sculptures and a thousand minor ones lining the walls.',
     'It was buried by the Saraswati river in silt for centuries, which is why the carving survived intact where almost every comparable monument was defaced. The Archaeological Survey excavated it from the 1960s.',
     'It is both a water structure and a temple turned upside down, and the reversal is the point: you descend through tiers of Vishnu avatars towards water instead of climbing towards a spire.'
   ],
@@ -2763,7 +2763,7 @@ const IN_GUIDE = {
 
 'GUJ-somnath': {
   intro: [
-    'Somnath is the first of the twelve jyotirlingas and the most destroyed temple in India — sacked and rebuilt at least six times, most famously by Mahmud of Ghazni in 1026, and finally rebuilt in its current form in 1951 at Sardar Patel’s insistence.',
+    'Somnath is the first of the twelve jyotirlingas and the most destroyed temple in India: sacked and rebuilt at least six times, most famously by Mahmud of Ghazni in 1026, and finally rebuilt in its current form in 1951 at Sardar Patel’s insistence.',
     'That history makes it as much a political site as a religious one, and the reconstruction is deliberately monumental: Chalukyan style, in stone, right on the shore with the sea breaking below the plinth.',
     'An inscription on the site notes that there is no land between here and Antarctica in a straight line south, which is true and oddly affecting.'
   ],
@@ -2788,7 +2788,7 @@ const IN_GUIDE = {
 'GUJ-champaner': {
   intro: [
     'Champaner-Pavagadh is a World Heritage site of two halves: a hill with a pre-Hindu goddess shrine on top of a volcanic plug, and an abandoned early-sixteenth-century city at its foot, built by Mahmud Begada as his capital and abandoned after Humayun took it in 1535.',
-    'What survives in the city is an unusual architectural moment — Islamic forms built by Gujarati Hindu and Jain masons, producing mosques with carved brackets, minarets like temple spires, and jali screens of a fineness not seen elsewhere.',
+    'What survives in the city is an unusual architectural moment: Islamic forms built by Gujarati Hindu and Jain masons, producing mosques with carved brackets, minarets like temple spires, and jali screens of a fineness not seen elsewhere.',
     'It is almost entirely empty of visitors, while the hill above it carries two million pilgrims a year. The contrast is startling.'
   ],
   see: [
@@ -2804,7 +2804,7 @@ const IN_GUIDE = {
       d: 'Fortifications running up the hillside through forest, walkable and unvisited.' }
   ],
   when: 'November to February. Navratri at the hilltop temple is vast.',
-  stay: 'A full day. The city site is spread over several kilometres — hire an auto.',
+  stay: 'A full day. The city site is spread over several kilometres: hire an auto.',
   move: 'A hundred and fifty kilometres from Ahmedabad, two and a half hours. Vadodara is closer, at fifty.',
   eat: 'Basic dhabas at the base of the hill.'
 },
@@ -2812,7 +2812,7 @@ const IN_GUIDE = {
 'GUJ-modhera': {
   intro: [
     'The Modhera sun temple was built around 1026 by the Solanki dynasty, and it is oriented so that at the equinoxes the first light of day falls directly on the sanctum, where an image of Surya in gold once stood.',
-    'In front of the temple is a stepped tank, the Surya Kund, lined with a hundred and eight small shrines on descending terraces — one of the most satisfying geometric spaces in Indian architecture.',
+    'In front of the temple is a stepped tank, the Surya Kund, lined with a hundred and eight small shrines on descending terraces: one of the most satisfying geometric spaces in Indian architecture.',
     'It was damaged by Mahmud of Ghazni and is no longer in worship, which means it is open, quiet and photographable in a way that functioning temples are not.'
   ],
   see: [
@@ -2836,7 +2836,7 @@ const IN_GUIDE = {
 'GUJ-dholavira': {
   intro: [
     'Dholavira is one of the largest Harappan cities ever found, on an island in the Rann of Kutch, occupied from roughly 3000 to 1500 BC. It was inscribed by UNESCO in 2021.',
-    'What makes it exceptional is water engineering. The city had a system of reservoirs, dams and channels capturing two seasonal streams, with a stone-cut tank over seventy metres long — the most sophisticated water management known from the Bronze Age anywhere.',
+    'What makes it exceptional is water engineering. The city had a system of reservoirs, dams and channels capturing two seasonal streams, with a stone-cut tank over seventy metres long: the most sophisticated water management known from the Bronze Age anywhere.',
     'It also produced a signboard of ten large Indus script characters, found at a gateway, which remains undeciphered along with the rest of the script.'
   ],
   see: [
@@ -2859,7 +2859,7 @@ const IN_GUIDE = {
 
 'GUJ-bhuj': {
   intro: [
-    'Bhuj is the capital of Kutch and the base for everything in the district. It was devastated by the 2001 earthquake — around thirteen thousand people died in the region and much of the old town came down — and the rebuilding is still visible.',
+    'Bhuj is the capital of Kutch and the base for everything in the district. It was devastated by the 2001 earthquake, around thirteen thousand people died in the region and much of the old town came down, and the rebuilding is still visible.',
     'The Aina Mahal and Prag Mahal, the old royal palaces, were badly damaged and partly restored; the Aina Mahal’s hall of mirrors, with Venetian glass and a clockwork fountain, is worth the entry on its own.',
     'It is also the hub of Kutchi craft. The museums here are the right place to learn what you are looking at before going out to the villages.'
   ],
@@ -2878,12 +2878,12 @@ const IN_GUIDE = {
   when: 'November to February.',
   stay: 'Two nights as a base for Kutch.',
   move: 'Airport with flights from Mumbai, and a railway station. Taxis for the district.',
-  eat: 'Kutchi Gujarati thalis, dabeli — a local street sandwich invented nearby — and strong tea.'
+  eat: 'Kutchi Gujarati thalis, dabeli, a local street sandwich invented nearby, and strong tea.'
 },
 
 'GUJ-little-rann': {
   intro: [
-    'The Little Rann is a separate salt flat south of the Great Rann, and it is the last refuge of the Indian wild ass — the khur, a subspecies found nowhere else, numbering several thousand after a long recovery.',
+    'The Little Rann is a separate salt flat south of the Great Rann, and it is the last refuge of the Indian wild ass: the khur, a subspecies found nowhere else, numbering several thousand after a long recovery.',
     'The landscape is a flat saline waste broken by low grassy islands called bets, which hold the animals in the wet season. In winter the flats fill with migratory birds, including large numbers of flamingo, crane and pelican.',
     'Salt is still produced here by agariya families who move onto the flats for eight months a year and work in brutal conditions, which is part of what you see.'
   ],
@@ -2908,7 +2908,7 @@ const IN_GUIDE = {
 'GUJ-palitana': {
   intro: [
     'Shatrunjaya hill above Palitana carries around nine hundred Jain temples in nine fortified enclosures, built between the eleventh and nineteenth centuries, and it is the holiest site of the Svetambara sect.',
-    'You climb three thousand seven hundred and fifty steps to reach them — about an hour and a half — and nobody is permitted to stay on the hill overnight, including the priests, because it belongs to the gods after dark.',
+    'You climb three thousand seven hundred and fifty steps to reach them, about an hour and a half, and nobody is permitted to stay on the hill overnight, including the priests, because it belongs to the gods after dark.',
     'Palitana town below is the only place in the world where killing animals for food is banned by law, declared a vegetarian city in 2014 after a hunger strike by Jain monks.'
   ],
   see: [
@@ -2929,7 +2929,7 @@ const IN_GUIDE = {
 
 'GUJ-statue-of-unity': {
   intro: [
-    'The Statue of Unity is a hundred and eighty-two metres of Sardar Vallabhbhai Patel standing beside the Narmada dam, completed in 2018 and the tallest statue in the world — nearly twice the height of the Statue of Liberty including its base.',
+    'The Statue of Unity is a hundred and eighty-two metres of Sardar Vallabhbhai Patel standing beside the Narmada dam, completed in 2018 and the tallest statue in the world: nearly twice the height of the Statue of Liberty including its base.',
     'Patel was the deputy prime minister who integrated five hundred and sixty-two princely states into India, and the height was chosen to match the number of seats in the Gujarat assembly.',
     'Whether it is worth a detour depends entirely on your appetite for engineering at scale. There is a viewing gallery in the chest at a hundred and fifty-three metres, and the surrounding area has been built up with gardens, a jungle safari and a cable car.'
   ],
@@ -2953,7 +2953,7 @@ const IN_GUIDE = {
 
 'GUJ-saputara': {
   intro: [
-    'Saputara is Gujarat’s only hill station, at about a thousand metres in the Sahyadris on the Maharashtra border, in Dang district — which is the state’s tribal belt and quite unlike the rest of it.',
+    'Saputara is Gujarat’s only hill station, at about a thousand metres in the Sahyadris on the Maharashtra border, in Dang district, which is the state’s tribal belt and quite unlike the rest of it.',
     'It is a modest place with a lake, a ropeway and a set of viewpoints over the Western Ghats. The interest is less the resort than the Dangi culture around it, and the monsoon, when the whole range turns green and the state runs a festival.'
   ],
   see: [
@@ -2978,7 +2978,7 @@ const IN_GUIDE = {
 'MAH-elephanta': {
   intro: [
     'Elephanta is an island an hour by boat from the Gateway of India, with a group of rock-cut caves carved between the fifth and eighth centuries and inscribed by UNESCO in 1987.',
-    'Cave One holds the Trimurti — a six-metre, three-headed bust of Shiva as creator, preserver and destroyer, carved from the living rock — which is among the greatest pieces of sculpture in India and is lit only by what comes through the cave mouth.',
+    'Cave One holds the Trimurti: a six-metre, three-headed bust of Shiva as creator, preserver and destroyer, carved from the living rock, which is among the greatest pieces of sculpture in India and is lit only by what comes through the cave mouth.',
     'The Portuguese used the sculptures for target practice, which accounts for a good deal of the damage. What is left is still enough to stop people in the doorway.'
   ],
   see: [
@@ -3002,7 +3002,7 @@ const IN_GUIDE = {
 'MAH-aurangabad': {
   intro: [
     'The city renamed Chhatrapati Sambhajinagar in 2023 is the base for Ajanta and Ellora, and it has enough of its own to justify a day. Aurangzeb made it his Deccan capital and is buried simply, by his own instruction, at Khuldabad nearby.',
-    'The Bibi ka Maqbara is a tomb built by his son for his mother in deliberate imitation of the Taj Mahal, at a fraction of the budget — marble only on the dome, plaster elsewhere. It is often called the poor man’s Taj, which is unkind but not inaccurate.',
+    'The Bibi ka Maqbara is a tomb built by his son for his mother in deliberate imitation of the Taj Mahal, at a fraction of the budget: marble only on the dome, plaster elsewhere. It is often called the poor man’s Taj, which is unkind but not inaccurate.',
     'The Daulatabad fort nearby is the more impressive thing: a hill fortress with a defensive system so elaborate it was never taken by force.'
   ],
   see: [
@@ -3025,7 +3025,7 @@ const IN_GUIDE = {
 
 'MAH-pune': {
   intro: [
-    'Pune was the seat of the Peshwas, the prime ministers who ran the Maratha empire from the eighteenth century, and the Shaniwar Wada palace in the middle of town is what is left of that — the fortified gate and the foundations, the rest burned in 1828.',
+    'Pune was the seat of the Peshwas, the prime ministers who ran the Maratha empire from the eighteenth century, and the Shaniwar Wada palace in the middle of town is what is left of that: the fortified gate and the foundations, the rest burned in 1828.',
     'It is now a university and IT city with a young population, a strong classical music tradition, and the Osho ashram in Koregaon Park, which has been drawing a certain kind of visitor since the 1970s.',
     'It is also the gateway to the Sahyadri forts and the western hill country, two hours from Mumbai by expressway.'
   ],
@@ -3035,7 +3035,7 @@ const IN_GUIDE = {
     { n: 'Aga Khan Palace',
       d: 'Where Gandhi, Kasturba and Mahadev Desai were interned from 1942. Kasturba died here; her memorial is in the garden.' },
     { n: 'Raja Dinkar Kelkar Museum',
-      d: 'One man’s collection of twenty thousand everyday objects — lamps, nutcrackers, writing instruments — and far better than that sounds.' },
+      d: 'One man’s collection of twenty thousand everyday objects (lamps, nutcrackers, writing instruments) and far better than that sounds.' },
     { n: 'Sinhagad Fort',
       d: 'An hour out, a Maratha hill fort with a stiff walk up and pithla bhakri at the top.' },
     { n: 'Parvati Hill and the Peshwa temples',
@@ -3049,7 +3049,7 @@ const IN_GUIDE = {
 
 'MAH-tadoba': {
   intro: [
-    'Tadoba-Andhari is the largest and oldest national park in Maharashtra and has become one of the most reliable tiger reserves in India — a dense population in dry teak and bamboo forest with good visibility and a lake in the middle of it.',
+    'Tadoba-Andhari is the largest and oldest national park in Maharashtra and has become one of the most reliable tiger reserves in India: a dense population in dry teak and bamboo forest with good visibility and a lake in the middle of it.',
     'It is less polished than Bandhavgarh or Ranthambore and gets correspondingly less international traffic, which has kept the safari experience less pressured.',
     'Sightings here are good enough that photographers who used to go to Madhya Pradesh now come to Vidarbha instead.'
   ],
@@ -3059,7 +3059,7 @@ const IN_GUIDE = {
     { n: 'Tadoba Lake',
       d: 'Marsh crocodile and a reliable tiger approach in the hot months.' },
     { n: 'Buffer zone night safaris',
-      d: 'Available at some gates and worth doing — civet, honey badger, flying squirrel.' },
+      d: 'Available at some gates and worth doing: civet, honey badger, flying squirrel.' },
     { n: 'Sloth bear and wild dog',
       d: 'Both are regular here, and dhole packs are easier to see than in most parks.' },
     { n: 'Birding the teak',
@@ -3068,13 +3068,13 @@ const IN_GUIDE = {
   when: 'February to May gives the best sightings; October to February is more comfortable. Core closed in the monsoon.',
   stay: 'Three nights for four or five drives.',
   move: 'Nagpur airport is three hours away. Book permits before accommodation.',
-  eat: 'Lodge kitchens. Vidarbha food is the spiciest in Maharashtra — saoji mutton in Nagpur is worth a stop.'
+  eat: 'Lodge kitchens. Vidarbha food is the spiciest in Maharashtra: saoji mutton in Nagpur is worth a stop.'
 },
 
 'MAH-mahabaleshwar': {
   intro: [
     'Mahabaleshwar sits at thirteen hundred metres on a plateau in the Sahyadris and was the summer capital of the Bombay Presidency. It has the full hill-station apparatus: points named after Victorian officials, a lake, strawberry farms and a great many horses.',
-    'The plateau edge drops abruptly into the Konkan, and the viewpoints along it — Arthur’s Seat, Elephant’s Head, Kate’s Point — are genuinely dramatic, especially when cloud is rolling up the valley.',
+    'The plateau edge drops abruptly into the Konkan, and the viewpoints along it (Arthur’s Seat, Elephant’s Head, Kate’s Point) are genuinely dramatic, especially when cloud is rolling up the valley.',
     'Pratapgad fort nearby is where Shivaji killed Afzal Khan in 1659, an episode central to Maratha history, and the fort is still held by his descendants.'
   ],
   see: [
@@ -3097,7 +3097,7 @@ const IN_GUIDE = {
 
 'MAH-matheran': {
   intro: [
-    'Matheran is the only automobile-free hill station in Asia. No vehicles of any kind are permitted beyond the car park at Dasturi — you walk, take a horse, or ride a hand-pulled rickshaw — and the silence after Mumbai is the whole attraction.',
+    'Matheran is the only automobile-free hill station in Asia. No vehicles of any kind are permitted beyond the car park at Dasturi (you walk, take a horse, or ride a hand-pulled rickshaw) and the silence after Mumbai is the whole attraction.',
     'A narrow-gauge toy train has climbed from Neral since 1907, twenty-one kilometres of two-foot gauge round the hillside, and it is one of the better railway journeys in India when it is running.',
     'The red laterite paths through the forest connect about thirty-eight viewpoints along the plateau edge, and because there is no traffic you can walk between them in peace.'
   ],
@@ -3145,8 +3145,8 @@ const IN_GUIDE = {
 
 'MAH-tarkarli': {
   intro: [
-    'Tarkarli is on the Konkan coast in Sindhudurg district, and it has the clearest water in Maharashtra — clear enough for scuba diving, which is not something the state is otherwise known for.',
-    'Sindhudurg fort offshore was built by Shivaji in 1664 on a rock island, with walls three kilometres round and a design intended to be invisible from the sea. It holds handprints and footprints of Shivaji set in dried lime, and a temple to him — the only one anywhere.',
+    'Tarkarli is on the Konkan coast in Sindhudurg district, and it has the clearest water in Maharashtra: clear enough for scuba diving, which is not something the state is otherwise known for.',
+    'Sindhudurg fort offshore was built by Shivaji in 1664 on a rock island, with walls three kilometres round and a design intended to be invisible from the sea. It holds handprints and footprints of Shivaji set in dried lime, and a temple to him: the only one anywhere.',
     'The area is quiet, the beaches are long and empty, and the food is Malvani: coconut, kokum and a great deal of fish.'
   ],
   see: [
@@ -3164,7 +3164,7 @@ const IN_GUIDE = {
   when: 'November to February. The monsoon shuts the boats and the diving.',
   stay: 'Three nights.',
   move: 'Kudal is the railhead on the Konkan line, forty minutes away. Ten hours from Mumbai by road.',
-  eat: 'Malvani thali — surmai fry, bombil, solkadhi, and kombdi vade. Among the best regional food in India.'
+  eat: 'Malvani thali: surmai fry, bombil, solkadhi, and kombdi vade. Among the best regional food in India.'
 },
 
 'MAH-alibaug': {
@@ -3191,7 +3191,7 @@ const IN_GUIDE = {
 'MAH-nashik': {
   intro: [
     'Nashik is on the Godavari and is one of the four Kumbh Mela cities, with the Ramkund ghat where Rama is said to have bathed during his exile and where a great many ashes are now immersed.',
-    'It is also, improbably, the centre of Indian wine. The volcanic soil and the altitude of the Sahyadri foothills turned out to suit vines, and since the late 1990s a cluster of wineries — Sula foremost — has made it a weekend destination from Mumbai.',
+    'It is also, improbably, the centre of Indian wine. The volcanic soil and the altitude of the Sahyadri foothills turned out to suit vines, and since the late 1990s a cluster of wineries, Sula foremost, has made it a weekend destination from Mumbai.',
     'Trimbakeshwar, thirty kilometres out, is one of the twelve jyotirlingas and sits below the source of the Godavari.'
   ],
   see: [
@@ -3233,12 +3233,12 @@ const IN_GUIDE = {
   when: 'October to February.',
   stay: 'Two nights.',
   move: 'Railway station and a small airport. Autos within the city.',
-  eat: 'Tambda rassa and pandhra rassa — red and white mutton gravies — at Padma or Opal. Order mild unless you are confident.'
+  eat: 'Tambda rassa and pandhra rassa, red and white mutton gravies, at Padma or Opal. Order mild unless you are confident.'
 },
 
 'MAH-shirdi': {
   intro: [
-    'Shirdi is where Sai Baba lived from the 1850s until his death in 1918 — a figure revered by Hindus and Muslims alike, who never claimed a religion and whose teaching amounted to a handful of aphorisms about faith and patience.',
+    'Shirdi is where Sai Baba lived from the 1850s until his death in 1918: a figure revered by Hindus and Muslims alike, who never claimed a religion and whose teaching amounted to a handful of aphorisms about faith and patience.',
     'It is now one of the most visited pilgrimage sites in India, with something in the region of fifty thousand visitors a day and considerably more on Thursdays, his day.',
     'The town is almost entirely infrastructure for that flow: queue halls, dormitories, prasad counters. The samadhi mandir itself, built over his tomb, is the point.'
   ],
@@ -3261,7 +3261,7 @@ const IN_GUIDE = {
 'MAH-bhimashankar': {
   intro: [
     'Bhimashankar is one of the twelve jyotirlingas, in the Sahyadris about a hundred kilometres from Pune, and the temple sits in a wildlife sanctuary of dense evergreen forest at around nine hundred metres.',
-    'The sanctuary is the stronghold of the Indian giant squirrel, the shekru, which is the state animal of Maharashtra and considerably larger than the name suggests — nearly a metre nose to tail.',
+    'The sanctuary is the stronghold of the Indian giant squirrel, the shekru, which is the state animal of Maharashtra and considerably larger than the name suggests: nearly a metre nose to tail.',
     'It is both a pilgrimage and a trek: several routes climb up from the villages below through forest, and the monsoon turns the whole range green and streaming with water.'
   ],
   see: [
@@ -3310,14 +3310,14 @@ const IN_GUIDE = {
 'GOA-old-goa': {
   intro: [
     'Old Goa was the capital of Portuguese Asia and in the sixteenth century was larger than Lisbon or London, rich enough to be called the Rome of the East. Then cholera and malaria emptied it, the capital moved to Panaji in 1843, and the city was abandoned to the jungle.',
-    'What is left is a group of churches and convents on open lawns, inscribed by UNESCO in 1986, with nothing around them — the streets and houses are gone entirely, which gives the surviving buildings an odd, stranded grandeur.',
+    'What is left is a group of churches and convents on open lawns, inscribed by UNESCO in 1986, with nothing around them: the streets and houses are gone entirely, which gives the surviving buildings an odd, stranded grandeur.',
     'The Basilica of Bom Jesus holds the body of St Francis Xavier, which is displayed publicly once a decade; the last exposition was in 2024.'
   ],
   see: [
     { n: 'Basilica of Bom Jesus',
       d: 'Laterite and lime plaster stripped back to bare stone, with a baroque gilt altar and Xavier’s silver casket in a side chapel.' },
     { n: 'Se Cathedral',
-      d: 'The largest church in Asia, with one surviving tower — the other fell in 1776 — and a bell said to be audible across the whole former city.' },
+      d: 'The largest church in Asia, with one surviving tower, the other fell in 1776, and a bell said to be audible across the whole former city.' },
     { n: 'Church of St Francis of Assisi',
       d: 'With an archaeological museum attached, holding Portuguese portraits and Hindu sculpture from before the conquest.' },
     { n: 'St Augustine’s Tower',
@@ -3333,7 +3333,7 @@ const IN_GUIDE = {
 
 'GOA-panaji': {
   intro: [
-    'Panaji is the smallest state capital in India and the best-preserved Portuguese-era town in Asia. Fontainhas, the old Latin quarter, is a grid of narrow lanes with houses in ochre, indigo and green — the colours were mandated, and repainting after the monsoon is still a local ritual.',
+    'Panaji is the smallest state capital in India and the best-preserved Portuguese-era town in Asia. Fontainhas, the old Latin quarter, is a grid of narrow lanes with houses in ochre, indigo and green: the colours were mandated, and repainting after the monsoon is still a local ritual.',
     'The Mandovi runs along the north edge with casino boats moored in it, and the Church of Our Lady of the Immaculate Conception sits above the centre at the top of a zigzag stair.',
     'It is a working town rather than a resort, which makes it the most interesting place in Goa to spend time.'
   ],
@@ -3352,13 +3352,13 @@ const IN_GUIDE = {
   when: 'November to February. Carnival in February; the Feast of St Francis Xavier on 3 December.',
   stay: 'Two nights, and more than most people give it.',
   move: 'Dabolim and Mopa airports; Karmali is the nearest station. The town is walked; scooters for the rest.',
-  eat: 'Goan Catholic cooking — vindaloo, sorpotel, xacuti, bebinca — at Viva Panjim and Ritz Classic, and poi bread from a cycle vendor at dawn.'
+  eat: 'Goan Catholic cooking (vindaloo, sorpotel, xacuti, bebinca) at Viva Panjim and Ritz Classic, and poi bread from a cycle vendor at dawn.'
 },
 
 'GOA-palolem': {
   intro: [
     'Palolem is a kilometre of sand in a near-perfect crescent in south Goa, with headlands at both ends and a fringe of coconut palms. It was a fishing cove until the 1990s and is now the busiest beach in the south, with a line of beach huts rebuilt every season.',
-    'The huts are temporary by law — they come down for the monsoon and go back up in October — which keeps the beach from being built over in concrete.',
+    'The huts are temporary by law, they come down for the monsoon and go back up in October, which keeps the beach from being built over in concrete.',
     'It is also the home of silent discos, invented here because amplified music on the beach is banned after ten. Everyone wears headphones.'
   ],
   see: [
@@ -3381,7 +3381,7 @@ const IN_GUIDE = {
 
 'GOA-anjuna': {
   intro: [
-    'Anjuna is where Goa’s reputation was made. The hippie trail arrived in the late 1960s, the full-moon parties followed, and Goa trance was invented here in the late 1980s — a genre that then went global.',
+    'Anjuna is where Goa’s reputation was made. The hippie trail arrived in the late 1960s, the full-moon parties followed, and Goa trance was invented here in the late 1980s: a genre that then went global.',
     'The Wednesday flea market started as travellers selling their possessions to fund the next month and is now a large commercial affair. The beach is rocky rather than beautiful, and the appeal is the scene and the clifftop bars rather than the sand.',
     'The parties are much more regulated than they were, with a sound curfew and periodic crackdowns, but the character persists.'
   ],
@@ -3428,7 +3428,7 @@ const IN_GUIDE = {
 
 'GOA-arambol': {
   intro: [
-    'Arambol is the far north of Goa and the last of the long-stay traveller beaches — a cliff path, a freshwater lake behind the sand, a banyan tree inland where people have gathered since the seventies, and a drum circle at sunset every evening.',
+    'Arambol is the far north of Goa and the last of the long-stay traveller beaches: a cliff path, a freshwater lake behind the sand, a banyan tree inland where people have gathered since the seventies, and a drum circle at sunset every evening.',
     'It attracts a particular crowd: musicians, acrobats, paragliders, and people who come for the season rather than the fortnight. The beach itself is wide and good, and it is noticeably cheaper than the central stretch.'
   ],
   see: [
@@ -3476,7 +3476,7 @@ const IN_GUIDE = {
 'GOA-dudhsagar': {
   intro: [
     'Dudhsagar is a three hundred and ten metre waterfall on the Mandovi in the Bhagwan Mahaveer sanctuary, falling in four tiers through forest on the Goa–Karnataka border. The name means sea of milk, and in full monsoon spate the water is white the whole way down.',
-    'The Londa–Madgaon railway line crosses directly in front of the fall on a bridge, which means a train journey gives the single best view of it — and which is also why people have been killed trespassing on the track.',
+    'The Londa–Madgaon railway line crosses directly in front of the fall on a bridge, which means a train journey gives the single best view of it, and which is also why people have been killed trespassing on the track.',
     'Access by road is by forest department jeep from Kulem, and the last stretch involves crossing streams and a short walk.'
   ],
   see: [
@@ -3493,13 +3493,13 @@ const IN_GUIDE = {
   ],
   when: 'Best from late July to early October when it is in flood, but jeep access is sometimes suspended in heavy rain. November and December give good flow with reliable access. Dry by March.',
   stay: 'A full day from anywhere in Goa.',
-  move: 'Train or road to Kulem, then forest jeeps only — private vehicles are not permitted. Book the jeep early; they fill by mid-morning.',
+  move: 'Train or road to Kulem, then forest jeeps only: private vehicles are not permitted. Book the jeep early; they fill by mid-morning.',
   eat: 'Plantation lunches and stalls at Kulem.'
 },
 
 'GOA-fort-aguada': {
   intro: [
-    'Fort Aguada was built by the Portuguese in 1612 at the mouth of the Mandovi to keep the Dutch out, and it did — it was never taken. The name comes from the freshwater spring inside, which supplied ships coming from Lisbon.',
+    'Fort Aguada was built by the Portuguese in 1612 at the mouth of the Mandovi to keep the Dutch out, and it did: it was never taken. The name comes from the freshwater spring inside, which supplied ships coming from Lisbon.',
     'It has a four-storey lighthouse of 1864, the oldest of its kind in Asia, and a cistern beneath the fort that held two and a half million gallons.',
     'Part of the lower fort served as Goa’s central jail until 2015 and has since been turned into a museum of the Goan freedom struggle.'
   ],
@@ -3548,9 +3548,9 @@ const IN_GUIDE = {
 /* ===================== MADHYA PRADESH ===================== */
 'MPR-bandhavgarh': {
   intro: [
-    'Bandhavgarh has the highest density of tigers of any reserve in India, and arguably in the world. The core is relatively small, the terrain is sal forest between sandstone cliffs and open meadow, and the animals are habituated — which together make it the most reliable place on earth to see a wild tiger.',
+    'Bandhavgarh has the highest density of tigers of any reserve in India, and arguably in the world. The core is relatively small, the terrain is sal forest between sandstone cliffs and open meadow, and the animals are habituated, which together make it the most reliable place on earth to see a wild tiger.',
     'It takes its name from a hill fort at the centre, said to have been given by Rama to his brother Lakshmana, with reclining Vishnu statues and ancient caves on the plateau. The fort is now closed to visitors.',
-    'This was also the home range of Charger, Sita and B2 — individual tigers who became famous through National Geographic coverage in the 1990s and effectively created tiger tourism in India.'
+    'This was also the home range of Charger, Sita and B2: individual tigers who became famous through National Geographic coverage in the 1990s and effectively created tiger tourism in India.'
   ],
   see: [
     { n: 'Tala zone safaris',
@@ -3573,7 +3573,7 @@ const IN_GUIDE = {
 'MPR-sanchi': {
   intro: [
     'Sanchi is the oldest surviving Buddhist complex in India and the best-preserved group of stupas anywhere. Ashoka founded it in the third century BC, and it was added to for a thousand years before being abandoned and forgotten until a British officer found it in 1818.',
-    'The Great Stupa’s four gateways, carved in the first century BC, are the reason to come. They tell the Buddha’s life and the Jataka tales in dense relief without ever depicting him — he appears as a footprint, an empty throne, a wheel, a tree.',
+    'The Great Stupa’s four gateways, carved in the first century BC, are the reason to come. They tell the Buddha’s life and the Jataka tales in dense relief without ever depicting him: he appears as a footprint, an empty throne, a wheel, a tree.',
     'Early excavation was destructive: treasure hunters opened the stupas and a good deal was lost. The careful restoration from 1912 under John Marshall is why it looks as it does now.'
   ],
   see: [
@@ -3598,7 +3598,7 @@ const IN_GUIDE = {
 
 'MPR-kanha': {
   intro: [
-    'Kanha is the largest tiger reserve in central India and the one Kipling drew on for The Jungle Book — the maidans, the sal forest and the Banjar river are the setting of Mowgli’s country, and the Pench reserve nearby makes the same claim.',
+    'Kanha is the largest tiger reserve in central India and the one Kipling drew on for The Jungle Book: the maidans, the sal forest and the Banjar river are the setting of Mowgli’s country, and the Pench reserve nearby makes the same claim.',
     'It saved the barasingha, the hard-ground swamp deer, from extinction: the population fell to sixty-six animals in 1970 and is now around a thousand, found nowhere else on earth.',
     'It is bigger, greener and less crowded than Bandhavgarh, with longer drives and lower tiger density. Sightings are good but you work for them, and the forest itself is the better of the two.'
   ],
@@ -3641,12 +3641,12 @@ const IN_GUIDE = {
   when: 'October to March.',
   stay: 'Two nights.',
   move: 'On the Delhi–Mumbai main line, four hours from Delhi. Airport with limited flights. Autos within the city.',
-  eat: 'Bedai and poha for breakfast, and gajak — a sesame brittle the city is known for.'
+  eat: 'Bedai and poha for breakfast, and gajak: a sesame brittle the city is known for.'
 },
 
 'MPR-orchha': {
   intro: [
-    'Orchha was the Bundela capital from 1501, abandoned in the eighteenth century, and left essentially alone since — a group of palaces, temples and cenotaphs on the Betwa river with a village among them and cattle in the courtyards.',
+    'Orchha was the Bundela capital from 1501, abandoned in the eighteenth century, and left essentially alone since: a group of palaces, temples and cenotaphs on the Betwa river with a village among them and cattle in the courtyards.',
     'The Jahangir Mahal was built to house the emperor for a single visit. The Chaturbhuj temple has a vaulted interior over thirty metres high and nothing in it, because the idol it was built for refused to leave the smaller Ram Raja palace, which is consequently the only place in India where Rama is worshipped as a king.',
     'The chhatris along the river, fourteen cenotaphs reflected in the water at dusk with vultures on top of them, are the image people remember.'
   ],
@@ -3658,7 +3658,7 @@ const IN_GUIDE = {
     { n: 'The chhatris at sunset',
       d: 'On the Betwa below the Kanchana Ghat. Go at golden hour.' },
     { n: 'Laxminarayan Temple',
-      d: 'On a rise outside the village, with the best surviving Bundela murals — battles, processions and the 1857 uprising.' },
+      d: 'On a rise outside the village, with the best surviving Bundela murals: battles, processions and the 1857 uprising.' },
     { n: 'Rafting and the river',
       d: 'Gentle rafting on the Betwa, and swimming in the pools above the barrage.' }
   ],
@@ -3671,14 +3671,14 @@ const IN_GUIDE = {
 'MPR-bhimbetka': {
   intro: [
     'Bhimbetka is a group of about seven hundred and fifty rock shelters in the Vindhyas, around five hundred of them painted, with the oldest pigment somewhere around ten thousand years old and some claims pushing far earlier. It is the longest continuous record of human art in the subcontinent.',
-    'The paintings run from Mesolithic hunting scenes in red and white through to medieval figures on horseback, layered over each other in the same shelters — so you can see ten thousand years of style change on one rock face.',
+    'The paintings run from Mesolithic hunting scenes in red and white through to medieval figures on horseback, layered over each other in the same shelters, so you can see ten thousand years of style change on one rock face.',
     'It was identified in 1957 by V S Wakankar, who spotted the formations from a train window and came back to look.'
   ],
   see: [
     { n: 'The main circuit',
       d: 'Fifteen numbered shelters on a marked path. Allow ninety minutes and take a guide, who will find the figures you would walk past.' },
     { n: 'The Zoo Rock',
-      d: 'A single panel with hundreds of animals — bison, elephant, deer, boar — in superimposed layers.' },
+      d: 'A single panel with hundreds of animals (bison, elephant, deer, boar) in superimposed layers.' },
     { n: 'The Boar Rock',
       d: 'An enormous mythical boar pursuing a human figure, the best-known image on the site.' },
     { n: 'The rock formations themselves',
@@ -3694,7 +3694,7 @@ const IN_GUIDE = {
 
 'MPR-pench': {
   intro: [
-    'Pench straddles the Madhya Pradesh–Maharashtra border on the Pench river, and it is the other claimant to being Kipling’s jungle — Seoni, which he names, is the district.',
+    'Pench straddles the Madhya Pradesh–Maharashtra border on the Pench river, and it is the other claimant to being Kipling’s jungle: Seoni, which he names, is the district.',
     'The forest is more open teak than Kanha’s sal, with a reservoir in the middle, which makes for good visibility and excellent birding. Tiger density is lower than Bandhavgarh but rising, and the reserve is much less busy.',
     'It is the best of the central Indian parks for a first safari if you care more about the forest than about guaranteed tigers.'
   ],
@@ -3704,7 +3704,7 @@ const IN_GUIDE = {
     { n: 'The Pench reservoir',
       d: 'Waterbirds, crocodile and animals coming down to drink in the hot months.' },
     { n: 'Night safaris in the buffer',
-      d: 'Available here and productive — civet, hyena, nightjars.' },
+      d: 'Available here and productive: civet, hyena, nightjars.' },
     { n: 'Birding',
       d: 'Over two hundred and eighty-five species. Malabar pied hornbill and a great many raptors.' },
     { n: 'Alikatta meadow',
@@ -3712,14 +3712,14 @@ const IN_GUIDE = {
   ],
   when: 'October to June; the Maharashtra side stays partly open in the monsoon.',
   stay: 'Two or three nights, often combined with Kanha.',
-  move: 'Nagpur airport is two hours — the easiest access of any central Indian park.',
+  move: 'Nagpur airport is two hours: the easiest access of any central Indian park.',
   eat: 'Lodge kitchens.'
 },
 
 'MPR-panna': {
   intro: [
     'Panna is on the Ken river in the Vindhyas, half an hour from Khajuraho, and it is a conservation story worth knowing: by 2009 every tiger in the reserve had been poached, and the park was restocked from Kanha, Bandhavgarh and Pench. The population now exceeds eighty.',
-    'The landscape is the draw as much as the wildlife — table-top plateaux cut by gorges, waterfalls, and the Ken running through with crocodile and gharial in it.',
+    'The landscape is the draw as much as the wildlife: table-top plateaux cut by gorges, waterfalls, and the Ken running through with crocodile and gharial in it.',
     'A proposed river-linking project to divert the Ken has been approved and would submerge a significant part of the core, which has been fought over in the courts for years.'
   ],
   see: [
@@ -3742,9 +3742,9 @@ const IN_GUIDE = {
 
 'MPR-mandu': {
   intro: [
-    'Mandu is a ruined fortress city on a plateau above the Narmada valley, with a wall thirty-seven kilometres round and a scatter of fifteenth-century Afghan-style buildings inside it — stark, geometric, in pale stone, quite unlike anything Mughal.',
+    'Mandu is a ruined fortress city on a plateau above the Narmada valley, with a wall thirty-seven kilometres round and a scatter of fifteenth-century Afghan-style buildings inside it: stark, geometric, in pale stone, quite unlike anything Mughal.',
     'It is attached to the story of Baz Bahadur and Rupmati, the last sultan and a Hindu singer, whose pavilion on the plateau edge was positioned so she could see the Narmada from her window. Akbar’s general took the city in 1561 and she poisoned herself.',
-    'The Jami Masjid here is one of the finest mosques in India, and the Hoshang Shah tomb beside it is the country’s earliest marble building — Shah Jahan sent his architects to study it before building the Taj.'
+    'The Jami Masjid here is one of the finest mosques in India, and the Hoshang Shah tomb beside it is the country’s earliest marble building: Shah Jahan sent his architects to study it before building the Taj.'
   ],
   see: [
     { n: 'Jami Masjid',
@@ -3758,7 +3758,7 @@ const IN_GUIDE = {
     { n: 'Baz Bahadur’s Palace and Rewa Kund',
       d: 'Below Rupmati’s pavilion, with a water system that lifted water up to it.' }
   ],
-  when: 'July to March. The monsoon is the local favourite, when the plateau is green and the baobabs leaf out — there are African baobabs here, nobody is quite sure how.',
+  when: 'July to March. The monsoon is the local favourite, when the plateau is green and the baobabs leaf out: there are African baobabs here, nobody is quite sure how.',
   stay: 'Two nights.',
   move: 'Ninety kilometres from Indore, two and a half hours. Hire a bicycle or auto on the plateau; the sites are spread out.',
   eat: 'Simple places near the Jami Masjid; try the baobab fruit drink in season.'
@@ -3766,7 +3766,7 @@ const IN_GUIDE = {
 
 'MPR-ujjain': {
   intro: [
-    'Ujjain is one of the seven holy cities and one of the four Kumbh Mela sites, on the Shipra, and the Mahakaleshwar temple here is one of the twelve jyotirlingas — the only one where the lingam is considered swayambhu, self-manifested, and faces south.',
+    'Ujjain is one of the seven holy cities and one of the four Kumbh Mela sites, on the Shipra, and the Mahakaleshwar temple here is one of the twelve jyotirlingas: the only one where the lingam is considered swayambhu, self-manifested, and faces south.',
     'The Bhasma Aarti at four in the morning, in which the lingam is anointed with ash from a cremation ground, is unique to this temple and is the reason to come. It must be booked in advance.',
     'It was also a centre of astronomy: the Jantar Mantar observatory here predates the Jaipur one, and the prime meridian of Hindu astronomy ran through the city.'
   ],
@@ -3790,7 +3790,7 @@ const IN_GUIDE = {
 
 'MPR-maheshwar': {
   intro: [
-    'Maheshwar is a small town of ghats and temples on the north bank of the Narmada, and it was the capital of Ahilyabai Holkar — the eighteenth-century Maratha queen who ruled Malwa for twenty-eight years, rebuilt temples across India from Kashi to Rameswaram, and is one of the more impressive rulers in Indian history.',
+    'Maheshwar is a small town of ghats and temples on the north bank of the Narmada, and it was the capital of Ahilyabai Holkar: the eighteenth-century Maratha queen who ruled Malwa for twenty-eight years, rebuilt temples across India from Kashi to Rameswaram, and is one of the more impressive rulers in Indian history.',
     'Her fort still stands above the river with her palace inside it, and part of it is now a hotel. The ghats below, with their chhatris and stone steps running into the water, are among the most photogenic in India and almost unvisited.',
     'She also founded the Maheshwari weaving tradition, which survives in a cooperative she endowed and which is still producing saris in the same drafts.'
   ],
@@ -3814,7 +3814,7 @@ const IN_GUIDE = {
 
 'MPR-omkareshwar': {
   intro: [
-    'Omkareshwar is an island in the Narmada shaped, by tradition, like the Om symbol, and it holds one of the twelve jyotirlingas. Pilgrims walk a circumambulation of the whole island, about seven kilometres, which is unusual — most jyotirlingas are a single temple.',
+    'Omkareshwar is an island in the Narmada shaped, by tradition, like the Om symbol, and it holds one of the twelve jyotirlingas. Pilgrims walk a circumambulation of the whole island, about seven kilometres, which is unusual: most jyotirlingas are a single temple.',
     'There are two shrines claiming the jyotirlinga, on the island and the mainland, and most pilgrims visit both. The island temple is reached by a footbridge or by boat across a fast green river.',
     'A hundred-metre statue of Adi Shankara was installed on the island in 2023, on the basis that he received initiation here.'
   ],
@@ -3862,7 +3862,7 @@ const IN_GUIDE = {
 
 'MPR-bhopal': {
   intro: [
-    'Bhopal is a city of two lakes, ruled for over a century by a line of female rulers — the Begums of Bhopal — who built the Taj-ul-Masajid, one of the largest mosques in India, and a good deal else.',
+    'Bhopal is a city of two lakes, ruled for over a century by a line of female rulers, the Begums of Bhopal, who built the Taj-ul-Masajid, one of the largest mosques in India, and a good deal else.',
     'It is also the site of the 1984 Union Carbide gas leak, the worst industrial disaster in history, which killed thousands in a single night and whose survivors are still litigating. The abandoned factory stands in the middle of the city and a memorial has been built at the gate.',
     'The Museum of Mankind on a hill above the lake is the best ethnographic museum in India, with full-size tribal dwellings built on site by the communities themselves.'
   ],
@@ -3874,14 +3874,14 @@ const IN_GUIDE = {
     { n: 'The Upper Lake',
       d: 'An eleventh-century artificial lake, with a boat club and a promenade the city walks at dusk.' },
     { n: 'The old city',
-      d: 'Chowk bazaar, the Jama Masjid, and Shaukat Mahal — an Indo-European oddity by a French architect.' },
+      d: 'Chowk bazaar, the Jama Masjid, and Shaukat Mahal: an Indo-European oddity by a French architect.' },
     { n: 'Bharat Bhavan',
       d: 'A Charles Correa arts centre cut into the lakeside, with tribal and contemporary art.' }
   ],
   when: 'October to March.',
   stay: 'Two nights, as a base for Sanchi and Bhimbetka.',
   move: 'Airport and a major rail junction. Autos and app cabs.',
-  eat: 'Bhopali cuisine — rezala, biryani and the famous sulemani tea. Chatori Gali after dark.'
+  eat: 'Bhopali cuisine: rezala, biryani and the famous sulemani tea. Chatori Gali after dark.'
 },
 
 'MPR-chanderi': {
@@ -3911,7 +3911,7 @@ const IN_GUIDE = {
 /* ===================== CHHATTISGARH ===================== */
 'CHH-chitrakote': {
   intro: [
-    'Chitrakote is a horseshoe waterfall on the Indravati in Bastar, around three hundred metres wide in full flood and thirty metres high — the widest in India, and reasonably called the Niagara of India without too much exaggeration in August.',
+    'Chitrakote is a horseshoe waterfall on the Indravati in Bastar, around three hundred metres wide in full flood and thirty metres high: the widest in India, and reasonably called the Niagara of India without too much exaggeration in August.',
     'In the dry season it narrows to a set of separate channels over red laterite, which is prettier but less impressive. In the monsoon it turns brown and thunderous and you cannot stand near the edge.',
     'It is in the heart of Bastar, a region with a strong Adivasi culture and a long-running Maoist insurgency. Security has improved considerably; travel in daylight and take local advice.'
   ],
@@ -3935,9 +3935,9 @@ const IN_GUIDE = {
 
 'CHH-bastar': {
   intro: [
-    'Bastar is a forested plateau the size of a small country in southern Chhattisgarh, with a majority Adivasi population — Gond, Maria, Muria, Dhurwa, Halba — and the most intact tribal culture in central India.',
+    'Bastar is a forested plateau the size of a small country in southern Chhattisgarh, with a majority Adivasi population (Gond, Maria, Muria, Dhurwa, Halba) and the most intact tribal culture in central India.',
     'Its weekly haats are the thing to see: markets where whole villages come to trade, drink mahua, settle disputes and arrange marriages, with bell-metal casting, wrought iron, terracotta and wood carving all still produced for use rather than for sale.',
-    'Bastar Dussehra runs for seventy-five days, the longest festival in the world, and has nothing to do with Rama — it honours the local goddess Danteshwari and involves enormous wooden chariots built fresh each year.'
+    'Bastar Dussehra runs for seventy-five days, the longest festival in the world, and has nothing to do with Rama: it honours the local goddess Danteshwari and involves enormous wooden chariots built fresh each year.'
   ],
   see: [
     { n: 'The weekly haats',
@@ -3954,7 +3954,7 @@ const IN_GUIDE = {
   when: 'October to February. Take local advice on routes; the insurgency has receded but has not gone.',
   stay: 'Three or four nights, based in Jagdalpur with a local guide.',
   move: 'Jagdalpur has a small airport and a station. A car and a guide who knows the haat calendar are essential.',
-  eat: 'Adivasi food — bamboo shoot, red ant chutney, mahua — and standard Indian in Jagdalpur.'
+  eat: 'Adivasi food (bamboo shoot, red ant chutney, mahua) and standard Indian in Jagdalpur.'
 },
 
 'CHH-sirpur': {
@@ -4006,7 +4006,7 @@ const IN_GUIDE = {
 /* ===================== KARNATAKA ===================== */
 'KAR-mysore': {
   intro: [
-    'Mysore was the Wodeyar capital for six centuries and remains the most agreeable large town in Karnataka — wide roads, a great deal of shade, a sandalwood and silk industry, and a palace that is the second-most visited monument in India after the Taj.',
+    'Mysore was the Wodeyar capital for six centuries and remains the most agreeable large town in Karnataka: wide roads, a great deal of shade, a sandalwood and silk industry, and a palace that is the second-most visited monument in India after the Taj.',
     'The palace was rebuilt in 1912 after a fire, in an Indo-Saracenic style with stained glass from Glasgow and cast iron from Birmingham, and it is lit with ninety-seven thousand bulbs on Sunday evenings and during Dussehra.',
     'Mysore Dussehra, which the Wodeyars have observed since the sixteenth century, ends with a caparisoned elephant carrying a golden howdah through the streets. It is the best state festival in south India.'
   ],
@@ -4024,7 +4024,7 @@ const IN_GUIDE = {
     { n: 'Mysore Dussehra', t: 'September or October',
       d: 'Ten days of processions, culminating in the Jamboo Savari.' }
   ],
-  when: 'October to February. Dussehra fills every hotel — book months ahead.',
+  when: 'October to February. Dussehra fills every hotel: book months ahead.',
   stay: 'Two nights.',
   move: 'Three hours from Bengaluru by road or the Vande Bharat train. Autos and bicycles within the city.',
   eat: 'Mysore masala dosa at Mylari, idli at Vinayaka Mylari, and Mysore pak from Guru Sweet Mart, where it was invented.'
@@ -4033,7 +4033,7 @@ const IN_GUIDE = {
 'KAR-badami': {
   intro: [
     'Badami was the capital of the early Chalukyas from the sixth century, and the cave temples cut into the red sandstone cliff above its tank are where South Indian temple architecture was worked out.',
-    'Four caves, three Hindu and one Jain, hold some of the finest early sculpture in India — an eighteen-armed dancing Shiva, a reclining Vishnu on the serpent Shesha, a Varaha and a Narasimha — carved with a confidence that the later, larger temples never quite match.',
+    'Four caves, three Hindu and one Jain, hold some of the finest early sculpture in India: an eighteen-armed dancing Shiva, a reclining Vishnu on the serpent Shesha, a Varaha and a Narasimha: carved with a confidence that the later, larger temples never quite match.',
     'Together with Aihole and Pattadakal nearby, it forms a sequence you can read as a laboratory: experiments at Aihole, refinement at Badami, synthesis at Pattadakal.'
   ],
   see: [
@@ -4051,14 +4051,14 @@ const IN_GUIDE = {
   when: 'October to February. The sandstone is best in low light.',
   stay: 'Two nights, with a day for Aihole and Pattadakal.',
   move: 'Badami has a station; Hubli airport is three hours. Autos to the nearby sites.',
-  eat: 'Simple north Karnataka food — jolada rotti, enne gai — at places near the bus stand.'
+  eat: 'Simple north Karnataka food (jolada rotti, enne gai) at places near the bus stand.'
 },
 
 'KAR-pattadakal': {
   intro: [
     'Pattadakal was where the Chalukya kings were crowned, and the group of ten temples here, built in the seventh and eighth centuries, is a deliberate anthology: four in the northern Nagara style, four in the southern Dravida style, and one hybrid, standing side by side on the same riverbank.',
     'That makes it the single most instructive temple site in India for understanding how the two great architectural traditions differ and where they met. It was inscribed by UNESCO in 1987.',
-    'The Virupaksha temple, built by Queen Lokamahadevi around 740 to mark a victory over the Pallavas, carries the signatures of its sculptors on the pillars — unusual, and a reminder that these were workshops rather than anonymous piety.'
+    'The Virupaksha temple, built by Queen Lokamahadevi around 740 to mark a victory over the Pallavas, carries the signatures of its sculptors on the pillars: unusual, and a reminder that these were workshops rather than anonymous piety.'
   ],
   see: [
     { n: 'Virupaksha Temple',
@@ -4081,7 +4081,7 @@ const IN_GUIDE = {
 'KAR-aihole': {
   intro: [
     'Aihole has something over a hundred and twenty temples in and around a village, built between the fourth and twelfth centuries, and it is best understood as the place where the early Chalukyas experimented. Nothing is standardised; forms appear, get tried, and are abandoned.',
-    'The Durga temple — nothing to do with the goddess, the name comes from a fort wall — has an apsidal plan with a colonnade running round it, derived from Buddhist chaitya halls and used almost nowhere else in Hindu architecture.',
+    'The Durga temple (nothing to do with the goddess, the name comes from a fort wall) has an apsidal plan with a colonnade running round it, derived from Buddhist chaitya halls and used almost nowhere else in Hindu architecture.',
     'The Lad Khan temple, named for a man who once lived in it, looks like a village meeting hall with a shrine inserted, which is more or less what the form came from.'
   ],
   see: [
@@ -4105,7 +4105,7 @@ const IN_GUIDE = {
 'KAR-coorg': {
   intro: [
     'Kodagu, which the British called Coorg, is a hill district in the Western Ghats at around nine hundred metres, and it produces most of India’s coffee. The landscape is coffee under shade trees with pepper vines climbing them, cardamom in the hollows, and paddy in the valley bottoms.',
-    'The Kodava people have a distinct culture — ancestor worship, a martial tradition, a licence to carry firearms without a permit granted in recognition of it, and a cuisine built around pork and kachampuli vinegar that resembles nothing else in India.',
+    'The Kodava people have a distinct culture: ancestor worship, a martial tradition, a licence to carry firearms without a permit granted in recognition of it, and a cuisine built around pork and kachampuli vinegar that resembles nothing else in India.',
     'It is a two-day escape from Bengaluru rather than a sightseeing destination. The point is the plantations, the rain and the quiet.'
   ],
   see: [
@@ -4123,13 +4123,13 @@ const IN_GUIDE = {
   when: 'October to March is driest. June to September is the heaviest monsoon in India and some people prefer it.',
   stay: 'Three nights.',
   move: 'Madikeri is the main town, five to six hours from Bengaluru and three from Mysore. A car is useful.',
-  eat: 'Pandi curry — Coorg pork — kadambuttu, akki roti, and estate-roasted coffee. Among the most distinctive regional food in India.'
+  eat: 'Pandi curry, Coorg pork, kadambuttu, akki roti, and estate-roasted coffee. Among the most distinctive regional food in India.'
 },
 
 'KAR-gokarna': {
   intro: [
     'Gokarna is a temple town on the Karnataka coast with one of the most important Shiva lingams in south India, and a string of beaches south of it reached on foot over headlands.',
-    'For thirty years it has been what travellers go to when Goa gets too much — Om, Kudle and Half Moon beaches, each in its own cove, with huts and no road access until recently. Roads and resorts are arriving now and it is changing fast.',
+    'For thirty years it has been what travellers go to when Goa gets too much: Om, Kudle and Half Moon beaches, each in its own cove, with huts and no road access until recently. Roads and resorts are arriving now and it is changing fast.',
     'The town itself is a working pilgrimage centre, conservative and vegetarian, which sits oddly a kilometre from the sunbathing. Dress and behave accordingly in town.'
   ],
   see: [
@@ -4152,13 +4152,13 @@ const IN_GUIDE = {
 
 'KAR-belur-halebidu': {
   intro: [
-    'Belur and Halebidu were the Hoysala capitals, and the temples there are carved in soapstone — a material soft enough when quarried to be worked like wood and which hardens afterwards. The result is carving at a density found nowhere else in India.',
-    'The Chennakesava temple at Belur took a hundred and three years. The Hoysaleswara at Halebidu has a frieze running round the base in eight continuous bands — elephants, lions, horsemen, foliage, narrative — and above it figures with individually carved jewellery, bangles that move, and in one case a hairpin you can see through.',
+    'Belur and Halebidu were the Hoysala capitals, and the temples there are carved in soapstone: a material soft enough when quarried to be worked like wood and which hardens afterwards. The result is carving at a density found nowhere else in India.',
+    'The Chennakesava temple at Belur took a hundred and three years. The Hoysaleswara at Halebidu has a frieze running round the base in eight continuous bands (elephants, lions, horsemen, foliage, narrative) and above it figures with individually carved jewellery, bangles that move, and in one case a hairpin you can see through.',
     'Both were inscribed by UNESCO in 2023, along with Somnathpur. They were left unfinished when the Delhi Sultanate sacked Halebidu in 1311.'
   ],
   see: [
     { n: 'Chennakesava Temple, Belur',
-      d: 'The madanikai bracket figures — forty-two celestial dancers — and the lathe-turned pillars, each different. Still in worship; shoes off.' },
+      d: 'The madanikai bracket figures, forty-two celestial dancers, and the lathe-turned pillars, each different. Still in worship; shoes off.' },
     { n: 'Hoysaleswara Temple, Halebidu',
       d: 'The base friezes and the Shiva panels. Take a guide; you will miss nine tenths of it otherwise.' },
     { n: 'Kedareshwara Temple',
@@ -4200,8 +4200,8 @@ const IN_GUIDE = {
 
 'KAR-nagarhole': {
   intro: [
-    'Nagarhole — officially Rajiv Gandhi National Park — adjoins Bandipur across the Kabini river, and the Kabini backwater is the single most productive wildlife viewing site in South India. Animals come to the water, and you watch from a boat.',
-    'It has one of the highest densities of herbivores of any Asian forest, which supports a large tiger and leopard population, and it is the most reliable place in India to see a black panther — a melanistic leopard, several of which have been resident and photographed extensively.',
+    'Nagarhole, officially Rajiv Gandhi National Park, adjoins Bandipur across the Kabini river, and the Kabini backwater is the single most productive wildlife viewing site in South India. Animals come to the water, and you watch from a boat.',
+    'It has one of the highest densities of herbivores of any Asian forest, which supports a large tiger and leopard population, and it is the most reliable place in India to see a black panther: a melanistic leopard, several of which have been resident and photographed extensively.',
     'The forest is moister and taller than Bandipur, with rosewood and teak, and the two together constitute the core elephant habitat of southern India.'
   ],
   see: [
@@ -4248,7 +4248,7 @@ const IN_GUIDE = {
 
 'KAR-jog-falls': {
   intro: [
-    'Jog is the Sharavathi falling two hundred and fifty-three metres in a single uninterrupted drop — one of the highest plunge waterfalls in India — in four separate streams named Raja, Rani, Rocket and Roarer.',
+    'Jog is the Sharavathi falling two hundred and fifty-three metres in a single uninterrupted drop, one of the highest plunge waterfalls in India, in four separate streams named Raja, Rani, Rocket and Roarer.',
     'The Linganamakki dam upstream controls the flow, which means the falls are often a trickle outside the monsoon. From July to October, when the dam spills, it is spectacular; in March it can be close to nothing.',
     'There are steps down to the base, about fifteen hundred of them, which is a serious climb back up.'
   ],
@@ -4272,7 +4272,7 @@ const IN_GUIDE = {
 
 'KAR-chikmagalur': {
   intro: [
-    'Chikmagalur is coffee country in the Baba Budangiri hills, and coffee in India starts here — a Sufi saint named Baba Budan is said to have smuggled seven beans out of Mocha in his beard in the seventeenth century and planted them on this ridge.',
+    'Chikmagalur is coffee country in the Baba Budangiri hills, and coffee in India starts here: a Sufi saint named Baba Budan is said to have smuggled seven beans out of Mocha in his beard in the seventeenth century and planted them on this ridge.',
     'The shrine on Baba Budangiri is still visited by both Muslims and Hindus, which has at times been contested. Mullayanagiri above it is the highest point in Karnataka at nineteen hundred and thirty metres.',
     'It is quieter and cheaper than Coorg with much the same landscape, and the trekking is better.'
   ],
@@ -4291,13 +4291,13 @@ const IN_GUIDE = {
   when: 'September to February. The monsoon is heavy but the hills are at their best in September.',
   stay: 'Three nights.',
   move: 'Four to five hours from Bengaluru, three from Mangalore. A car is necessary for the hills.',
-  eat: 'Estate kitchens, Malnad cuisine — akki roti, kadubu, pork curry — and a great deal of coffee.'
+  eat: 'Estate kitchens, Malnad cuisine (akki roti, kadubu, pork curry) and a great deal of coffee.'
 },
 
 'KAR-murudeshwar': {
   intro: [
     'Murudeshwar is a temple town on a headland on the Karnataka coast, and it has two features of sheer scale: a forty-nine metre Shiva statue, among the tallest in the world, and a twenty-storey gopuram with a lift in it.',
-    'Both were built in the 2000s by a local businessman and are unapologetically modern. The setting — a rocky point with the Arabian Sea on three sides — is genuinely beautiful and the temple at the tip is older than the additions around it.',
+    'Both were built in the 2000s by a local businessman and are unapologetically modern. The setting, a rocky point with the Arabian Sea on three sides, is genuinely beautiful and the temple at the tip is older than the additions around it.',
     'Netrani island, twenty kilometres offshore, is the best scuba diving in Karnataka and among the better sites in India.'
   ],
   see: [
@@ -4315,12 +4315,12 @@ const IN_GUIDE = {
   when: 'November to February for diving and dry weather.',
   stay: 'One or two nights.',
   move: 'Murudeshwar has a station on the Konkan line. Three hours from Goa.',
-  eat: 'Coastal Karnataka fish — anjal fry, neer dosa, and good prawn curry.'
+  eat: 'Coastal Karnataka fish: anjal fry, neer dosa, and good prawn curry.'
 },
 
 'KAR-udupi': {
   intro: [
-    'Udupi is where the Udupi restaurant came from, and that matters more than it sounds — the vegetarian canteen cuisine that spread across India in the twentieth century, with its dosas and idlis and sambar, was institutionalised in the kitchens of the temple mathas here.',
+    'Udupi is where the Udupi restaurant came from, and that matters more than it sounds: the vegetarian canteen cuisine that spread across India in the twentieth century, with its dosas and idlis and sambar, was institutionalised in the kitchens of the temple mathas here.',
     'The Krishna temple was founded by Madhvacharya in the thirteenth century, and the deity is viewed through a window with nine openings rather than directly, a practice unique to this temple.',
     'It is also the base for Malpe beach, St Mary’s Island with its hexagonal basalt columns, and the Yakshagana theatre tradition.'
   ],
@@ -4328,7 +4328,7 @@ const IN_GUIDE = {
     { n: 'Krishna Temple and the Kanakana Kindi',
       d: 'Darshan through the nine-holed window. The temple kitchen feeds thousands daily and visitors can eat.' },
     { n: 'St Mary’s Island',
-      d: 'Boats from Malpe to columnar basalt formations on a small island — a national geological monument.' },
+      d: 'Boats from Malpe to columnar basalt formations on a small island: a national geological monument.' },
     { n: 'Malpe beach',
       d: 'Long, clean and well managed, with a fishing harbour alongside.' },
     { n: 'Yakshagana',
@@ -4344,7 +4344,7 @@ const IN_GUIDE = {
 
 'KAR-shravanabelagola': {
   intro: [
-    'The statue of Gommateshwara on Vindhyagiri hill is seventeen and a half metres of a single block of granite, carved around 983 AD, and it is the largest monolithic statue in the world. It depicts Bahubali, a Jain figure who stood in meditation so long that vines grew up his legs — which are carved on it.',
+    'The statue of Gommateshwara on Vindhyagiri hill is seventeen and a half metres of a single block of granite, carved around 983 AD, and it is the largest monolithic statue in the world. It depicts Bahubali, a Jain figure who stood in meditation so long that vines grew up his legs, which are carved on it.',
     'You climb six hundred and fourteen steps barefoot to reach it. The granite gets extremely hot; go early.',
     'Every twelve years the Mahamastakabhisheka is performed, in which the statue is anointed from scaffolding with milk, saffron, sandalwood and gold dust while hundreds of thousands watch. The last was in 2018.'
   ],
@@ -4368,7 +4368,7 @@ const IN_GUIDE = {
 
 'KAR-bijapur': {
   intro: [
-    'Vijayapura, long called Bijapur, was the capital of the Adil Shahi sultans, and the Gol Gumbaz there has the second-largest masonry dome in the world — thirty-eight metres across, unsupported by pillars, over a single square chamber.',
+    'Vijayapura, long called Bijapur, was the capital of the Adil Shahi sultans, and the Gol Gumbaz there has the second-largest masonry dome in the world: thirty-eight metres across, unsupported by pillars, over a single square chamber.',
     'The whispering gallery under the dome carries a voice clearly right round the circumference, and a clap returns seven echoes, which makes it one of the noisiest quiet buildings anywhere.',
     'The Ibrahim Rauza nearby is the better building: a tomb and mosque facing each other across a plinth, with carved stone jalis and a finesse the Gol Gumbaz does not attempt. It is said to have influenced the Taj.'
   ],
@@ -4387,12 +4387,12 @@ const IN_GUIDE = {
   when: 'October to February. The summers here are extremely hot.',
   stay: 'One or two nights.',
   move: 'Railway station on the Solapur line; four hours from Hubli. Autos in town.',
-  eat: 'North Karnataka food — jolada rotti, jhunka, and good mutton.'
+  eat: 'North Karnataka food: jolada rotti, jhunka, and good mutton.'
 },
 
 'KAR-dandeli': {
   intro: [
-    'Dandeli is on the Kali river in the Uttara Kannada forests, and it is the adventure-sports and birding destination of coastal Karnataka — white-water rafting, kayaking and some of the best hornbill viewing in India.',
+    'Dandeli is on the Kali river in the Uttara Kannada forests, and it is the adventure-sports and birding destination of coastal Karnataka: white-water rafting, kayaking and some of the best hornbill viewing in India.',
     'The forest is moist deciduous and evergreen, holding black panther, tiger, elephant and the great hornbill, and the Dandeli-Anshi complex is now a tiger reserve. Sightings of large mammals are rare; the birds are the point.',
     'Four species of hornbill occur here, which is unusual, and the Ghat endemics are reliable.'
   ],
@@ -4417,9 +4417,9 @@ const IN_GUIDE = {
 /* ===================== KERALA ===================== */
 'KER-thekkady': {
   intro: [
-    'Periyar is built around a reservoir created in 1895 by damming the Periyar river, which flooded a valley of forest — and the dead trees still standing in the water are what makes the place look the way it does.',
+    'Periyar is built around a reservoir created in 1895 by damming the Periyar river, which flooded a valley of forest, and the dead trees still standing in the water are what makes the place look the way it does.',
     'It is a tiger reserve, but the reliable sightings are elephant, gaur, sambar and the Nilgiri langur, seen from a boat on the lake. The forest around is some of the best-protected in the Western Ghats.',
-    'The reserve pioneered a scheme employing former poachers as guides, and the walking programmes it runs — border hikes, bamboo rafting, night patrols — are the best way to see it and were designed partly to give those men work.'
+    'The reserve pioneered a scheme employing former poachers as guides, and the walking programmes it runs (border hikes, bamboo rafting, night patrols) are the best way to see it and were designed partly to give those men work.'
   ],
   see: [
     { n: 'The lake boat ride',
@@ -4431,7 +4431,7 @@ const IN_GUIDE = {
     { n: 'The spice plantations',
       d: 'Cardamom, pepper, clove and vanilla around Kumily, with tours and shops.' },
     { n: 'Kalaripayattu and Kathakali',
-      d: 'Evening performances in Kumily — the martial art and the dance-drama, both short tourist versions but well done.' }
+      d: 'Evening performances in Kumily: the martial art and the dance-drama, both short tourist versions but well done.' }
   ],
   when: 'October to March; September to November after the rains is greenest. Avoid the monsoon for boats.',
   stay: 'Two or three nights.',
@@ -4441,7 +4441,7 @@ const IN_GUIDE = {
 
 'KER-varkala': {
   intro: [
-    'Varkala has the only cliffs on the Kerala coast — red laterite dropping some thirty metres straight to the beach — and a row of cafés and shacks along the top of them. Mineral springs run out of the cliff face onto the sand.',
+    'Varkala has the only cliffs on the Kerala coast, red laterite dropping some thirty metres straight to the beach, and a row of cafés and shacks along the top of them. Mineral springs run out of the cliff face onto the sand.',
     'Papanasam beach below is a place where Hindus immerse ashes, so you will be swimming beside funeral rites, which takes some getting used to and is part of what makes the place unusual.',
     'The Janardanaswamy temple above the beach is two thousand years old by tradition, and the Sivagiri Mutt nearby is the samadhi of Sree Narayana Guru, the social reformer who did more than anyone to break caste in Kerala.'
   ],
@@ -4465,8 +4465,8 @@ const IN_GUIDE = {
 
 'KER-wayanad': {
   intro: [
-    'Wayanad is a plateau in the Western Ghats at around nine hundred metres, with coffee, pepper, cardamom and tea, and the largest Adivasi population in Kerala — Paniya, Kurichiya, Kuruma and others.',
-    'It is also where the oldest evidence of human settlement in the state is, in the petroglyphs at Edakkal — carvings in a cleft between two rocks dating back some six thousand years, with figures and symbols including what may be an undeciphered script.',
+    'Wayanad is a plateau in the Western Ghats at around nine hundred metres, with coffee, pepper, cardamom and tea, and the largest Adivasi population in Kerala: Paniya, Kurichiya, Kuruma and others.',
+    'It is also where the oldest evidence of human settlement in the state is, in the petroglyphs at Edakkal: carvings in a cleft between two rocks dating back some six thousand years, with figures and symbols including what may be an undeciphered script.',
     'The forest here connects to Bandipur, Nagarhole and Mudumalai, making it part of the largest elephant habitat in Asia, and human-elephant conflict is a serious local issue.'
   ],
   see: [
@@ -4486,14 +4486,14 @@ const IN_GUIDE = {
   when: 'October to May. The monsoon is heavy; landslides have been serious here in recent years.',
   stay: 'Three nights.',
   move: 'Kalpetta is the main town, three hours from Kozhikode and six from Kochi. A car is useful.',
-  eat: 'Malabar food — biryani, pathiri, fish curry — and plantation homestay cooking.'
+  eat: 'Malabar food (biryani, pathiri, fish curry) and plantation homestay cooking.'
 },
 
 'KER-kumarakom': {
   intro: [
-    'Kumarakom is a cluster of islands on the eastern shore of Vembanad, the largest lake in Kerala, and it is the more upmarket of the two backwater bases — quieter than Alleppey, with resorts rather than a town.',
+    'Kumarakom is a cluster of islands on the eastern shore of Vembanad, the largest lake in Kerala, and it is the more upmarket of the two backwater bases: quieter than Alleppey, with resorts rather than a town.',
     'The bird sanctuary here, fourteen acres of mangrove and coconut on what was a rubber plantation, holds nesting darter, egret, heron and cormorant, and migratory Siberian stork and teal in winter.',
-    'The land here is below sea level and farmed behind dykes — the kuttanad system, which is the only below-sea-level farming in India and has been recognised as a globally important agricultural heritage system.'
+    'The land here is below sea level and farmed behind dykes: the kuttanad system, which is the only below-sea-level farming in India and has been recognised as a globally important agricultural heritage system.'
   ],
   see: [
     { n: 'A houseboat on Vembanad',
@@ -4501,7 +4501,7 @@ const IN_GUIDE = {
     { n: 'The bird sanctuary',
       d: 'At dawn, by canoe through the mangrove channels. Guides at the gate.' },
     { n: 'A country canoe through the canals',
-      d: 'Smaller and better than the houseboat for seeing village life — toddy tapping, coir making, fishing with Chinese nets.' },
+      d: 'Smaller and better than the houseboat for seeing village life: toddy tapping, coir making, fishing with Chinese nets.' },
     { n: 'The Kuttanad paddy fields',
       d: 'Below-sea-level farming behind bunds, best seen by cycling the dyke roads.' },
     { n: 'Pathiramanal',
@@ -4510,12 +4510,12 @@ const IN_GUIDE = {
   when: 'October to March. The Nehru Trophy boat race is in August on Punnamada lake nearby.',
   stay: 'Two nights.',
   move: 'Kottayam is the railhead, fifteen kilometres; Kochi airport is two hours.',
-  eat: 'Karimeen pollichathu — pearl spot fish grilled in banana leaf — duck roast, and toddy-shop food, which is the best in Kerala.'
+  eat: 'Karimeen pollichathu, pearl spot fish grilled in banana leaf, duck roast, and toddy-shop food, which is the best in Kerala.'
 },
 
 'KER-kovalam': {
   intro: [
-    'Kovalam was the first beach resort in Kerala, discovered by travellers in the 1970s, and it is now thoroughly developed — three crescent beaches with a lighthouse on the headland and a dense wall of hotels behind.',
+    'Kovalam was the first beach resort in Kerala, discovered by travellers in the 1970s, and it is now thoroughly developed: three crescent beaches with a lighthouse on the headland and a dense wall of hotels behind.',
     'It has been somewhat overtaken by Varkala in traveller affection, and the water here is rougher with a real undertow in places. Lifeguards fly flags; pay attention to them.',
     'What it has is proximity to Trivandrum, good Ayurveda centres, and the Padmanabhapuram Palace an hour away, which is the best wooden palace in India.'
   ],
@@ -4558,12 +4558,12 @@ const IN_GUIDE = {
   when: 'October to March for weather; April or May for Pooram.',
   stay: 'Two nights.',
   move: 'Major railhead on the Kochi–Palakkad line; Kochi airport is ninety minutes.',
-  eat: 'Thrissur is a serious food town — Pathan’s for biryani, Hotel Bharath for a sadya-style meal, and the best halwa in Kerala.'
+  eat: 'Thrissur is a serious food town: Pathan’s for biryani, Hotel Bharath for a sadya-style meal, and the best halwa in Kerala.'
 },
 
 'KER-athirappilly': {
   intro: [
-    'Athirappilly is twenty-four metres of the Chalakudy river falling across a wide rock shelf at the edge of the Sholayar forest, and it is the most photographed waterfall in Kerala — it appears in a great many films, including the opening of Bahubali.',
+    'Athirappilly is twenty-four metres of the Chalakudy river falling across a wide rock shelf at the edge of the Sholayar forest, and it is the most photographed waterfall in Kerala: it appears in a great many films, including the opening of Bahubali.',
     'Vazhachal, five kilometres upstream, is a series of rapids rather than a fall and is quieter. The forest between them is the only place in Kerala where all four South Indian hornbill species breed.',
     'A proposed hydroelectric project here has been fought for three decades by environmentalists and the Kadar Adivasi community, and remains unbuilt.'
   ],
@@ -4571,7 +4571,7 @@ const IN_GUIDE = {
     { n: 'The upper viewpoint',
       d: 'Directly above the lip, with the river spreading out across the rock.' },
     { n: 'The path to the base',
-      d: 'A steep walk of about fifteen minutes down to the plunge pool. Swimming is prohibited and people drown here anyway — stay behind the barriers.' },
+      d: 'A steep walk of about fifteen minutes down to the plunge pool. Swimming is prohibited and people drown here anyway: stay behind the barriers.' },
     { n: 'Vazhachal',
       d: 'Rapids five kilometres up, with the forest closer and far fewer people.' },
     { n: 'Hornbill watching',
@@ -4588,7 +4588,7 @@ const IN_GUIDE = {
 'KER-bekal': {
   intro: [
     'Bekal Fort is a forty-acre laterite fort on a headland in north Kerala, built in the 1650s by the Keladi Nayakas, and it is the largest and best-preserved fort in the state. The sea comes up to the walls on three sides.',
-    'There are no palaces or barracks inside — it was purely a military structure — which gives it an unusual austerity: a bastion, an observation tower, and openings cut at three heights for cannon, muskets and arrows.',
+    'There are no palaces or barracks inside, it was purely a military structure, which gives it an unusual austerity: a bastion, an observation tower, and openings cut at three heights for cannon, muskets and arrows.',
     'The beach alongside is almost empty, and the Valiyaparamba backwater nearby is the quietest in Kerala, with houseboats and nobody on them.'
   ],
   see: [
@@ -4599,14 +4599,14 @@ const IN_GUIDE = {
     { n: 'Valiyaparamba backwaters',
       d: 'A network fed by four rivers, with houseboats and canoes and almost no traffic.' },
     { n: 'Theyyam', t: 'December to April',
-      d: 'North Malabar ritual possession performances in village shrines — the most extraordinary performance tradition in India. Ask locally for dates.' },
+      d: 'North Malabar ritual possession performances in village shrines: the most extraordinary performance tradition in India. Ask locally for dates.' },
     { n: 'Ananthapura Lake Temple',
       d: 'A temple in the middle of a lake with a resident crocodile said to be vegetarian.' }
   ],
   when: 'October to March. Theyyam season runs roughly December to April.',
   stay: 'Three nights.',
   move: 'Kanhangad and Kasaragod are the railheads; Mangalore airport is two hours.',
-  eat: 'North Malabar food — thalassery biryani, fish in coconut, and kalummakkaya mussels.'
+  eat: 'North Malabar food: thalassery biryani, fish in coconut, and kalummakkaya mussels.'
 },
 
 'KER-kozhikode': {
@@ -4635,7 +4635,7 @@ const IN_GUIDE = {
 
 'KER-silent-valley': {
   intro: [
-    'Silent Valley is a tract of undisturbed tropical evergreen forest in the Nilgiris, and the reason it still exists is one of the founding campaigns of Indian environmentalism — a hydroelectric dam approved in the 1970s would have flooded it, and the project was abandoned in 1983 after a sustained public fight.',
+    'Silent Valley is a tract of undisturbed tropical evergreen forest in the Nilgiris, and the reason it still exists is one of the founding campaigns of Indian environmentalism: a hydroelectric dam approved in the 1970s would have flooded it, and the project was abandoned in 1983 after a sustained public fight.',
     'It is called silent because cicadas are relatively scarce, which is unusual, and the forest is correspondingly quiet. It holds the largest population of lion-tailed macaque anywhere, along with Nilgiri tahr, Malabar giant squirrel and over a thousand flowering plant species.',
     'Access is tightly limited: a bus from Mukkali to a watchtower at Sairandhri, with permits, and guided treks on a few routes. There is no accommodation inside.'
   ],
@@ -4653,13 +4653,13 @@ const IN_GUIDE = {
   ],
   when: 'December to April. Closed during the monsoon and for parts of the breeding season.',
   stay: 'A full day from Palakkad or Mannarkkad, with a night at Mukkali.',
-  move: 'Mukkali is the entry point, eighty kilometres from Palakkad. Permits must be arranged at the forest office — go in person the day before.',
+  move: 'Mukkali is the entry point, eighty kilometres from Palakkad. Permits must be arranged at the forest office: go in person the day before.',
   eat: 'Basic places at Mukkali. Carry food and water.'
 },
 
 'KER-vagamon': {
   intro: [
-    'Vagamon is a set of grassy hills at about eleven hundred metres in Idukki district — bald green domes rather than forest, with pine plantations in the folds and sheer drops at the edges.',
+    'Vagamon is a set of grassy hills at about eleven hundred metres in Idukki district: bald green domes rather than forest, with pine plantations in the folds and sheer drops at the edges.',
     'It is a quiet place with little infrastructure, and the appeal is walking on open grassland with cloud blowing through, which is not a common landscape in Kerala.',
     'It has become a paragliding site, and there is a Kurisumala monastery of Cistercian monks who keep a dairy herd and observe silence.'
   ],
@@ -4684,7 +4684,7 @@ const IN_GUIDE = {
 'KER-trivandrum': {
   intro: [
     'Thiruvananthapuram is the state capital and the seat of the Travancore royal family, and the Padmanabhaswamy temple at its centre became internationally known in 2011 when its vaults were inventoried under court order and found to contain gold and gems valued in the tens of billions of dollars. One vault remains unopened.',
-    'The temple is in Kerala-Dravidian style with a seven-storey gopuram, and the reclining Vishnu inside is viewed through three doors on three levels — you cannot see the whole figure at once. Dress code is strict: dhoti for men, sari or set-mundu for women, available for rent at the gate.',
+    'The temple is in Kerala-Dravidian style with a seven-storey gopuram, and the reclining Vishnu inside is viewed through three doors on three levels: you cannot see the whole figure at once. Dress code is strict: dhoti for men, sari or set-mundu for women, available for rent at the gate.',
     'Beyond the temple the city has a good museum complex in a park, the Napier Museum building being one of the best pieces of nineteenth-century architecture in India.'
   ],
   see: [
@@ -4708,7 +4708,7 @@ const IN_GUIDE = {
 'KER-ponmudi': {
   intro: [
     'Ponmudi is a small hill station at about nine hundred metres an hour and a half from Trivandrum, reached by a road with twenty-two hairpin bends through tea and rubber.',
-    'It is a modest place — a government guest house, a few meadows, and a view over the Agasthyakoodam range — and it is mostly visited by people from Trivandrum on a Sunday.',
+    'It is a modest place (a government guest house, a few meadows, and a view over the Agasthyakoodam range) and it is mostly visited by people from Trivandrum on a Sunday.',
     'Agasthyakoodam itself, at just under nineteen hundred metres, is a serious trek with a permit lottery and a limited season, and is one of the richest medicinal plant sites in India.'
   ],
   see: [
@@ -4731,7 +4731,7 @@ const IN_GUIDE = {
 
 'KER-kollam': {
   intro: [
-    'Kollam was one of the great ports of the Malabar coast — Ibn Battuta and Marco Polo both wrote about it, and Chinese fleets traded here — and it sits on the Ashtamudi lake, the southern end of the backwater system.',
+    'Kollam was one of the great ports of the Malabar coast (Ibn Battuta and Marco Polo both wrote about it, and Chinese fleets traded here) and it sits on the Ashtamudi lake, the southern end of the backwater system.',
     'It is the start of the long public boat to Alleppey, eight hours through canals and lagoons for a fraction of the price of a houseboat, which is one of the best-value journeys in India.',
     'The town itself is a working port with a cashew-processing industry and very little tourism, which is part of its appeal.'
   ],
@@ -4756,7 +4756,7 @@ const IN_GUIDE = {
 /* ===================== TAMIL NADU ===================== */
 'TND-mahabalipuram': {
   intro: [
-    'Mamallapuram was the port of the Pallavas, and in the seventh and eighth centuries their sculptors cut temples out of the granite outcrops along the shore — not built, cut, from the top down, out of single boulders.',
+    'Mamallapuram was the port of the Pallavas, and in the seventh and eighth centuries their sculptors cut temples out of the granite outcrops along the shore, not built, cut, from the top down, out of single boulders.',
     'The five rathas are each a different temple form carved from one rock, apparently as architectural models. Arjuna’s Penance is a thirty-metre bas-relief on an open rock face, including a family of elephants that is among the finest animal sculpture anywhere. The Shore Temple, by contrast, is built, and was a prototype for everything that followed in South India.',
     'The 2004 tsunami scoured sand off the beach and briefly exposed further structures, which supported the long-standing local account of six more temples under the sea.'
   ],
@@ -4782,7 +4782,7 @@ const IN_GUIDE = {
 
 'TND-thanjavur': {
   intro: [
-    'The Brihadeeswarar temple at Thanjavur was completed in 1010 by Rajaraja Chola I, and it is the high point of Chola architecture — a sixty-six metre vimana built entirely of granite in a region with no granite quarry nearby, topped by a capstone weighing some eighty tonnes.',
+    'The Brihadeeswarar temple at Thanjavur was completed in 1010 by Rajaraja Chola I, and it is the high point of Chola architecture: a sixty-six metre vimana built entirely of granite in a region with no granite quarry nearby, topped by a capstone weighing some eighty tonnes.',
     'Nobody is certain how the capstone was raised. The temple also carries inscriptions recording in detail the endowments, the dancers, the musicians and the accounting of a working eleventh-century institution, which makes it one of the richest documentary sources for medieval South India.',
     'It is one of three Great Living Chola Temples inscribed by UNESCO, with Gangaikondacholapuram and Darasuram nearby. All three are still in worship.'
   ],
@@ -4806,7 +4806,7 @@ const IN_GUIDE = {
 
 'TND-ooty': {
   intro: [
-    'Ooty — Udhagamandalam — was the summer capital of the Madras Presidency, at twenty-two hundred metres in the Nilgiris, and it is the most developed and most visited hill station in South India. In season the traffic is severe.',
+    'Ooty, Udhagamandalam, was the summer capital of the Madras Presidency, at twenty-two hundred metres in the Nilgiris, and it is the most developed and most visited hill station in South India. In season the traffic is severe.',
     'The reason to come anyway is the Nilgiri Mountain Railway, a metre-gauge rack-and-pinion line from Mettupalayam that climbs sixteen hundred metres in forty-six kilometres using a system found almost nowhere else, and which is a World Heritage site.',
     'The surrounding hills hold the Toda, an indigenous pastoralist community with barrel-vaulted houses and a buffalo-centred religion, and the shola-grassland ecosystem that is unique to these mountains.'
   ],
@@ -4824,14 +4824,14 @@ const IN_GUIDE = {
   ],
   when: 'October to June; April and May are peak season and extremely busy. December and January are cold and clear.',
   stay: 'Two or three nights, preferably based in Coonoor.',
-  move: 'Toy train from Mettupalayam, or road from Coimbatore, three hours. A permit system now caps vehicles entering the hills in peak season — check before driving.',
+  move: 'Toy train from Mettupalayam, or road from Coimbatore, three hours. A permit system now caps vehicles entering the hills in peak season: check before driving.',
   eat: 'Hill-station dining rooms, Nilgiri varkey biscuits, and good Badaga food if you can find it.'
 },
 
 'TND-kanyakumari': {
   intro: [
     'Kanyakumari is the southern tip of the Indian mainland, where the Bay of Bengal, the Arabian Sea and the Indian Ocean meet, and it is the only place in India where you can watch the sun rise and set over the sea from the same spot.',
-    'Two rocks offshore carry the Vivekananda Rock Memorial — he meditated here in 1892 before going to Chicago — and a forty-metre statue of the Tamil poet Thiruvalluvar, completed in 2000.',
+    'Two rocks offshore carry the Vivekananda Rock Memorial, he meditated here in 1892 before going to Chicago, and a forty-metre statue of the Tamil poet Thiruvalluvar, completed in 2000.',
     'The Kumari Amman temple on the shore is dedicated to a virgin goddess waiting for Shiva, and the three seas are said to be visible as three distinct colours at the confluence, which on a good day they more or less are.'
   ],
   see: [
@@ -4854,9 +4854,9 @@ const IN_GUIDE = {
 
 'TND-rameswaram': {
   intro: [
-    'Rameswaram is an island joined to the mainland by the Pamban bridge, and it is one of the four Char Dham and one of the twelve jyotirlingas — the only place that is both, which makes it unusually important.',
+    'Rameswaram is an island joined to the mainland by the Pamban bridge, and it is one of the four Char Dham and one of the twelve jyotirlingas: the only place that is both, which makes it unusually important.',
     'Rama is said to have built the bridge to Lanka from here, and the chain of shoals running towards Sri Lanka is still called Rama’s Bridge. Pilgrims bathe in twenty-two wells inside the Ramanathaswamy temple, each said to have a different water.',
-    'The temple has the longest corridor of any in India — over twelve hundred metres of pillared passage, with every pillar carved.'
+    'The temple has the longest corridor of any in India: over twelve hundred metres of pillared passage, with every pillar carved.'
   ],
   see: [
     { n: 'Ramanathaswamy Temple',
@@ -4878,7 +4878,7 @@ const IN_GUIDE = {
 
 'TND-chennai': {
   intro: [
-    'Madras was the first English settlement in India, founded in 1639 around Fort St George, and the fort is still there with the government working inside it and St Mary’s — the oldest Anglican church east of Suez — in the middle.',
+    'Madras was the first English settlement in India, founded in 1639 around Fort St George, and the fort is still there with the government working inside it and St Mary’s, the oldest Anglican church east of Suez, in the middle.',
     'The city is the home of Carnatic music and Bharatanatyam, and during the December music season several thousand concerts are held across the city in halls and sabhas, many of them free. It is the largest cultural festival of its kind anywhere.',
     'Marina Beach is the second-longest urban beach in the world, Mylapore holds the Kapaleeshwarar temple and the old city around it, and the food is the best argument for the place.'
   ],
@@ -4892,7 +4892,7 @@ const IN_GUIDE = {
     { n: 'Government Museum, Egmore',
       d: 'The bronze gallery holds the finest collection of Chola bronzes in the world. Unmissable.' },
     { n: 'San Thome and Santhome Basilica',
-      d: 'Built over what is claimed as the tomb of the apostle Thomas — one of only three churches anywhere built over an apostle’s grave.' },
+      d: 'Built over what is claimed as the tomb of the apostle Thomas: one of only three churches anywhere built over an apostle’s grave.' },
     { n: 'Dakshinachitra',
       d: 'On the way to Mamallapuram, a heritage village of relocated South Indian houses. Excellent.' }
   ],
@@ -4906,7 +4906,7 @@ const IN_GUIDE = {
   intro: [
     'Kodaikanal was founded by American missionaries in 1845 as a refuge from the plains, and it sits at about two thousand one hundred metres in the Palani hills around a star-shaped artificial lake.',
     'It is greener and quieter than Ooty, with shola forest, cliffs on the southern edge dropping two thousand metres to the plain, and a good deal of walking.',
-    'The Kurinji shrub flowers here once every twelve years, turning the hillsides blue — the last mass flowering was in 2018.'
+    'The Kurinji shrub flowers here once every twelve years, turning the hillsides blue: the last mass flowering was in 2018.'
   ],
   see: [
     { n: 'Coaker’s Walk',
@@ -4930,9 +4930,9 @@ const IN_GUIDE = {
 
 'TND-chettinad': {
   intro: [
-    'Chettinad is a region of some seventy-odd villages in Sivaganga and Pudukkottai districts, and it was home to the Nattukottai Chettiars — a banking and trading community who financed much of Burma, Ceylon and Malaya in the nineteenth century and brought the money home.',
+    'Chettinad is a region of some seventy-odd villages in Sivaganga and Pudukkottai districts, and it was home to the Nattukottai Chettiars: a banking and trading community who financed much of Burma, Ceylon and Malaya in the nineteenth century and brought the money home.',
     'They built mansions of a particular kind: enormous, inward-facing, around a series of courtyards, with Burmese teak, Italian marble, Belgian glass, Athangudi tiles made locally, and English cast iron. Many have thirty or forty rooms and are now occupied by a caretaker.',
-    'The cuisine is the other inheritance — the spiciest and most complex in Tamil Nadu, with a range of ground masalas that reflects the trading routes.'
+    'The cuisine is the other inheritance: the spiciest and most complex in Tamil Nadu, with a range of ground masalas that reflects the trading routes.'
   ],
   see: [
     { n: 'Kanadukathan',
@@ -4954,7 +4954,7 @@ const IN_GUIDE = {
 
 'TND-kumbakonam': {
   intro: [
-    'Kumbakonam is a temple town in the Kaveri delta with something approaching two hundred temples in and around it, and it is the best base for the Chola heartland — Darasuram, Gangaikondacholapuram, Swamimalai and Thanjavur are all within an hour.',
+    'Kumbakonam is a temple town in the Kaveri delta with something approaching two hundred temples in and around it, and it is the best base for the Chola heartland: Darasuram, Gangaikondacholapuram, Swamimalai and Thanjavur are all within an hour.',
     'The Mahamaham tank in the centre fills from a dozen wells and draws a mass bathing every twelve years, when several million people come.',
     'Swamimalai nearby is where Chola bronzes are still cast by the lost-wax method in workshops that have done it for generations, and they will let you watch.'
   ],
@@ -4978,7 +4978,7 @@ const IN_GUIDE = {
 
 'TND-chidambaram': {
   intro: [
-    'The Nataraja temple at Chidambaram is the home of Shiva as the cosmic dancer, and it is one of the five elemental temples, representing space. The sanctum contains a Chidambara Rahasyam — the secret of Chidambaram — which is an empty space behind a curtain, representing the formless.',
+    'The Nataraja temple at Chidambaram is the home of Shiva as the cosmic dancer, and it is one of the five elemental temples, representing space. The sanctum contains a Chidambara Rahasyam, the secret of Chidambaram, which is an empty space behind a curtain, representing the formless.',
     'It is also unique in being administered not by the state but by the Dikshitars, a hereditary community of around three hundred families who have run it for centuries and who conduct the rituals themselves.',
     'The eastern gopuram carries all hundred and eight poses of Bharatanatyam carved in stone, which makes the temple the reference text for the form.'
   ],
@@ -5003,7 +5003,7 @@ const IN_GUIDE = {
 'TND-trichy': {
   intro: [
     'Tiruchirappalli is built around a granite outcrop with a rock fort on it, and the Ucchi Pillayar temple at the top is reached by four hundred and thirty-seven steps cut into the rock.',
-    'The real monument is across the Kaveri at Srirangam: the Ranganathaswamy temple, the largest functioning Hindu temple complex in the world, with twenty-one gopurams and seven concentric walled enclosures, the outer three of which contain a living town — shops, houses, streets — inside the temple.',
+    'The real monument is across the Kaveri at Srirangam: the Ranganathaswamy temple, the largest functioning Hindu temple complex in the world, with twenty-one gopurams and seven concentric walled enclosures, the outer three of which contain a living town (shops, houses, streets) inside the temple.',
     'It is also one of the oldest continuously inhabited cities in Tamil Nadu and was a Chola and later Nayak stronghold.'
   ],
   see: [
@@ -5026,7 +5026,7 @@ const IN_GUIDE = {
 
 'TND-coonoor': {
   intro: [
-    'Coonoor is the second of the Nilgiri hill stations, at about eighteen hundred metres, and it is the one to stay in — smaller, quieter and less built over than Ooty twenty kilometres up the hill.',
+    'Coonoor is the second of the Nilgiri hill stations, at about eighteen hundred metres, and it is the one to stay in: smaller, quieter and less built over than Ooty twenty kilometres up the hill.',
     'It is surrounded by tea, and the Highfield and other estates run tours and tastings. Nilgiri tea is fragrant and lighter than Assam and is worth understanding on its own terms.',
     'It also sits at the top of the steep rack section of the mountain railway, so the best part of that journey ends here.'
   ],
@@ -5072,9 +5072,9 @@ const IN_GUIDE = {
 
 'TND-mudumalai': {
   intro: [
-    'Mudumalai is the Tamil Nadu side of the Nilgiri Biosphere Reserve, adjoining Bandipur, Nagarhole and Wayanad, and it has the richest wildlife of any Tamil park — elephant, gaur, tiger, leopard, dhole and over two hundred and sixty bird species.',
+    'Mudumalai is the Tamil Nadu side of the Nilgiri Biosphere Reserve, adjoining Bandipur, Nagarhole and Wayanad, and it has the richest wildlife of any Tamil park: elephant, gaur, tiger, leopard, dhole and over two hundred and sixty bird species.',
     'The forest ranges from dry thorn to moist deciduous across a relatively short distance, which is why the species list is so long.',
-    'Theppakadu has an elephant camp where working elephants, many of them rescued or rehabilitated, are fed and bathed in public — the subject of the documentary The Elephant Whisperers.'
+    'Theppakadu has an elephant camp where working elephants, many of them rescued or rehabilitated, are fed and bathed in public: the subject of the documentary The Elephant Whisperers.'
   ],
   see: [
     { n: 'Forest department bus and jeep safaris',
@@ -5097,7 +5097,7 @@ const IN_GUIDE = {
 'TND-hogenakkal': {
   intro: [
     'Hogenakkal is where the Kaveri drops through a gorge of carbonatite rock into a series of falls and channels, and the name means smoking rocks in Kannada, for the spray.',
-    'The thing to do here is take a coracle — a circular basket boat of bamboo and plastic sheeting, paddled by one man who will spin it for you — through the channels and under the smaller falls.',
+    'The thing to do here is take a coracle: a circular basket boat of bamboo and plastic sheeting, paddled by one man who will spin it for you: through the channels and under the smaller falls.',
     'There are also oil massages administered on the rocks by men with coconut oil, which is a local institution, and a great deal of fried fish.'
   ],
   see: [
@@ -5141,7 +5141,7 @@ const IN_GUIDE = {
 
 'TND-gingee': {
   intro: [
-    'Gingee is three fortified granite hills joined by walls across the valleys between them, enclosing some seven square kilometres — Rajagiri, Krishnagiri and Chandrayandurg, with the main citadel on top of Rajagiri at a hundred and fifty metres above the plain.',
+    'Gingee is three fortified granite hills joined by walls across the valleys between them, enclosing some seven square kilometres: Rajagiri, Krishnagiri and Chandrayandurg, with the main citadel on top of Rajagiri at a hundred and fifty metres above the plain.',
     'It was Vijayanagara, then Maratha, then Mughal, then French and finally British, and Shivaji called it the most impregnable fortress in India. Nobody has repaired it much since, which is why it feels the way it does.',
     'The climb to the Rajagiri citadel takes an hour and involves crossing a drawbridge over a rock-cut chasm.'
   ],
@@ -5153,7 +5153,7 @@ const IN_GUIDE = {
     { n: 'Krishnagiri',
       d: 'The second hill, lower and quicker, with its own fortifications.' },
     { n: 'The chasm and drawbridge',
-      d: 'A natural cleft defended by a bridge — the point at which the fort becomes genuinely hard to take.' },
+      d: 'A natural cleft defended by a bridge: the point at which the fort becomes genuinely hard to take.' },
     { n: 'Thiruvannamalai',
       d: 'Forty kilometres away, with the Arunachaleswarar temple and the hill.' }
   ],
@@ -5165,13 +5165,13 @@ const IN_GUIDE = {
 
 'TND-velankanni': {
   intro: [
-    'Velankanni is a coastal town with a basilica dedicated to Our Lady of Good Health, and it is one of the most visited Christian pilgrimage sites in Asia — around twenty million people a year, of whom a large proportion are Hindu and Muslim.',
+    'Velankanni is a coastal town with a basilica dedicated to Our Lady of Good Health, and it is one of the most visited Christian pilgrimage sites in Asia: around twenty million people a year, of whom a large proportion are Hindu and Muslim.',
     'The devotion dates from sixteenth and seventeenth-century apparitions and a shipwreck survival, and the church has grown accordingly: a white Gothic basilica with a separate museum of offerings and a long approach lined with stalls.',
     'The 2004 tsunami struck during a service and killed several hundred people here. A memorial stands on the shore.'
   ],
   see: [
     { n: 'The Basilica',
-      d: 'Services in several languages through the day. The lower church and the museum of thanksgiving offerings — models of healed limbs, boats, houses — are the most striking part.' },
+      d: 'Services in several languages through the day. The lower church and the museum of thanksgiving offerings (models of healed limbs, boats, houses) are the most striking part.' },
     { n: 'The annual feast', t: 'late August to 8 September',
       d: 'An eleven-day festival drawing several million, with a chariot procession.' },
     { n: 'The beach and tsunami memorial',
@@ -5188,7 +5188,7 @@ const IN_GUIDE = {
 /* ===================== PUDUCHERRY ===================== */
 'PUD-puducherry': {
   intro: [
-    'Pondicherry was French from 1674 until 1954, and the French Quarter — called White Town — is a grid of streets behind a seafront promenade, with ochre and grey houses, bougainvillea over the walls, and street signs in French.',
+    'Pondicherry was French from 1674 until 1954, and the French Quarter, called White Town, is a grid of streets behind a seafront promenade, with ochre and grey houses, bougainvillea over the walls, and street signs in French.',
     'Across a canal is Tamil Town, which has its own architecture: houses with thinnai verandas and carved teak doors, and temples with gopurams. The two halves are quite different and the canal between them was the point.',
     'The Sri Aurobindo Ashram, founded in 1926, runs much of White Town and owns a good deal of the property, which is why it has not been redeveloped.'
   ],
@@ -5240,7 +5240,7 @@ const IN_GUIDE = {
 'APR-tirupati': {
   intro: [
     'The Venkateswara temple at Tirumala, on a hill above Tirupati, receives somewhere between fifty and a hundred thousand pilgrims a day and is the richest religious institution in the world, with an annual income in the hundreds of millions of dollars.',
-    'The deity is a form of Vishnu, and the offerings — gold, hair, cash — are enormous. Tonsuring is a common vow, so a significant part of the hill is given over to it, and the hair is auctioned internationally.',
+    'The deity is a form of Vishnu, and the offerings (gold, hair, cash) are enormous. Tonsuring is a common vow, so a significant part of the hill is given over to it, and the hair is auctioned internationally.',
     'The queue system is industrial: free darshan can mean twelve hours in holding halls, while paid and booked slots run faster. The laddu made in the temple kitchen has a geographical indication and is the single most produced sweet on earth.'
   ],
   see: [
@@ -5263,7 +5263,7 @@ const IN_GUIDE = {
 
 'APR-araku': {
   intro: [
-    'Araku is a valley in the Eastern Ghats at about nine hundred metres, three hours inland from Visakhapatnam, and the way to arrive is the train — a line with fifty-eight tunnels and eighty-four bridges that climbs through the hills and is one of the best rail journeys in India.',
+    'Araku is a valley in the Eastern Ghats at about nine hundred metres, three hours inland from Visakhapatnam, and the way to arrive is the train: a line with fifty-eight tunnels and eighty-four bridges that climbs through the hills and is one of the best rail journeys in India.',
     'The valley is Adivasi country, with coffee that has won international awards grown by tribal cooperatives, and weekly markets where communities come down to trade.',
     'Borra, on the way up, is a limestone cave system with chambers eighty metres below ground and formations lit in a somewhat lurid fashion.'
   ],
@@ -5281,13 +5281,13 @@ const IN_GUIDE = {
   ],
   when: 'October to March. Pleasant in the monsoon too; the valley turns green.',
   stay: 'Two nights.',
-  move: 'Train from Visakhapatnam is the point; road is three hours. Limited accommodation — book ahead.',
+  move: 'Train from Visakhapatnam is the point; road is three hours. Limited accommodation: book ahead.',
   eat: 'Bamboo chicken, which is the local speciality, cooked in a hollow bamboo over a fire.'
 },
 
 'APR-gandikota': {
   intro: [
-    'Gandikota is a fort on the edge of a gorge where the Penna river has cut three hundred metres down through quartzite, and the resulting view has earned it the label of the Grand Canyon of India — an exaggeration that is nonetheless understandable when you are standing on the edge.',
+    'Gandikota is a fort on the edge of a gorge where the Penna river has cut three hundred metres down through quartzite, and the resulting view has earned it the label of the Grand Canyon of India: an exaggeration that is nonetheless understandable when you are standing on the edge.',
     'The fort is thirteenth-century, extended by the Vijayanagara kings, and holds a granary, a mosque, the Madhavaraya temple with good carving, and a palace, all of it unrestored and essentially unvisited.',
     'There is no railing anywhere. People have fallen. Stand back from the edge.'
   ],
@@ -5311,7 +5311,7 @@ const IN_GUIDE = {
 
 'APR-visakhapatnam': {
   intro: [
-    'Visakhapatnam sits between the Eastern Ghats and the Bay of Bengal, which gives it hills coming down to beaches, and it is the largest city on the Andhra coast — a port, a naval base and a steel town.',
+    'Visakhapatnam sits between the Eastern Ghats and the Bay of Bengal, which gives it hills coming down to beaches, and it is the largest city on the Andhra coast: a port, a naval base and a steel town.',
     'The eastern naval command keeps a decommissioned submarine, INS Kurusura, on the beach as a museum, which you walk through, and it is the only submarine museum in India.',
     'Above the city at Simhachalam is an eleventh-century temple, and the Borra and Araku hills start an hour inland.'
   ],
@@ -5330,13 +5330,13 @@ const IN_GUIDE = {
   when: 'October to February. Cyclone season runs October to December on this coast.',
   stay: 'Two nights.',
   move: 'Airport and major railhead. Autos and app cabs.',
-  eat: 'Andhra food, which is the spiciest in India — Dharani and Venkateswara for thalis, and good coastal fish.'
+  eat: 'Andhra food, which is the spiciest in India: Dharani and Venkateswara for thalis, and good coastal fish.'
 },
 
 'APR-lepakshi': {
   intro: [
-    'The Veerabhadra temple at Lepakshi was built in the 1530s under Vijayanagara patronage, and it holds the best surviving Vijayanagara mural painting anywhere — ceilings covered in narrative panels in ochre, black and green, including a seven-metre depiction of Shiva and Parvati’s wedding.',
-    'The temple also has a hanging pillar that does not quite reach the floor — a cloth can be passed under it — and an unfinished kalyana mandapa whose carvers apparently stopped mid-chisel, with blocked-out figures beside finished ones.',
+    'The Veerabhadra temple at Lepakshi was built in the 1530s under Vijayanagara patronage, and it holds the best surviving Vijayanagara mural painting anywhere: ceilings covered in narrative panels in ochre, black and green, including a seven-metre depiction of Shiva and Parvati’s wedding.',
+    'The temple also has a hanging pillar that does not quite reach the floor, a cloth can be passed under it, and an unfinished kalyana mandapa whose carvers apparently stopped mid-chisel, with blocked-out figures beside finished ones.',
     'Outside is a monolithic Nandi, four and a half metres high and eight long, one of the largest in India, carved from a single boulder.'
   ],
   see: [
@@ -5359,7 +5359,7 @@ const IN_GUIDE = {
 
 'APR-srisailam': {
   intro: [
-    'Srisailam is a temple town on the Krishna in the Nallamala hills, and the Mallikarjuna temple there is both one of the twelve jyotirlingas and one of the eighteen shakti peethas — a combination that only two sites in India can claim.',
+    'Srisailam is a temple town on the Krishna in the Nallamala hills, and the Mallikarjuna temple there is both one of the twelve jyotirlingas and one of the eighteen shakti peethas: a combination that only two sites in India can claim.',
     'The surrounding Nagarjunasagar-Srisailam reserve is the largest tiger reserve in India by area, and the hills are home to the Chenchu, a hunter-gatherer community.',
     'The dam below the temple has flooded part of the gorge and created a reservoir with boat trips through steep forested banks.'
   ],
@@ -5406,7 +5406,7 @@ const IN_GUIDE = {
 /* ===================== TELANGANA ===================== */
 'TEL-golconda': {
   intro: [
-    'Golconda was the Qutb Shahi capital and the diamond market of the world — the Koh-i-Noor, the Hope, the Regent and the Darya-i-Noor all passed through here, cut and traded in the bazaar below the fort. The mines were in the Krishna valley; Golconda was where the stones were sold.',
+    'Golconda was the Qutb Shahi capital and the diamond market of the world: the Koh-i-Noor, the Hope, the Regent and the Darya-i-Noor all passed through here, cut and traded in the bazaar below the fort. The mines were in the Krishna valley; Golconda was where the stones were sold.',
     'The fort is a granite hill with four kilometres of outer wall and an acoustic system built into it: a clap at the entrance gate is audible at the top pavilion a kilometre away, which was the alarm.',
     'The Qutb Shahi tombs a short distance away hold seven of the sultans in domed granite and stucco mausolea in a landscaped park, recently and very well restored.'
   ],
@@ -5431,7 +5431,7 @@ const IN_GUIDE = {
 'TEL-ramappa': {
   intro: [
     'The Rudreshwara temple at Palampet, universally called the Ramappa temple after its sculptor, was completed in 1213 under the Kakatiyas and was inscribed by UNESCO in 2021. It is one of very few Indian temples named for its builder rather than its patron.',
-    'It is built of sandstone on a star-shaped platform with black basalt pillars and brackets so highly polished they reflect, and the bricks of the tower are light enough to float — a lime-and-sand composite whose recipe is not fully understood.',
+    'It is built of sandstone on a star-shaped platform with black basalt pillars and brackets so highly polished they reflect, and the bricks of the tower are light enough to float: a lime-and-sand composite whose recipe is not fully understood.',
     'The carving on the bracket figures is as fine as the Hoysala work at Belur, and there is almost never anybody there.'
   ],
   see: [
@@ -5454,7 +5454,7 @@ const IN_GUIDE = {
 
 'TEL-warangal': {
   intro: [
-    'Warangal was the Kakatiya capital until 1323, and what survives of it is a fort with four enormous freestanding stone gateways — the Kakatiya Kala Thoranam — standing in an empty field where the Swayambhu temple once was. The gateways are now the state emblem of Telangana.',
+    'Warangal was the Kakatiya capital until 1323, and what survives of it is a fort with four enormous freestanding stone gateways, the Kakatiya Kala Thoranam, standing in an empty field where the Swayambhu temple once was. The gateways are now the state emblem of Telangana.',
     'The Thousand Pillar Temple nearby, from 1163, is a star-shaped triple shrine with a detached mandapa that was dismantled and rebuilt stone by stone between 2004 and 2022.',
     'It is an easy pairing with Ramappa and makes a good day out of Hyderabad.'
   ],
@@ -5479,7 +5479,7 @@ const IN_GUIDE = {
 'TEL-bhadrachalam': {
   intro: [
     'Bhadrachalam is a temple town on the Godavari with a Rama temple of the seventeenth century, and the story attached to it is a good one: a local tax collector named Gopanna diverted state revenue to build it, was imprisoned by the Golconda sultan, and composed a body of Telugu devotional songs in prison that are still central to Carnatic music.',
-    'The Sri Rama Navami celebration here involves a symbolic marriage of Rama and Sita, attended by the state government, which sends pearls and silks on behalf of the people of Telangana — a practice inherited from the Nizams.',
+    'The Sri Rama Navami celebration here involves a symbolic marriage of Rama and Sita, attended by the state government, which sends pearls and silks on behalf of the people of Telangana: a practice inherited from the Nizams.',
     'The Godavari here is wide and the forest behind the town is Adivasi country.'
   ],
   see: [
@@ -5502,7 +5502,7 @@ const IN_GUIDE = {
 
 'TEL-medak': {
   intro: [
-    'Medak Cathedral was completed in 1924 by a Wesleyan Methodist mission, and it is one of the largest churches in Asia — it seats five thousand — built as famine relief work to give employment during a severe drought.',
+    'Medak Cathedral was completed in 1924 by a Wesleyan Methodist mission, and it is one of the largest churches in Asia, it seats five thousand, built as famine relief work to give employment during a severe drought.',
     'The stained glass was made in Britain to designs by Frank Salisbury and covers the nativity, crucifixion and ascension in three enormous windows. The mosaic floor tiles came from Italy.',
     'It stands in a small Telangana town with nothing else of the kind anywhere near it, which is the surprise.'
   ],
@@ -5544,14 +5544,14 @@ const IN_GUIDE = {
   when: 'October to February. Rath Yatra in June or July, when the town is at several times capacity.',
   stay: 'Two nights.',
   move: 'Puri has a railhead; Bhubaneswar airport is ninety minutes. Autos and cycle rickshaws.',
-  eat: 'Odia food — dalma, besara, chhena poda — and the mahaprasad if you can get it.'
+  eat: 'Odia food (dalma, besara, chhena poda) and the mahaprasad if you can get it.'
 },
 
 'ODI-bhubaneswar': {
   intro: [
     'Bhubaneswar had around seven hundred temples at its height and still has over a hundred, spanning the seventh to thirteenth centuries, which makes it the best place in India to watch a single architectural tradition develop over six hundred years.',
     'The Kalinga style has a particular shape: a curvilinear tower called a rekha deul over the sanctum, and a pyramidal roofed hall in front. The Lingaraja temple of about 1100 is the mature form; Parashurameshvara, four centuries earlier, is the early one.',
-    'Just outside the city is Dhauli, where Ashoka’s rock edict expressing remorse for the Kalinga war still stands — the closest thing to a conversion narrative in the ancient world.'
+    'Just outside the city is Dhauli, where Ashoka’s rock edict expressing remorse for the Kalinga war still stands: the closest thing to a conversion narrative in the ancient world.'
   ],
   see: [
     { n: 'Lingaraja Temple',
@@ -5575,13 +5575,13 @@ const IN_GUIDE = {
 
 'ODI-chilika': {
   intro: [
-    'Chilika is the largest brackish lagoon in Asia — over a thousand square kilometres in the monsoon, shrinking by half in summer — separated from the Bay of Bengal by a long sand bar with a single channel through it.',
+    'Chilika is the largest brackish lagoon in Asia (over a thousand square kilometres in the monsoon, shrinking by half in summer) separated from the Bay of Bengal by a long sand bar with a single channel through it.',
     'It holds the only known population of Irrawaddy dolphin in India, around a hundred and fifty animals, and in winter over a million migratory birds arrive from Siberia, the Caspian and Mongolia. Nalabana island in the middle is the core bird sanctuary.',
-    'A hundred and fifty thousand fishermen work the lagoon, and the ecology has been fought over — a new mouth cut in 2000 restored salinity and brought the fish back.'
+    'A hundred and fifty thousand fishermen work the lagoon, and the ecology has been fought over: a new mouth cut in 2000 restored salinity and brought the fish back.'
   ],
   see: [
     { n: 'Irrawaddy dolphin at Satapada',
-      d: 'Boats from Satapada towards the sea mouth. Insist your boatman keeps distance — harassment by boats is a real problem.' },
+      d: 'Boats from Satapada towards the sea mouth. Insist your boatman keeps distance: harassment by boats is a real problem.' },
     { n: 'Nalabana Island',
       d: 'From Barkul or Rambha, December to February. Flamingo, pelican, godwit and a great many duck.' },
     { n: 'Kalijai Temple',
@@ -5599,7 +5599,7 @@ const IN_GUIDE = {
 
 'ODI-simlipal': {
   intro: [
-    'Simlipal is a biosphere reserve of sal forest and grassland on a plateau in Mayurbhanj district, and it is the only place in the world where melanistic tigers — pseudo-melanistic, with broad merged stripes — occur as a significant proportion of the population, the result of genetic isolation.',
+    'Simlipal is a biosphere reserve of sal forest and grassland on a plateau in Mayurbhanj district, and it is the only place in the world where melanistic tigers (pseudo-melanistic, with broad merged stripes) occur as a significant proportion of the population, the result of genetic isolation.',
     'It also has around four hundred elephants, the largest population in eastern India, and two major waterfalls inside the park.',
     'Access is by permit with a limited number of vehicles a day, and there are forest rest houses deep inside that can be booked and that give you the forest to yourself.'
   ],
@@ -5618,12 +5618,12 @@ const IN_GUIDE = {
   when: 'November to mid-June; closed in the monsoon. Permits online or at the gates.',
   stay: 'Two or three nights, ideally inside.',
   move: 'Baripada is the base, with the nearest railhead; Bhubaneswar is six hours.',
-  eat: 'Rest house kitchens — carry your own provisions for the inside ones.'
+  eat: 'Rest house kitchens: carry your own provisions for the inside ones.'
 },
 
 'ODI-bhitarkanika': {
   intro: [
-    'Bhitarkanika is a mangrove forest in the Brahmani-Baitarani delta, and it holds the largest population of saltwater crocodile in India — over seventeen hundred animals, including individuals over six metres, among the largest recorded anywhere.',
+    'Bhitarkanika is a mangrove forest in the Brahmani-Baitarani delta, and it holds the largest population of saltwater crocodile in India: over seventeen hundred animals, including individuals over six metres, among the largest recorded anywhere.',
     'Gahirmatha beach on its seaward edge is the largest mass nesting site for olive ridley turtles in the world. Several hundred thousand females come ashore over a few nights in a phenomenon called arribada, which does not happen every year and cannot be predicted.',
     'The whole thing is navigated by boat through creeks under mangrove, which is a very different kind of wildlife viewing from a jeep.'
   ],
@@ -5647,7 +5647,7 @@ const IN_GUIDE = {
 
 'ODI-raghurajpur': {
   intro: [
-    'Raghurajpur is a village of about a hundred and twenty houses where every household is a working artist, and it has been designated a heritage crafts village. The tradition is pattachitra — painting on cloth stiffened with tamarind and chalk, in natural pigments, with a line of extraordinary fineness.',
+    'Raghurajpur is a village of about a hundred and twenty houses where every household is a working artist, and it has been designated a heritage crafts village. The tradition is pattachitra, painting on cloth stiffened with tamarind and chalk, in natural pigments, with a line of extraordinary fineness.',
     'The subjects are Jagannath, Krishna and the Ramayana, and the painters also produce the decorated images used when the Jagannath deities are being renewed at Puri, which gives the village a formal role in the temple cycle.',
     'It is also the birthplace of Kelucharan Mohapatra, who largely reconstructed Odissi dance in the twentieth century, and there is a gotipua dance school.'
   ],
@@ -5671,9 +5671,9 @@ const IN_GUIDE = {
 
 'ODI-udayagiri-khandagiri': {
   intro: [
-    'Udayagiri and Khandagiri are two low hills on the edge of Bhubaneswar, honeycombed with caves cut in the first and second centuries BC as residences for Jain ascetics — not temples, but cells, often with sloping floors to serve as pillows.',
+    'Udayagiri and Khandagiri are two low hills on the edge of Bhubaneswar, honeycombed with caves cut in the first and second centuries BC as residences for Jain ascetics, not temples, but cells, often with sloping floors to serve as pillows.',
     'The Hathigumpha inscription in Udayagiri is the key historical document for the Kalinga king Kharavela, recording his reign year by year, and it is one of the most important epigraphic sources for the period.',
-    'The Rani Gumpha is a two-storey cave with carved friezes of processions, hunts and dancers — some of the earliest narrative relief in India.'
+    'The Rani Gumpha is a two-storey cave with carved friezes of processions, hunts and dancers: some of the earliest narrative relief in India.'
   ],
   see: [
     { n: 'Rani Gumpha',
@@ -5719,7 +5719,7 @@ const IN_GUIDE = {
 
 'ODI-daringbadi': {
   intro: [
-    'Daringbadi is a small town at about a thousand metres in the Kandhamal hills, and it is the only place in Odisha where frost forms in winter — which has earned it the title of the Kashmir of Odisha, a considerable stretch.',
+    'Daringbadi is a small town at about a thousand metres in the Kandhamal hills, and it is the only place in Odisha where frost forms in winter, which has earned it the title of the Kashmir of Odisha, a considerable stretch.',
     'It sits among pine plantations, coffee and pepper, in a district that is predominantly Kandha Adivasi, and it sees almost no visitors outside the Odia weekend crowd.',
     'The surrounding hills have waterfalls, a few viewpoints and not much else, which is most of the appeal.'
   ],
@@ -5742,7 +5742,7 @@ const IN_GUIDE = {
 /* ===================== WEST BENGAL ===================== */
 'WBG-sundarbans': {
   intro: [
-    'The Sundarbans is the largest mangrove forest on earth, straddling the India–Bangladesh border at the mouth of the Ganges, and the Indian portion is a tiger reserve. The tigers here swim between islands, are the only population living in mangrove, and kill a significant number of people each year — honey collectors and crab fishers, mostly.',
+    'The Sundarbans is the largest mangrove forest on earth, straddling the India–Bangladesh border at the mouth of the Ganges, and the Indian portion is a tiger reserve. The tigers here swim between islands, are the only population living in mangrove, and kill a significant number of people each year: honey collectors and crab fishers, mostly.',
     'You see it entirely by boat, moving through creeks on the tide. Tiger sightings are rare and most visitors see pugmarks on mud banks instead, along with estuarine crocodile, water monitor, spotted deer and a great many kingfishers.',
     'The forest is also the frontline of sea-level rise: islands have gone under within living memory and the embankments are repaired constantly.'
   ],
@@ -5761,13 +5761,13 @@ const IN_GUIDE = {
   when: 'November to February is most comfortable; March to May gives better tiger chances. Avoid the monsoon.',
   stay: 'Two or three nights on a boat or in a lodge at Pakhiralay.',
   move: 'Godkhali is the jetty, around three hours from Kolkata, then boat. Permits are handled by operators.',
-  eat: 'Boat kitchens — Bengali fish, crab and prawn, cooked onboard and generally excellent.'
+  eat: 'Boat kitchens: Bengali fish, crab and prawn, cooked onboard and generally excellent.'
 },
 
 'WBG-santiniketan': {
   intro: [
     'Rabindranath Tagore founded a school here in 1901 and Visva-Bharati University in 1921, on the principle that teaching should happen outdoors under trees, which it still does in parts of the campus.',
-    'It became the centre of a distinct artistic movement — Nandalal Bose, Ramkinkar Baij, Benode Behari Mukherjee — and the Kala Bhavana art school and the murals and sculptures scattered across the campus are the reason to come. It was inscribed by UNESCO in 2023.',
+    'It became the centre of a distinct artistic movement (Nandalal Bose, Ramkinkar Baij, Benode Behari Mukherjee) and the Kala Bhavana art school and the murals and sculptures scattered across the campus are the reason to come. It was inscribed by UNESCO in 2023.',
     'The Poush Mela in December and the Basanta Utsav at Holi are the two great occasions, the latter being the Santiniketan version of Holi with music and dance rather than a free-for-all.'
   ],
   see: [
@@ -5790,8 +5790,8 @@ const IN_GUIDE = {
 
 'WBG-kalimpong': {
   intro: [
-    'Kalimpong sits at about twelve hundred metres on a ridge above the Teesta, and it was the trading town for the wool route from Tibet — mule caravans came over the Jelep La into Kalimpong until the border closed in 1962.',
-    'It is lower, warmer and much quieter than Darjeeling, with a strong Nepali, Lepcha and Bhutia mix, and a long nursery industry — orchids and cacti grown commercially since the nineteenth century.',
+    'Kalimpong sits at about twelve hundred metres on a ridge above the Teesta, and it was the trading town for the wool route from Tibet: mule caravans came over the Jelep La into Kalimpong until the border closed in 1962.',
+    'It is lower, warmer and much quieter than Darjeeling, with a strong Nepali, Lepcha and Bhutia mix, and a long nursery industry: orchids and cacti grown commercially since the nineteenth century.',
     'The Zang Dhok Palri Phodang monastery holds Tibetan manuscripts brought from Lhasa in 1959, and the Dr Graham’s Homes campus above the town is a piece of Scottish mission history.'
   ],
   see: [
@@ -5809,12 +5809,12 @@ const IN_GUIDE = {
   when: 'March to May and October to December. The monsoon brings landslides and road closures.',
   stay: 'Two nights.',
   move: 'Bagdogra airport and New Jalpaiguri station are both around three hours. Shared jeeps from Siliguri and Darjeeling.',
-  eat: 'Nepali and Tibetan — momos, thukpa, gundruk — and good local cheese, a mission-era legacy.'
+  eat: 'Nepali and Tibetan (momos, thukpa, gundruk) and good local cheese, a mission-era legacy.'
 },
 
 'WBG-bishnupur': {
   intro: [
-    'Bishnupur was the capital of the Malla kings, and between the sixteenth and eighteenth centuries they built temples there out of laterite and brick — because there is no stone in this part of Bengal — covered in terracotta relief panels.',
+    'Bishnupur was the capital of the Malla kings, and between the sixteenth and eighteenth centuries they built temples there out of laterite and brick, because there is no stone in this part of Bengal, covered in terracotta relief panels.',
     'The style is specific to Bengal: curved cornices derived from thatched huts, and walls tiled with terracotta plaques of the Ramayana, the Mahabharata and Krishna’s life, often with Mughal soldiers and Portuguese ships worked in.',
     'The town is also the home of the Bishnupur gharana of Hindustani music, and of Baluchari silk saris with narrative panels woven into the pallu.'
   ],
@@ -5822,7 +5822,7 @@ const IN_GUIDE = {
     { n: 'Rasmancha',
       d: 'A 1600 brick structure on a laterite plinth with a pyramidal tower, where all the town’s deities were once brought for a festival.' },
     { n: 'Shyam Rai and Jor Bangla',
-      d: 'The finest terracotta work — Jor Bangla is two hut forms joined under one tower, with panels covering every surface.' },
+      d: 'The finest terracotta work: Jor Bangla is two hut forms joined under one tower, with panels covering every surface.' },
     { n: 'Madan Mohan Temple',
       d: 'Ekratna style, with particularly good Ramayana panels.' },
     { n: 'Dalmadal cannon',
@@ -5839,7 +5839,7 @@ const IN_GUIDE = {
 'WBG-sandakphu': {
   intro: [
     'Sandakphu at three thousand six hundred and thirty-six metres is the highest point in West Bengal, on the Singalila ridge along the Nepal border, and from the top you can see four of the five highest mountains on earth: Everest, Kanchenjunga, Lhotse and Makalu.',
-    'Kanchenjunga from here appears as the Sleeping Buddha — a long profile of peaks that reads unmistakably as a reclining figure once you see it.',
+    'Kanchenjunga from here appears as the Sleeping Buddha: a long profile of peaks that reads unmistakably as a reclining figure once you see it.',
     'The classic approach is a four to five day trek from Manebhanjan through Singalila National Park, staying in trekkers’ huts and teahouses, with the trail crossing in and out of Nepal. There is also a jeep road, driven by vintage Land Rovers from the 1950s, which is an experience of its own.'
   ],
   see: [
@@ -5857,12 +5857,12 @@ const IN_GUIDE = {
   when: 'April and May for rhododendron, October to December for the clearest mountain views. Snow from late December.',
   stay: 'Five to six days including travel.',
   move: 'Manebhanjan is two hours from Darjeeling. Permits at Manebhanjan; guides are compulsory in the park.',
-  eat: 'Teahouse and trekkers’ hut food — dal bhat, thukpa, eggs. Carry some of your own.'
+  eat: 'Teahouse and trekkers’ hut food: dal bhat, thukpa, eggs. Carry some of your own.'
 },
 
 'WBG-dooars': {
   intro: [
-    'The Dooars are the floodplain between the Himalayan foothills and the Bengal plain, cut by rivers coming off the hills, and the name means doors — these are the gateways into Bhutan.',
+    'The Dooars are the floodplain between the Himalayan foothills and the Bengal plain, cut by rivers coming off the hills, and the name means doors: these are the gateways into Bhutan.',
     'The landscape is tea gardens alternating with riverine forest, and it holds the one-horned rhinoceros at Jaldapara and Gorumara, elephant herds, gaur and the best lowland birding in eastern India.',
     'It is unfashionable and quiet, with forest bungalows and tea bungalows to stay in, and it gets a fraction of Assam’s wildlife traffic for a comparable experience.'
   ],
@@ -5887,7 +5887,7 @@ const IN_GUIDE = {
 'WBG-murshidabad': {
   intro: [
     'Murshidabad was the capital of Bengal under the Nawabs, and in 1757 it was, by Clive’s own estimate, as extensive and as rich as London. The battle of Plassey that year, fought twenty miles away, ended that and began British rule in India.',
-    'The Hazarduari Palace, built in 1837 in Italianate style with a thousand doors — several hundred of them false, to confuse assassins — is now a museum with the Nawabs’ arms, paintings and a mirror said to show you to others without showing them to you.',
+    'The Hazarduari Palace, built in 1837 in Italianate style with a thousand doors (several hundred of them false, to confuse assassins) is now a museum with the Nawabs’ arms, paintings and a mirror said to show you to others without showing them to you.',
     'The town is quiet, spread along the Bhagirathi, and almost nobody comes.'
   ],
   see: [
@@ -5905,7 +5905,7 @@ const IN_GUIDE = {
   when: 'October to February.',
   stay: 'Two nights.',
   move: 'Berhampore Court or Murshidabad stations, four to five hours from Kolkata. Toto autos and boats locally.',
-  eat: 'Bengali and Murshidabadi — the local biryani and chhanabora.'
+  eat: 'Bengali and Murshidabadi: the local biryani and chhanabora.'
 },
 
 'WBG-mirik': {
@@ -5934,7 +5934,7 @@ const IN_GUIDE = {
 
 'WBG-digha': {
   intro: [
-    'Digha is the beach Kolkata goes to — a shallow, gently shelving coast on the Bay of Bengal about four hours from the city, developed since the 1950s and now thoroughly built up.',
+    'Digha is the beach Kolkata goes to: a shallow, gently shelving coast on the Bay of Bengal about four hours from the city, developed since the 1950s and now thoroughly built up.',
     'It is not beautiful. The sea is brown with silt from the Hooghly, the beach has been eroding for decades, and the promenade is a line of hotels and food stalls. What it is, is accessible, cheap and cheerful, and on a Bengali holiday weekend it is the most Bengali place imaginable.',
     'New Digha and Shankarpur a few kilometres along are quieter, and Mandarmani further on has the long empty stretch.'
   ],
@@ -5960,7 +5960,7 @@ const IN_GUIDE = {
 'SIK-gangtok': {
   intro: [
     'Gangtok sits on a ridge at seventeen hundred metres with Kanchenjunga visible to the northwest on a clear morning, and it is the capital of what was an independent Buddhist kingdom until it voted to join India in 1975.',
-    'The town is built in terraces up a steep slope, with MG Marg — a pedestrian, smoke-free, litter-free boulevard — at the centre, which is unusually civilised for an Indian city of this size.',
+    'The town is built in terraces up a steep slope, with MG Marg (a pedestrian, smoke-free, litter-free boulevard) at the centre, which is unusually civilised for an Indian city of this size.',
     'It is the base for everything in Sikkim, and the place where the permits for North Sikkim, Tsomgo and Nathu La are arranged.'
   ],
   see: [
@@ -5978,12 +5978,12 @@ const IN_GUIDE = {
   when: 'March to May and October to December. The monsoon is heavy with landslides.',
   stay: 'Two or three nights.',
   move: 'Bagdogra airport is four hours; Pakyong airport is nearby but flights are weather-dependent. Shared jeeps from Siliguri. Permits arranged here.',
-  eat: 'Sikkimese and Nepali — phagshapa, gundruk, momos, and chhurpi. Try the millet beer, tongba, drunk hot through a bamboo straw.'
+  eat: 'Sikkimese and Nepali: phagshapa, gundruk, momos, and chhurpi. Try the millet beer, tongba, drunk hot through a bamboo straw.'
 },
 
 'SIK-yumthang': {
   intro: [
-    'Lachung is a village at twenty-seven hundred metres in North Sikkim, and the Yumthang valley above it at three thousand five hundred and sixty-four metres is called the valley of flowers — a flat grazing meadow on a river between snow peaks, which fills with primula and rhododendron in April and May.',
+    'Lachung is a village at twenty-seven hundred metres in North Sikkim, and the Yumthang valley above it at three thousand five hundred and sixty-four metres is called the valley of flowers: a flat grazing meadow on a river between snow peaks, which fills with primula and rhododendron in April and May.',
     'Beyond Yumthang the road climbs to Zero Point at just over four thousand five hundred metres, where it simply stops. There is a hot spring on the valley floor and yaks grazing.',
     'It is in a restricted area and needs a permit arranged in Gangtok, which means a registered operator and a shared vehicle. The road is poor and prone to closure.'
   ],
@@ -6008,7 +6008,7 @@ const IN_GUIDE = {
 'SIK-gurudongmar': {
   intro: [
     'Gurudongmar is a lake at five thousand four hundred and thirty metres in North Sikkim, a few kilometres from the Tibetan border, and it is one of the highest lakes in the world that can be reached by road.',
-    'It is sacred to both Buddhists and Sikhs — Guru Padmasambhava and Guru Nanak are both said to have stopped here — and one portion of the lake is said never to freeze, because the Guru touched it so that herders would have water in winter.',
+    'It is sacred to both Buddhists and Sikhs, Guru Padmasambhava and Guru Nanak are both said to have stopped here, and one portion of the lake is said never to freeze, because the Guru touched it so that herders would have water in winter.',
     'At this altitude the air has roughly half the oxygen of sea level. Visitors are allowed about twenty minutes and should take that limit seriously; people do get altitude sickness here, sometimes badly.'
   ],
   see: [
@@ -6053,7 +6053,7 @@ const IN_GUIDE = {
 
 'SIK-yuksom': {
   intro: [
-    'Yuksom was the first capital of Sikkim, where in 1642 three lamas consecrated the first Chogyal — the name means the meeting place of three lamas, and the stone throne they used is still there under a pine.',
+    'Yuksom was the first capital of Sikkim, where in 1642 three lamas consecrated the first Chogyal: the name means the meeting place of three lamas, and the stone throne they used is still there under a pine.',
     'It is a quiet village at eighteen hundred metres and the trailhead for the Goecha La trek, the classic Sikkim route to the foot of Kanchenjunga, which takes eight to ten days.',
     'Dubdi Monastery above the village, founded in 1701, is the oldest in Sikkim and is reached by a steep forty-minute walk through forest.'
   ],
@@ -6123,7 +6123,7 @@ const IN_GUIDE = {
 
 'SIK-khangchendzonga-np': {
   intro: [
-    'Khangchendzonga National Park covers a quarter of Sikkim and was inscribed by UNESCO in 2016 as a mixed site — for its ecology and for the sacred geography the Lepcha and Bhutia attach to the mountain, which is why nobody is permitted to climb to the true summit from the Indian side.',
+    'Khangchendzonga National Park covers a quarter of Sikkim and was inscribed by UNESCO in 2016 as a mixed site, for its ecology and for the sacred geography the Lepcha and Bhutia attach to the mountain, which is why nobody is permitted to climb to the true summit from the Indian side.',
     'It ranges from under two thousand metres to the eight thousand five hundred and eighty-six of Kanchenjunga itself, the third-highest mountain on earth, and holds snow leopard, red panda, Himalayan black bear and blue sheep.',
     'Access is by trek with permits and a registered guide. The Goecha La route from Yuksom is the standard way in.'
   ],
@@ -6148,7 +6148,7 @@ const IN_GUIDE = {
 /* ===================== ASSAM ===================== */
 'ASM-majuli': {
   intro: [
-    'Majuli is a river island in the Brahmaputra and is usually described as the largest in the world, though that is now arguable — it has lost over half its area to erosion since the early twentieth century and loses more every flood season.',
+    'Majuli is a river island in the Brahmaputra and is usually described as the largest in the world, though that is now arguable: it has lost over half its area to erosion since the early twentieth century and loses more every flood season.',
     'It is the centre of the Vaishnavite satra tradition founded by Srimanta Sankardeva in the sixteenth century: monastic institutions where monks practise music, dance, mask-making and manuscript painting, and which function as the cultural spine of Assam.',
     'The Mising, Deori and Sonowal Kachari communities live on the island in stilt houses, and the whole place moves at the speed of the ferry, which is the only way in.'
   ],
@@ -6158,7 +6158,7 @@ const IN_GUIDE = {
     { n: 'Samaguri Satra mask-making',
       d: 'Bamboo, cloth and cow dung masks for the bhaona plays, some large enough to wear as a full body. The family here has done it for generations.' },
     { n: 'Raas Mahotsav', t: 'November',
-      d: 'Several days of bhaona — devotional theatre — performed across the satras. The island’s great event.' },
+      d: 'Several days of bhaona, devotional theatre, performed across the satras. The island’s great event.' },
     { n: 'Mising villages',
       d: 'Stilt houses, handloom weaving and rice beer. Homestays in several.' },
     { n: 'The ferry crossing',
@@ -6169,13 +6169,13 @@ const IN_GUIDE = {
   when: 'October to March. The island floods in the monsoon and parts become unreachable.',
   stay: 'Two or three nights in a bamboo cottage or homestay.',
   move: 'Ferry from Nimati Ghat, Jorhat. Jorhat has an airport and a station. Bicycles and scooters on the island.',
-  eat: 'Assamese and Mising food — fish tenga, bamboo shoot, pork with bamboo, and apong rice beer.'
+  eat: 'Assamese and Mising food: fish tenga, bamboo shoot, pork with bamboo, and apong rice beer.'
 },
 
 'ASM-guwahati': {
   intro: [
     'Guwahati is the gateway to the northeast and the only large city in the region, on the south bank of the Brahmaputra where the river narrows between hills.',
-    'The Kamakhya temple on Nilachal hill is one of the most important shakti peethas and a major centre of tantric practice — the deity is a yoni-shaped stone kept wet by a spring, and the Ambubachi mela in June, marking the goddess’s menstruation, closes the temple for three days and draws hundreds of thousands of pilgrims and sadhus.',
+    'The Kamakhya temple on Nilachal hill is one of the most important shakti peethas and a major centre of tantric practice: the deity is a yoni-shaped stone kept wet by a spring, and the Ambubachi mela in June, marking the goddess’s menstruation, closes the temple for three days and draws hundreds of thousands of pilgrims and sadhus.',
     'Umananda, on a small island in the middle of the river, is reached by ferry and holds a population of the endangered golden langur.'
   ],
   see: [
@@ -6188,12 +6188,12 @@ const IN_GUIDE = {
     { n: 'Assam State Museum',
       d: 'Good on Ahom and pre-Ahom sculpture and on the region’s tribal material culture.' },
     { n: 'Pobitora',
-      d: 'Fifty kilometres out, with the highest density of one-horned rhino anywhere — a good half-day if Kaziranga is not on the plan.' }
+      d: 'Fifty kilometres out, with the highest density of one-horned rhino anywhere: a good half-day if Kaziranga is not on the plan.' }
   ],
   when: 'October to March. Ambubachi in June if you want the tantric festival.',
   stay: 'Two nights.',
   move: 'Airport with flights across India, major railhead. The city is spread out; use app cabs.',
-  eat: 'Assamese thalis at Khorikaa and Paradise — fish tenga, khar, pitika, and duck with ash gourd.'
+  eat: 'Assamese thalis at Khorikaa and Paradise: fish tenga, khar, pitika, and duck with ash gourd.'
 },
 
 'ASM-manas': {
@@ -6222,7 +6222,7 @@ const IN_GUIDE = {
 
 'ASM-sivasagar': {
   intro: [
-    'Sivasagar was the capital of the Ahom kingdom, which ruled upper Assam for six hundred years from 1228 and repelled seventeen Mughal invasions — the only major Indian power the Mughals never subdued.',
+    'Sivasagar was the capital of the Ahom kingdom, which ruled upper Assam for six hundred years from 1228 and repelled seventeen Mughal invasions: the only major Indian power the Mughals never subdued.',
     'What survives is a group of brick monuments around a large tank: the Talatal Ghar, a seven-storey palace of which four are underground with tunnels running out of it; the Rang Ghar, a two-storey amphitheatre from the 1740s that is among the oldest surviving pavilions of its kind in Asia; and the Ahom royal tombs, pyramidal brick mounds called maidams at Charaideo.',
     'The whole thing is almost entirely unvisited despite being one of the more distinctive architectural traditions in India.'
   ],
@@ -6246,7 +6246,7 @@ const IN_GUIDE = {
 
 'ASM-tezpur': {
   intro: [
-    'Tezpur is on the north bank of the Brahmaputra and claims to be the oldest town in Assam, with sculpture fragments from the sixth to tenth centuries scattered through it — door frames, panels and a stone ring at Da-Parbatia that is the finest Gupta-period carving in the northeast.',
+    'Tezpur is on the north bank of the Brahmaputra and claims to be the oldest town in Assam, with sculpture fragments from the sixth to tenth centuries scattered through it: door frames, panels and a stone ring at Da-Parbatia that is the finest Gupta-period carving in the northeast.',
     'The name means town of blood, from a mythological battle, and the town has a pleasant park, a hill with a view over the river, and a general air of nothing very much happening.',
     'It is the usual overnight between Guwahati and Arunachal or Nameri, and the gateway to Tawang.'
   ],
@@ -6270,7 +6270,7 @@ const IN_GUIDE = {
 
 'ASM-dibru-saikhowa': {
   intro: [
-    'Dibru-Saikhowa is a biosphere reserve at the confluence of the Brahmaputra and the Lohit in far eastern Assam — mostly swamp forest, wet grassland and sandbars, and almost entirely surrounded by water.',
+    'Dibru-Saikhowa is a biosphere reserve at the confluence of the Brahmaputra and the Lohit in far eastern Assam: mostly swamp forest, wet grassland and sandbars, and almost entirely surrounded by water.',
     'Its distinction is a population of feral horses, descended from animals abandoned by the army after the Second World War, which now live wild on the grasslands and are found nowhere else in India.',
     'It is also one of the best birding sites in the country, with the white-winged wood duck, Bengal florican and a long list of grassland specialists, and the Brahmaputra here holds Gangetic dolphin.'
   ],
@@ -6295,7 +6295,7 @@ const IN_GUIDE = {
 /* ===================== MEGHALAYA ===================== */
 'MEG-cherrapunji': {
   intro: [
-    'Sohra, which the British called Cherrapunji, sits on a plateau edge at about fourteen hundred metres above the Bangladesh plain, and it holds the world records for the most rainfall in a month and in a year — around twenty-six thousand millimetres in 1861.',
+    'Sohra, which the British called Cherrapunji, sits on a plateau edge at about fourteen hundred metres above the Bangladesh plain, and it holds the world records for the most rainfall in a month and in a year: around twenty-six thousand millimetres in 1861.',
     'That water falls off the escarpment in a series of very tall waterfalls and then disappears into limestone, which has produced some of the longest cave systems in the subcontinent.',
     'The paradox is that Sohra has a water shortage in the dry season: the rain arrives all at once, runs off bare rock stripped by centuries of grazing and burning, and is gone.'
   ],
@@ -6314,12 +6314,12 @@ const IN_GUIDE = {
   when: 'September to May. The monsoon from June is extraordinary and makes everything difficult; October gives full falls with workable weather.',
   stay: 'Two nights.',
   move: 'Fifty-four kilometres from Shillong, two hours. Taxis and shared vehicles.',
-  eat: 'Khasi food — jadoh, dohneiiong, and tungrymbai — at small local places. Orange Roots in Shillong for vegetarian.'
+  eat: 'Khasi food (jadoh, dohneiiong, and tungrymbai) at small local places. Orange Roots in Shillong for vegetarian.'
 },
 
 'MEG-nongriat': {
   intro: [
-    'Nongriat is a Khasi village at the bottom of a gorge below Sohra, reached by around three thousand steps down, and it holds the double-decker living root bridge — two tiers of ficus elastica roots trained across a stream over several generations.',
+    'Nongriat is a Khasi village at the bottom of a gorge below Sohra, reached by around three thousand steps down, and it holds the double-decker living root bridge: two tiers of ficus elastica roots trained across a stream over several generations.',
     'The bridges are grown, not built. Khasi families guide aerial roots of the rubber fig across a stream using bamboo scaffolding and hollowed betel trunks, and the structure takes fifteen to thirty years to become usable and then strengthens for a century or more.',
     'There are dozens across the state. The double-decker is the famous one; Mawlynnong and Riwai have easier ones, and Rangthylliang and Nongbareh have longer and less visited examples.'
   ],
@@ -6338,13 +6338,13 @@ const IN_GUIDE = {
   when: 'October to April. The monsoon makes the steps genuinely dangerous and the river unfordable.',
   stay: 'One night in the village. Carry cash; there is nothing down there.',
   move: 'Tyrna is the trailhead, twenty minutes from Sohra by taxi. Then on foot only. Porters available for bags.',
-  eat: 'Homestay kitchens — rice, dal, eggs and whatever is available.'
+  eat: 'Homestay kitchens: rice, dal, eggs and whatever is available.'
 },
 
 'MEG-shillong': {
   intro: [
     'Shillong sits at fifteen hundred metres and was the capital of undivided Assam, which gave it a substantial British presence and the nickname Scotland of the East, mostly for the pine and the drizzle.',
-    'It is a Khasi city — matrilineal, Christian, and with the best live music scene in India. The rock and blues tradition here is serious, there are more guitar shops per head than anywhere else in the country, and gospel choirs are genuinely good.',
+    'It is a Khasi city: matrilineal, Christian, and with the best live music scene in India. The rock and blues tradition here is serious, there are more guitar shops per head than anywhere else in the country, and gospel choirs are genuinely good.',
     'Ward’s Lake and the Don Bosco Museum are the sights; the markets and the music are the reason to stay.'
   ],
   see: [
@@ -6364,12 +6364,12 @@ const IN_GUIDE = {
   when: 'September to May. The Shillong Cherry Blossom Festival is in November; Wangala and Nongkrem in the autumn.',
   stay: 'Two or three nights.',
   move: 'Three hours from Guwahati by shared taxi, or a helicopter service. Umroi airport has limited flights.',
-  eat: 'Khasi food at Trattoria in Police Bazaar — jadoh and dohkhlieh — and very good bakeries.'
+  eat: 'Khasi food at Trattoria in Police Bazaar, jadoh and dohkhlieh, and very good bakeries.'
 },
 
 'MEG-dawki': {
   intro: [
-    'Dawki is on the Bangladesh border, and the Umngot river there runs so clear in the dry season that boats appear to float in mid-air above the riverbed — the stones on the bottom are visible at several metres.',
+    'Dawki is on the Bangladesh border, and the Umngot river there runs so clear in the dry season that boats appear to float in mid-air above the riverbed: the stones on the bottom are visible at several metres.',
     'The clarity is seasonal. From roughly November to April it is extraordinary; in the monsoon the river runs brown and fast.',
     'The suspension bridge at Dawki, built in 1932, marks the crossing, and you can see Bangladeshi trucks queued on the far side. The whole stretch has become extremely popular with Indian visitors and the boat queues in season are long.'
   ],
@@ -6417,8 +6417,8 @@ const IN_GUIDE = {
 
 'MEG-mawsynram': {
   intro: [
-    'Mawsynram has overtaken Sohra for the title of wettest inhabited place on earth, with an annual average of around eleven thousand eight hundred millimetres — about thirty times London.',
-    'The village sits where moist air off the Bay of Bengal hits the Khasi hills and is forced up, and in the monsoon the rain is continuous for weeks. Villagers traditionally wore full-body knup — a bamboo and banana-leaf shell worn like a shield.',
+    'Mawsynram has overtaken Sohra for the title of wettest inhabited place on earth, with an annual average of around eleven thousand eight hundred millimetres, about thirty times London.',
+    'The village sits where moist air off the Bay of Bengal hits the Khasi hills and is forced up, and in the monsoon the rain is continuous for weeks. Villagers traditionally wore full-body knup: a bamboo and banana-leaf shell worn like a shield.',
     'Mawjymbuin cave nearby holds a stalagmite shaped like a lingam, and the village itself is otherwise quiet and ordinary, which is the surprise.'
   ],
   see: [
@@ -6449,7 +6449,7 @@ const IN_GUIDE = {
     { n: 'Siju Cave',
       d: 'On the way, one of the longest caves in India with a river running through and a bat colony.' },
     { n: 'Nokrek Biosphere Reserve',
-      d: 'North of Balpakram, with wild citrus — the ancestor of cultivated orange — growing in the forest.' },
+      d: 'North of Balpakram, with wild citrus, the ancestor of cultivated orange, growing in the forest.' },
     { n: 'Wangala festival', t: 'November',
       d: 'The Garo harvest festival at Asanang near Tura, with a hundred drums.' },
     { n: 'Tura peak',
@@ -6458,7 +6458,7 @@ const IN_GUIDE = {
   when: 'November to March. The monsoon makes the roads impassable.',
   stay: 'Two nights, based at Baghmara or Tura.',
   move: 'Tura is the regional centre, a long day from Guwahati or Shillong. Baghmara is the nearest town to the park. Permits at the forest office.',
-  eat: 'Garo food — pork with bamboo shoot and chillies — in Tura. Carry supplies for the park.'
+  eat: 'Garo food, pork with bamboo shoot and chillies, in Tura. Carry supplies for the park.'
 },
 
 /* ===================== ARUNACHAL PRADESH ===================== */
@@ -6482,15 +6482,15 @@ const IN_GUIDE = {
     { n: 'Pangateng Tso and Sangetsar',
       d: 'High lakes near the border, the latter created by an earthquake with dead trees standing in it.' }
   ],
-  when: 'April to October. Sela Pass closes in snow; check before travelling. Permits — ILP for Indians, PAP for foreigners — are mandatory.',
+  when: 'April to October. Sela Pass closes in snow; check before travelling. Permits (ILP for Indians, PAP for foreigners) are mandatory.',
   stay: 'Three nights, with two days of driving each way.',
   move: 'Two days from Tezpur via Dirang and Bomdila. Helicopter services from Guwahati are weather-dependent and often cancelled.',
-  eat: 'Monpa food — thukpa, momos, zan, and butter tea. Yak cheese in the market.'
+  eat: 'Monpa food: thukpa, momos, zan, and butter tea. Yak cheese in the market.'
 },
 
 'ARP-ziro': {
   intro: [
-    'Ziro is a valley at about fifteen hundred metres in central Arunachal, home to the Apatani, who farm wet rice and fish in the same terraced fields without using any animal power or machinery — a system studied as a model of sustainable intensive agriculture.',
+    'Ziro is a valley at about fifteen hundred metres in central Arunachal, home to the Apatani, who farm wet rice and fish in the same terraced fields without using any animal power or machinery: a system studied as a model of sustainable intensive agriculture.',
     'Older Apatani women wear nose plugs and facial tattoos, which were historically meant to make them less attractive to raiders. The practice stopped in the 1970s, so the last generation to carry it is now elderly.',
     'The Ziro Festival of Music, held in September, has become one of the better outdoor music festivals in India, in paddy fields with bamboo stages.'
   ],
@@ -6509,12 +6509,12 @@ const IN_GUIDE = {
   when: 'March to October. September and October for harvest and the festival. ILP or PAP required.',
   stay: 'Three nights in a homestay.',
   move: 'Naharlagun is the railhead, a hundred kilometres and four hours. Lilabari airport in Assam is the nearest.',
-  eat: 'Apatani food — pika pila, boiled greens, river fish, and apong rice beer served from a bamboo mug.'
+  eat: 'Apatani food: pika pila, boiled greens, river fish, and apong rice beer served from a bamboo mug.'
 },
 
 'ARP-namdapha': {
   intro: [
-    'Namdapha is the third-largest national park in India and the most biodiverse protected area in the country, running from two hundred metres to over four thousand five hundred in a single unbroken gradient — tropical rainforest to alpine snow.',
+    'Namdapha is the third-largest national park in India and the most biodiverse protected area in the country, running from two hundred metres to over four thousand five hundred in a single unbroken gradient: tropical rainforest to alpine snow.',
     'It is the only protected area in the world with four large cat species: tiger, leopard, clouded leopard and snow leopard. It also holds the hoolock gibbon, the red panda, and the Namdapha flying squirrel, known from a single specimen collected in 1981 and never seen again.',
     'There are no roads inside, no safaris and no lodges. You walk, with permits, guides and porters, and stay in forest huts. It is the hardest wildlife destination in India to visit and the most rewarding for anyone serious about forest.'
   ],
@@ -6563,7 +6563,7 @@ const IN_GUIDE = {
 'ARP-dirang-bomdila': {
   intro: [
     'Dirang and Bomdila are the two overnight stops on the two-day drive from Assam to Tawang, and both are worth more than that.',
-    'Dirang sits at fifteen hundred metres in a valley with hot springs, an old Monpa stone village of tightly packed houses, and a national yak research centre — the only one in India.',
+    'Dirang sits at fifteen hundred metres in a valley with hot springs, an old Monpa stone village of tightly packed houses, and a national yak research centre: the only one in India.',
     'Bomdila is higher at two thousand four hundred metres, with a Gelugpa monastery, apple orchards and a view of the Kangto massif on the Tibetan border.'
   ],
   see: [
@@ -6587,7 +6587,7 @@ const IN_GUIDE = {
 /* ===================== NAGALAND ===================== */
 'NAG-kohima': {
   intro: [
-    'Kohima was where the Japanese advance into India was stopped in 1944, in a battle fought partly across the tennis court of the deputy commissioner’s bungalow — the court is still marked out in the war cemetery, with the white lines in concrete between the graves.',
+    'Kohima was where the Japanese advance into India was stopped in 1944, in a battle fought partly across the tennis court of the deputy commissioner’s bungalow: the court is still marked out in the war cemetery, with the white lines in concrete between the graves.',
     'The British National Army Museum voted Kohima and Imphal together Britain’s greatest battle, ahead of Waterloo and D-Day. The cemetery is immaculately kept and carries the Kohima epitaph: when you go home, tell them of us and say, for your tomorrow, these gave their today.',
     'The town is the Nagaland capital, Angami Naga, and the base for the Hornbill Festival at Kisama ten kilometres away.'
   ],
@@ -6606,7 +6606,7 @@ const IN_GUIDE = {
   when: 'October to April. December for the Hornbill Festival. ILP required for Indian visitors; foreigners need to register.',
   stay: 'Two or three nights.',
   move: 'Dimapur is the railhead and airport, three hours below. Shared taxis.',
-  eat: 'Naga food — smoked pork with akhuni or anishi, bamboo shoot, and the raja mircha chilli, which is among the hottest in the world. Treat it with respect.'
+  eat: 'Naga food: smoked pork with akhuni or anishi, bamboo shoot, and the raja mircha chilli, which is among the hottest in the world. Treat it with respect.'
 },
 
 'NAG-dzukou': {
@@ -6635,8 +6635,8 @@ const IN_GUIDE = {
 
 'NAG-longwa': {
   intro: [
-    'Longwa is a Konyak village in Mon district sitting exactly on the India–Myanmar border — the line runs through the chief’s house, so he eats in India and sleeps in Myanmar, and the villagers hold dual citizenship of a sort.',
-    'The Konyak were headhunters until the practice was suppressed in the 1960s, and the last men to have taken heads are now very old. They wear brass head pendants — one per head taken — and facial tattoos earned for the same, and they are generally willing to talk about it.',
+    'Longwa is a Konyak village in Mon district sitting exactly on the India–Myanmar border: the line runs through the chief’s house, so he eats in India and sleeps in Myanmar, and the villagers hold dual citizenship of a sort.',
+    'The Konyak were headhunters until the practice was suppressed in the 1960s, and the last men to have taken heads are now very old. They wear brass head pendants, one per head taken, and facial tattoos earned for the same, and they are generally willing to talk about it.',
     'The village is also known for gunsmithing: handmade muzzle-loaders are produced here, and opium use is common and openly discussed.'
   ],
   see: [
@@ -6654,13 +6654,13 @@ const IN_GUIDE = {
   when: 'October to April; April for Aoleang. ILP required, and Mon district roads are poor.',
   stay: 'Two nights in a village homestay.',
   move: 'Mon town is a long rough drive from Dimapur or from Sonari in Assam. Longwa is forty kilometres on from Mon, two hours.',
-  eat: 'Konyak home cooking — pork, yam, bamboo shoot and rice. Not for the squeamish.'
+  eat: 'Konyak home cooking: pork, yam, bamboo shoot and rice. Not for the squeamish.'
 },
 
 /* ===================== MANIPUR ===================== */
 'MNP-loktak': {
   intro: [
-    'Loktak is the largest freshwater lake in the northeast, and it is covered in phumdis — floating islands of matted vegetation, soil and organic matter, some large enough to live on and most of them roughly circular, which from the air make the lake look like a honeycomb.',
+    'Loktak is the largest freshwater lake in the northeast, and it is covered in phumdis, floating islands of matted vegetation, soil and organic matter, some large enough to live on and most of them roughly circular, which from the air make the lake look like a honeycomb.',
     'Fishermen build huts on the phumdis and cut circular fish pens into them. The rings are visible from the hills above and are among the more extraordinary human-made landscapes anywhere.',
     'The lake has been damaged by a barrage built in 1983, which keeps water levels permanently high and has thinned the phumdis, and by nutrient loading. It remains remarkable.'
   ],
@@ -6679,13 +6679,13 @@ const IN_GUIDE = {
   when: 'October to March. ILP required for Indian visitors. Check the current security situation in Manipur before travelling.',
   stay: 'Two nights.',
   move: 'Forty-eight kilometres from Imphal, under two hours.',
-  eat: 'Meitei food — eromba, singju, ngari fermented fish — and lake fish at the homestays.'
+  eat: 'Meitei food (eromba, singju, ngari fermented fish) and lake fish at the homestays.'
 },
 
 'MNP-keibul-lamjao': {
   intro: [
     'Keibul Lamjao is the only floating national park in the world: forty square kilometres of phumdi at the southern end of Loktak, thick enough to walk on in places and to support a large deer.',
-    'That deer is the sangai, the Manipur brow-antlered deer, which was declared extinct in 1951 and then found here — fourteen animals. The population is now somewhere over two hundred and sixty and exists nowhere else on earth.',
+    'That deer is the sangai, the Manipur brow-antlered deer, which was declared extinct in 1951 and then found here: fourteen animals. The population is now somewhere over two hundred and sixty and exists nowhere else on earth.',
     'The sangai walks on the floating mat with a distinctive gait, which is why it is also called the dancing deer. Seeing one takes patience and a watchtower.'
   ],
   see: [
@@ -6708,7 +6708,7 @@ const IN_GUIDE = {
 
 'MNP-imphal': {
   intro: [
-    'Imphal is the Manipuri capital, in a valley ringed by hills, and it holds two things worth going for. The first is Ima Keithel, the mothers’ market, run entirely by around five thousand women and operating in some form for five hundred years — the largest all-women market in the world.',
+    'Imphal is the Manipuri capital, in a valley ringed by hills, and it holds two things worth going for. The first is Ima Keithel, the mothers’ market, run entirely by around five thousand women and operating in some form for five hundred years: the largest all-women market in the world.',
     'The second is the war history: Imphal and Kohima together stopped the Japanese advance in 1944, and there are Commonwealth and Indian war cemeteries and a good Imphal Peace Museum at Red Hill, funded partly by Japanese donors.',
     'The Kangla Fort in the centre was the seat of the Manipuri kings and is now partly open. Manipur is also the birthplace of modern polo.'
   ],
@@ -6720,22 +6720,22 @@ const IN_GUIDE = {
     { n: 'Imphal War Cemetery and the Peace Museum',
       d: 'The Commonwealth cemetery in the city, and the museum at Red Hill where some of the heaviest fighting happened.' },
     { n: 'Manipur State Museum',
-      d: 'Including the royal polo gear — the game was codified here before the British took it up.' },
+      d: 'Including the royal polo gear: the game was codified here before the British took it up.' },
     { n: 'Shree Govindajee Temple',
       d: 'The royal Vaishnavite temple, with Manipuri raas leela dance performed on festival days.' }
   ],
   when: 'October to March. ILP required. Manipur has seen serious ethnic conflict since 2023; check the current situation and local advice carefully before travelling.',
   stay: 'Two nights.',
   move: 'Imphal has an airport with flights from Kolkata, Guwahati and Delhi.',
-  eat: 'Meitei food — chamthong, eromba, singju and black rice kheer. Luxmi Kitchen for a proper thali.'
+  eat: 'Meitei food: chamthong, eromba, singju and black rice kheer. Luxmi Kitchen for a proper thali.'
 },
 
 /* ===================== MIZORAM ===================== */
 'MIZ-aizawl': {
   intro: [
-    'Aizawl is built along ridge tops at about a thousand metres, with houses stacked down both sides of the slopes on stilts, and it is one of the more vertical cities anywhere — streets are at different levels of the same buildings.',
+    'Aizawl is built along ridge tops at about a thousand metres, with houses stacked down both sides of the slopes on stilts, and it is one of the more vertical cities anywhere: streets are at different levels of the same buildings.',
     'Mizoram is around ninety per cent Christian, has among the highest literacy rates in India, and Aizawl on a Sunday is almost entirely shut, with the churches full and choral singing audible across the valleys.',
-    'There is very little in the way of monuments. The reason to come is the city’s position, the markets, and the fact that Mizo society is unusually orderly — the no-horn rule in traffic and the unmanned vegetable stalls where you leave money in a box are both real.'
+    'There is very little in the way of monuments. The reason to come is the city’s position, the markets, and the fact that Mizo society is unusually orderly: the no-horn rule in traffic and the unmanned vegetable stalls where you leave money in a box are both real.'
   ],
   see: [
     { n: 'Bara Bazar',
@@ -6752,7 +6752,7 @@ const IN_GUIDE = {
   when: 'October to March. Chapchar Kut, the spring festival with the bamboo dance, is in March. ILP required.',
   stay: 'Two nights.',
   move: 'Lengpui airport is thirty-five kilometres, with flights from Kolkata and Guwahati. The road from Silchar is long.',
-  eat: 'Mizo food — bai, sawhchiar, smoked pork with mustard leaves. Lightly spiced and mostly boiled, which is unusual for India.'
+  eat: 'Mizo food: bai, sawhchiar, smoked pork with mustard leaves. Lightly spiced and mostly boiled, which is unusual for India.'
 },
 
 'MIZ-phawngpui': {
@@ -6782,9 +6782,9 @@ const IN_GUIDE = {
 /* ===================== TRIPURA ===================== */
 'TRI-unakoti': {
   intro: [
-    'Unakoti is a hillside in north Tripura covered in rock-cut and freestanding sculpture — enormous Shiva heads, Ganesha figures, Durga and Nandi — carved into the living rock and strewn down a stream bed in forest.',
+    'Unakoti is a hillside in north Tripura covered in rock-cut and freestanding sculpture (enormous Shiva heads, Ganesha figures, Durga and Nandi) carved into the living rock and strewn down a stream bed in forest.',
     'The name means one less than a crore, and the legend says Shiva was travelling with ninety-nine million nine hundred and ninety-nine thousand nine hundred and ninety-nine gods, told them to wake before dawn, and turned to stone all those who did not.',
-    'Nobody is certain who carved them or when — estimates range across the seventh to twelfth centuries — and no inscription has been found. The central Unakotishwara Kal Bhairava head is about nine metres high.'
+    'Nobody is certain who carved them or when, estimates range across the seventh to twelfth centuries, and no inscription has been found. The central Unakotishwara Kal Bhairava head is about nine metres high.'
   ],
   see: [
     { n: 'Unakotishwara Kal Bhairava',
@@ -6847,7 +6847,7 @@ const IN_GUIDE = {
   when: 'October to March.',
   stay: 'Two nights.',
   move: 'Airport with flights from Kolkata and Guwahati; railway links via Lumding.',
-  eat: 'Tripuri food — mui borok, berma fermented fish, chakhwi — alongside Bengali.'
+  eat: 'Tripuri food (mui borok, berma fermented fish, chakhwi) alongside Bengali.'
 },
 
 /* ===================== BIHAR ===================== */
@@ -6855,7 +6855,7 @@ const IN_GUIDE = {
   intro: [
     'Nalanda was a Buddhist monastic university founded in the fifth century and functioning for seven hundred years, with something in the region of ten thousand students and two thousand teachers from across Asia. Xuanzang studied here and left a detailed account.',
     'It taught logic, grammar, medicine, mathematics and astronomy alongside Buddhist philosophy, and it had a library of several hundred thousand volumes in three buildings, one of which was nine storeys. When Bakhtiyar Khalji sacked it around 1200, the library is said to have burned for months.',
-    'What survives is the excavated brick foundations of eleven monasteries and six temples over fourteen hectares — long rows of monks’ cells, courtyards and stupas, inscribed by UNESCO in 2016.'
+    'What survives is the excavated brick foundations of eleven monasteries and six temples over fourteen hectares: long rows of monks’ cells, courtyards and stupas, inscribed by UNESCO in 2016.'
   ],
   see: [
     { n: 'The monastery rows',
@@ -6898,14 +6898,14 @@ const IN_GUIDE = {
   when: 'October to March. The Rajgir Dance Festival is in late October.',
   stay: 'One night.',
   move: 'Rajgir has a station; Patna is two and a half hours, Gaya ninety minutes. Tongas and autos locally.',
-  eat: 'Bihari food — litti chokha, sattu, and khaja sweets.'
+  eat: 'Bihari food: litti chokha, sattu, and khaja sweets.'
 },
 
 'BIH-patna': {
   intro: [
     'Patna is Pataliputra, the capital of the Mauryan and Gupta empires and for long stretches the largest city in the world. Chandragupta, Ashoka and Chanakya all worked here, and Megasthenes described it in the fourth century BC.',
     'Very little of that is visible. The Kumhrar excavation shows the postholes and polished sandstone pillars of a Mauryan assembly hall, and that is close to the whole of it; the Ganges has shifted and the city has been built over continuously.',
-    'What the city does have is the Bihar Museum, one of the best new museums in India, holding the Didarganj Yakshi — a Mauryan sandstone figure with a mirror polish that is among the finest sculptures ever made in the subcontinent.'
+    'What the city does have is the Bihar Museum, one of the best new museums in India, holding the Didarganj Yakshi: a Mauryan sandstone figure with a mirror polish that is among the finest sculptures ever made in the subcontinent.'
   ],
   see: [
     { n: 'Bihar Museum',
@@ -6928,7 +6928,7 @@ const IN_GUIDE = {
 'BIH-vaishali': {
   intro: [
     'Vaishali was the capital of the Licchavi republic, one of the world’s earliest known states with an elected assembly, and it is where the Buddha preached his last sermon and announced his approaching death. It is also the birthplace of Mahavira.',
-    'The second Buddhist council was held here a century after the Buddha’s death. An Ashokan pillar with a lion capital still stands in situ beside a brick stupa and an ancient tank — one of very few Ashokan pillars still standing where it was raised.',
+    'The second Buddhist council was held here a century after the Buddha’s death. An Ashokan pillar with a lion capital still stands in situ beside a brick stupa and an ancient tank: one of very few Ashokan pillars still standing where it was raised.',
     'It is a flat, quiet, agricultural place with very few visitors, which makes the pillar more affecting than it would otherwise be.'
   ],
   see: [
@@ -6952,7 +6952,7 @@ const IN_GUIDE = {
 /* ===================== JHARKHAND ===================== */
 'JHA-netarhat': {
   intro: [
-    'Netarhat is a plateau at about eleven hundred metres in the Latehar district, and it is the Jharkhand hill station — pine and sal forest, a residential school on the British model, and sunrise and sunset points that the state advertises heavily.',
+    'Netarhat is a plateau at about eleven hundred metres in the Latehar district, and it is the Jharkhand hill station: pine and sal forest, a residential school on the British model, and sunrise and sunset points that the state advertises heavily.',
     'It is quiet, cool and sees almost no visitors from outside the state. The Magnolia sunset point has a story about a British officer’s daughter and a local shepherd, which is probably invented and is told to everyone.',
     'Lower Ghaghri and Upper Ghaghri falls are nearby, and the Betla national park is two hours away.'
   ],
@@ -7000,7 +7000,7 @@ const IN_GUIDE = {
 
 'JHA-deoghar': {
   intro: [
-    'Baidyanath Dham at Deoghar is one of the twelve jyotirlingas, and during the month of Shravan it receives one of the largest pilgrimages in the world — several million people walk a hundred and five kilometres barefoot from Sultanganj on the Ganges carrying pots of water on bamboo poles, in saffron, along a road closed to traffic for the duration.',
+    'Baidyanath Dham at Deoghar is one of the twelve jyotirlingas, and during the month of Shravan it receives one of the largest pilgrimages in the world: several million people walk a hundred and five kilometres barefoot from Sultanganj on the Ganges carrying pots of water on bamboo poles, in saffron, along a road closed to traffic for the duration.',
     'The Kanwar Yatra route is lined with free kitchens and rest stops, and the whole thing is organised with remarkable efficiency. Outside Shravan the town is an ordinary pilgrimage centre with long but manageable queues.',
     'Trikut hill nearby has a ropeway, and Tapovan has caves used by ascetics.'
   ],
@@ -7025,7 +7025,7 @@ const IN_GUIDE = {
 'JHA-ranchi': {
   intro: [
     'Ranchi is the Jharkhand capital, on a plateau at about six hundred and fifty metres, which gives it a better climate than the plains below. It was the summer capital of Bihar under the British for the same reason.',
-    'It is a city of waterfalls — the plateau edge is cut by rivers dropping off it on three sides, and Hundru, Dassam and Jonha are all within an hour. After the monsoon they are genuinely impressive.',
+    'It is a city of waterfalls: the plateau edge is cut by rivers dropping off it on three sides, and Hundru, Dassam and Jonha are all within an hour. After the monsoon they are genuinely impressive.',
     'It is also where Birsa Munda, the Adivasi leader who led a rebellion against colonial land policy in the 1890s and died in Ranchi jail at twenty-five, is commemorated, and he is the figure the state identifies with.'
   ],
   see: [
@@ -7043,14 +7043,14 @@ const IN_GUIDE = {
   when: 'October to March; the falls are best from September.',
   stay: 'Two nights.',
   move: 'Airport and a major railhead. A car for the waterfalls.',
-  eat: 'Jharkhandi and Bihari food — dhuska, litti, and rugra mushrooms in season.'
+  eat: 'Jharkhandi and Bihari food: dhuska, litti, and rugra mushrooms in season.'
 },
 
 /* ===================== ANDAMAN & NICOBAR ===================== */
 'AND-havelock': {
   intro: [
     'Havelock, officially Swaraj Dweep, is the main tourist island of the Andamans and has the best beach in India. Radhanagar, on the western side, is a long arc of white sand backed by rainforest with no development on it, and the sunsets are the reason half the visitors come.',
-    'The diving and snorkelling here are the best in the country — visibility of twenty to thirty metres, intact hard coral, and a reef wall at Johnny’s Gorge and Dixon’s Pinnacle that brings divers from abroad.',
+    'The diving and snorkelling here are the best in the country: visibility of twenty to thirty metres, intact hard coral, and a reef wall at Johnny’s Gorge and Dixon’s Pinnacle that brings divers from abroad.',
     'Elephant Beach is reached by boat or a forty-minute walk through forest and has the easiest accessible snorkelling. The island is small enough to scooter around in a day.'
   ],
   see: [
@@ -7073,7 +7073,7 @@ const IN_GUIDE = {
 
 'AND-port-blair': {
   intro: [
-    'Port Blair is the Andamans capital and where the Cellular Jail stands — a penal colony built in 1906 on a seven-spoke radial plan with six hundred and ninety-six solitary cells, designed so no prisoner could see or communicate with another.',
+    'Port Blair is the Andamans capital and where the Cellular Jail stands: a penal colony built in 1906 on a seven-spoke radial plan with six hundred and ninety-six solitary cells, designed so no prisoner could see or communicate with another.',
     'Indian political prisoners were transported here from the 1850s and the conditions were deliberately brutal. Three wings survive of the original seven, along with the gallows and the central tower, and the sound-and-light show in the evening is well done.',
     'The islands were occupied by Japan from 1942 to 1945, and Ross Island across the harbour holds the ruins of the former British administrative headquarters.'
   ],
@@ -7083,7 +7083,7 @@ const IN_GUIDE = {
     { n: 'Ross Island',
       d: 'Twenty minutes by boat, with the ruined church, bakery and ballroom of the colonial capital overgrown by banyan, and deer and peacocks in the ruins.' },
     { n: 'Anthropological Museum',
-      d: 'On the indigenous peoples of the islands — Great Andamanese, Onge, Jarawa, Sentinelese, Nicobarese. Thoughtfully done and the best context available.' },
+      d: 'On the indigenous peoples of the islands: Great Andamanese, Onge, Jarawa, Sentinelese, Nicobarese. Thoughtfully done and the best context available.' },
     { n: 'Chatham Saw Mill',
       d: 'One of the oldest in Asia, with a bomb crater from 1942 and a forest museum.' },
     { n: 'North Bay and Corbyn’s Cove',
@@ -7121,8 +7121,8 @@ const IN_GUIDE = {
 
 'AND-baratang': {
   intro: [
-    'Baratang is reached by the Andaman Trunk Road, which runs north from Port Blair through the Jarawa tribal reserve. Vehicles travel in escorted convoys at fixed times, and photographing or interacting with the Jarawa is a criminal offence. Take that seriously — tourists treating the road as a safari has been a real and damaging problem.',
-    'The island has limestone caves reached by a speedboat through mangrove creeks and a short forest walk, and a mud volcano — a low cone of cold grey slurry bubbling up, one of very few in India.',
+    'Baratang is reached by the Andaman Trunk Road, which runs north from Port Blair through the Jarawa tribal reserve. Vehicles travel in escorted convoys at fixed times, and photographing or interacting with the Jarawa is a criminal offence. Take that seriously: tourists treating the road as a safari has been a real and damaging problem.',
+    'The island has limestone caves reached by a speedboat through mangrove creeks and a short forest walk, and a mud volcano: a low cone of cold grey slurry bubbling up, one of very few in India.',
     'The mangrove creek run is the better half of the trip.'
   ],
   see: [
@@ -7135,7 +7135,7 @@ const IN_GUIDE = {
     { n: 'Parrot Island',
       d: 'At dusk, when thousands of parakeets come in to roost in the mangrove. Worth staying for.' }
   ],
-  when: 'November to April. The convoy leaves Port Blair very early — three or four in the morning.',
+  when: 'November to April. The convoy leaves Port Blair very early: three or four in the morning.',
   stay: 'A very long day trip from Port Blair, or a night to see Parrot Island.',
   move: 'Convoy on the Andaman Trunk Road, around three hours, then a vehicle ferry. Organised tours handle the permits.',
   eat: 'Basic places at Nilambur jetty. Carry food and water.'
@@ -7143,7 +7143,7 @@ const IN_GUIDE = {
 
 'AND-ross-island': {
   intro: [
-    'Ross Island, now Netaji Subhas Chandra Bose Dweep, was the administrative capital of the Andamans from 1858 and was known as the Paris of the East — it had a church, a bakery, a ballroom, a swimming pool, tennis courts and a printing press for a few hundred Europeans, built and maintained by convict labour.',
+    'Ross Island, now Netaji Subhas Chandra Bose Dweep, was the administrative capital of the Andamans from 1858 and was known as the Paris of the East: it had a church, a bakery, a ballroom, a swimming pool, tennis courts and a printing press for a few hundred Europeans, built and maintained by convict labour.',
     'An earthquake in 1941 and the Japanese occupation from 1942 finished it. The jungle has taken it since, and the ruins stand with banyan roots growing through the brickwork.',
     'Spotted deer, peacocks and rabbits wander the paths, descended from animals introduced for the officers.'
   ],
@@ -7169,7 +7169,7 @@ const IN_GUIDE = {
   intro: [
     'Diglipur is in North Andaman, three hundred kilometres from Port Blair, and it is where visitors go who want the islands without any of the tourism. Getting there means a twelve-hour bus up the trunk road or a ferry.',
     'Ross and Smith islands are twin islands joined by a natural sandbar you can walk across at low tide, and they are as good as Radhanagar with a fraction of the people. Saddle Peak, at seven hundred and thirty-two metres, is the highest point in the Andamans and a four-hour climb through rainforest.',
-    'Kalipur beach is a turtle nesting site where four species — green, hawksbill, olive ridley and leatherback — come ashore, which is unusual anywhere in the world.'
+    'Kalipur beach is a turtle nesting site where four species (green, hawksbill, olive ridley and leatherback) come ashore, which is unusual anywhere in the world.'
   ],
   see: [
     { n: 'Ross and Smith Islands',
@@ -7192,9 +7192,9 @@ const IN_GUIDE = {
 /* ===================== LAKSHADWEEP ===================== */
 'LAK-agatti': {
   intro: [
-    'Agatti is a seven-kilometre strip of coral island with a lagoon around it, and it has the only airport in Lakshadweep — which makes it the arrival point for the whole archipelago.',
+    'Agatti is a seven-kilometre strip of coral island with a lagoon around it, and it has the only airport in Lakshadweep, which makes it the arrival point for the whole archipelago.',
     'The lagoon is the shallowest and most protected in the group, with coral in a metre of water, and the island is inhabited, with a fishing economy and a population of a few thousand.',
-    'Lakshadweep requires a permit for every visitor, numbers are capped, alcohol is prohibited on all inhabited islands, and independent travel is restricted — most visits go through a government or approved operator.'
+    'Lakshadweep requires a permit for every visitor, numbers are capped, alcohol is prohibited on all inhabited islands, and independent travel is restricted: most visits go through a government or approved operator.'
   ],
   see: [
     { n: 'The lagoon',
@@ -7216,7 +7216,7 @@ const IN_GUIDE = {
 
 'LAK-bangaram': {
   intro: [
-    'Bangaram is an uninhabited teardrop of an island in a lagoon with three other islets, and because nobody lives there the usual Lakshadweep restrictions are relaxed — it is the only place in the territory where alcohol is served.',
+    'Bangaram is an uninhabited teardrop of an island in a lagoon with three other islets, and because nobody lives there the usual Lakshadweep restrictions are relaxed: it is the only place in the territory where alcohol is served.',
     'The diving is the best in Indian waters: wall dives, a wreck of a 1976 freighter, manta ray and reef shark, and visibility that regularly exceeds thirty metres.',
     'There is a single resort and nothing else. No shops, no village, no roads.'
   ],
@@ -7235,7 +7235,7 @@ const IN_GUIDE = {
   when: 'October to May. Closed during the monsoon.',
   stay: 'Four nights; there is nothing to do and that is the point.',
   move: 'Fly to Agatti, then an hour and a half by boat. Permit and resort booking arranged together.',
-  eat: 'Resort kitchen — tuna, reef fish and Keralan cooking. The only licensed bar in Lakshadweep.'
+  eat: 'Resort kitchen: tuna, reef fish and Keralan cooking. The only licensed bar in Lakshadweep.'
 },
 
 'LAK-kavaratti': {
