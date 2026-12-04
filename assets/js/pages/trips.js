@@ -15,7 +15,9 @@
 
 const TR_GEO  = ['beach','mountain','desert','canyon','forest','water','island','volcanic','urban'];
 const TR_WHO  = ['couple','family','friends','honeymoon','solo','group'];
-const TR_FLAG = ['food','nightlife','hiking','camping','darksky','wildlife','winter','roadtrip','history','water'];
+/* TRIP_FLAG, not TR_FLAG: TR is Turkey's country prefix and
+   data/tr.places.js owns TR_FLAG for its flag labels. */
+const TRIP_FLAG = ['food','nightlife','hiking','camping','darksky','wildlife','winter','roadtrip','history','water'];
 
 /* One choice per axis rather than one choice in total: "a beach,
    good for families, known for its food" is a real question and the
@@ -42,7 +44,7 @@ function renderTrips(){
   h += '<div class="tr-bar">'
      + group('Geography', 'land', TR_GEO)
      + group('Who it suits', 'who', TR_WHO)
-     + group('Known for', 'flags', TR_FLAG)
+     + group('Known for', 'flags', TRIP_FLAG)
      + trWhereHTML()
      + (trAny() ? '<button class="tr-clear" id="trClear">Clear all</button>' : '')
      + '</div>';
