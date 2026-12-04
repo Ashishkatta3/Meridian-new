@@ -18,9 +18,11 @@ const WANT = {
   IT: ['380'], ES: ['724'], IS: ['352'], FR: ['250'], PT: ['620'],
   EG: ['818'], MA: ['504', '732'],
   IN: ['356'], JP: ['392'],
-  /* Wave one of the six new countries. Indonesia, Turkey and
-     China follow in wave two. */
-  TH: ['764'], VN: ['704'], KR: ['410']
+  TH: ['764'], VN: ['704'], KR: ['410'],
+  /* Wave two. Hong Kong (344) and Macau (446) are separate
+     features in Natural Earth and both are in the Chinese section
+     of the atlas, so the three are drawn as one shape. */
+  ID: ['360'], TR: ['792'], CN: ['156', '344', '446']
 };
 
 /* Pieces to leave out: territories that belong to a country
@@ -172,10 +174,15 @@ const body = Object.entries(out)
   .map(([cc, v]) => `  ${cc}: { d: '${v.d}', cx: ${v.cx}, cy: ${v.cy}, r: ${v.r} }`)
   .join(',\n');
 
-fs.writeFileSync('world.js', head + body + '\n};\n');
+/* Resolved against this file, not the shell's cwd. A bare
+   'world.js' here wrote into whatever directory the generator
+   happened to be run from and left the real map untouched. */
+const OUT = require('path').join(__dirname, '..', 'assets', 'js', 'map', 'world.js');
+fs.writeFileSync(OUT, head + body + '\n};\n');
+console.log('wrote ' + OUT);
 
 const kb = n => (n / 1024).toFixed(1) + ' KB';
-console.log('world.js   ' + kb(fs.statSync('world.js').size));
+console.log('world.js   ' + kb(fs.statSync(OUT).size));
 console.log('  rest     ' + kb(restD.length));
 console.log('  graticule' + kb(grat.length));
 Object.entries(out).sort((a, b) => b[1].d.length - a[1].d.length)
